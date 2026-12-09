@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>空気階段の踊り場（最新回）</title>
+    <link>https://radiko.jp/r_seasons/10011876</link>
+    <description>TBSラジオ「空気階段の踊り場」毎週月曜24:00〜25:00放送。radikoにはRSSがないため、毎週月曜の放送開始時にradikoの最新回へのリンクを出すためのフィードです。</description>
+    <language>ja-JP</language>
+    <lastBuildDate>Wed, 09 Dec 2026 14:48:23 +0900</lastBuildDate>
+    <item>
+      <title>空気階段の踊り場 — 2026年12月14日（月）放送</title>
+      <link>https://radiko.jp/share/?t=20261214240000&amp;sid=TBS</link>
+      <guid isPermaLink="false">odoriba-2026-12-14</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+      <description>TBSラジオ「空気階段の踊り場」2026年12月14日（月）24:00〜25:00放送。リンク先で最新回を聴けます。</description>
+    </item>
+  </channel>
+</rss>
