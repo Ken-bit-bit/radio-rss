@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>霜降り明星のオールナイトニッポン（最新回）</title>
+    <link>https://www.allnightnippon.com/shimofuri/</link>
+    <description>ニッポン放送「霜降り明星のオールナイトニッポン」毎週金曜25:00〜27:00放送。radikoにはRSSがないため、毎週金曜の放送開始時にradikoの最新回へのリンクを出すためのフィードです。</description>
+    <language>ja-JP</language>
+    <lastBuildDate>Wed, 09 Dec 2026 14:48:23 +0900</lastBuildDate>
+    <item>
+      <title>霜降り明星のオールナイトニッポン — 2026年12月11日（金）放送</title>
+      <link>https://radiko.jp/share/?t=20261211250000&amp;sid=LFR</link>
+      <guid isPermaLink="false">shimofuri-ann-2026-12-11</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 +0900</pubDate>
+      <description>ニッポン放送「霜降り明星のオールナイトニッポン」2026年12月11日（金）25:00〜27:00放送。リンク先で最新回を聴けます。</description>
+    </item>
+  </channel>
+</rss>
