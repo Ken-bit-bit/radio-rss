@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>サクラバシ919（最新回）</title>
+    <link>https://mixch.tv/official/archive/series/49</link>
+    <description>ラジオ大阪「サクラバシ919」毎週月〜金曜23:00〜25:00放送・ミクチャ配信。このフィードは月・火・水曜分のみ。放送開始時にミクチャのアーカイブへのリンクを出します。</description>
+    <language>ja-JP</language>
+    <lastBuildDate>Wed, 09 Dec 2026 14:48:23 +0900</lastBuildDate>
+    <item>
+      <title>サクラバシ919 — 2026年12月15日（火）放送</title>
+      <link>https://mixch.tv/official/archive/series/49</link>
+      <guid isPermaLink="false">sakurabashi919-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 23:00:00 +0900</pubDate>
+      <description>ラジオ大阪 / ミクチャ「サクラバシ919」2026年12月15日（火）23:00〜25:00放送。リンク先で最新回を聴けます。</description>
+    </item>
+    <item>
+      <title>サクラバシ919 — 2026年12月14日（月）放送</title>
+      <link>https://mixch.tv/official/archive/series/49</link>
+      <guid isPermaLink="false">sakurabashi919-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:00 +0900</pubDate>
+      <description>ラジオ大阪 / ミクチャ「サクラバシ919」2026年12月14日（月）23:00〜25:00放送。リンク先で最新回を聴けます。</description>
+    </item>
+    <item>
+      <title>サクラバシ919 — 2026年12月9日（水）放送</title>
+      <link>https://mixch.tv/official/archive/series/49</link>
+      <guid isPermaLink="false">sakurabashi919-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 23:00:00 +0900</pubDate>
+      <description>ラジオ大阪 / ミクチャ「サクラバシ919」2026年12月9日（水）23:00〜25:00放送。リンク先で最新回を聴けます。</description>
+    </item>
+  </channel>
+</rss>
