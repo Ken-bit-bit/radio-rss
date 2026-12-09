@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>アルコ＆ピース D.C.GARAGE（最新回）</title>
+    <link>https://radiko.jp/#!/search/history?cur_area_id=JP13&amp;page_idx=0&amp;action_id=0&amp;key=%E3%82%A2%E3%83%AB%E3%82%B3%EF%BC%86%E3%83%94%E3%83%BC%E3%82%B9%20D.C.GARAGE&amp;station_id=TBS</link>
+    <description>TBSラジオ「アルコ＆ピース D.C.GARAGE」毎週火曜24:00〜25:00放送。radikoにはRSSがないため、毎週火曜の放送開始時にradikoの最新回へのリンクを出すためのフィードです。</description>
+    <language>ja-JP</language>
+    <lastBuildDate>Wed, 09 Dec 2026 14:48:23 +0900</lastBuildDate>
+    <item>
+      <title>アルコ＆ピース D.C.GARAGE — 2026年12月15日（火）放送</title>
+      <link>https://radiko.jp/share/?t=20261215240000&amp;sid=TBS</link>
+      <guid isPermaLink="false">dcg-2026-12-15</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <description>TBSラジオ「アルコ＆ピース D.C.GARAGE」2026年12月15日（火）24:00〜25:00放送。リンク先で最新回を聴けます。</description>
+    </item>
+  </channel>
+</rss>
