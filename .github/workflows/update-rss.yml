@@ -1,0 +1,32 @@
+name: Update radio RSS feeds
+
+on:
+  schedule:
+    # サクラバシ919 月・火・水 23:00 JST = 14:00 UTC
+    - cron: "0 14 * * 1,2,3"
+    # 空気階段 月24:00 / D.C.GARAGE 火24:00 / ハライチ 木24:00 JST = 15:00 UTC
+    - cron: "0 15 * * 1,2,4"
+    # 霜降り明星ANN 金25:00 JST = 16:00 UTC Fri
+    - cron: "0 16 * * 5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update feeds
+        run: python3 scripts/update_feeds.py
+      - name: Commit and push if changed
+        run: |
+          git config user.name "radio-rss-bot"
+          git config user.email "radio-rss-bot@users.noreply.github.com"
+          git add feeds
+          git diff --cached --quiet || git commit -m "Add latest episode(s) $(date -u +%Y-%m-%d)"
+          git push
