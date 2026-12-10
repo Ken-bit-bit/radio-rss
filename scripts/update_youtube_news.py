@@ -93,11 +93,11 @@ def fetch_channel(name, channel_id):
     videos = []
     for e in root.findall("a:entry", NS):
         title = (e.find("a:title", NS).text or "").strip()
-        if "#shorts" in title.lower():
+        link = (e.find("a:link", NS).get("href") or "").strip()
+        if "#shorts" in title.lower() or "/shorts/" in link:
             continue
         if any(x in title for x in EXCLUDE_SUBSTRINGS):
             continue
-        link = (e.find("a:link", NS).get("href") or "").strip()
         video_id = (e.find("yt:videoId", NS).text or "").strip()
         published = (e.find("a:published", NS).text or "").strip()
         try:
