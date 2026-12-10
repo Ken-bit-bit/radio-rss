@@ -11,7 +11,10 @@ an already-kept video published within DEDUP_WINDOW_HOURS has a
 similar normalised title -- character-bigram Jaccard, difflib ratio,
 or shared content-word tokens. Paraphrased titles can still slip
 through; tune SIMILARITY_THRESHOLD / TOKEN_THRESHOLD if so.
-Excluded: Shorts (#shorts) and daily digest / live-summary videos
+Each item carries a YouTube embed iframe in its description /
+content:encoded plus a Media RSS media:group with media:player,
+so Feedly shows the video player in the article view.
+Excluded: Shorts (#shorts, and /shorts/ links) and daily digest / live-summary videos
 (イッキ見, 最新ニュースと生活情報, 国会ライブ, etc.), which cover
 many topics in one video and would defeat the one-per-topic goal.
 Output: feeds/youtube-news.xml (newest 50 items kept).
@@ -118,7 +121,13 @@ def rfc2822(dt):
     return dt.astimezone(JST).strftime("%a, %d %b %Y %H:%M:%S +0900")
 
 
+ET.register_namespace("media", "http://search.yahoo.com/mrss/")
+ET.register_namespace("content", "http://purl.org/rss/1.0/modules/content/")
+
+
 def build_feed(items, now):
+    # Namespaces are declared by ElementTree from the registered
+    # prefixes when media:/content: elements are used below.
     rss = ET.Element("rss", {"version": "2.0"})
     ch = ET.SubElement(rss, "channel")
     ET.SubElement(ch, "title").text = "YouTube ニュース（重複除去）"
@@ -132,10 +141,35 @@ def build_feed(items, now):
         ET.SubElement(item, "link").text = v["link"]
         ET.SubElement(item, "guid", {"isPermaLink": "false"}).text = f"yt-{v['video_id']}"
         ET.SubElement(item, "pubDate").text = rfc2822(v["published"])
-        desc = f"{v['source']}のYouTube動画です。"
+        embed = f"https://www.youtube.com/embed/{v['video_id']}"
+        # Feedly renders an iframe in the item content as an embedded
+        # YouTube player; a plain watch link alone does not embed.
+        desc = (
+            f'<iframe width="560" height="315" src="{embed}" '
+            f'title="{v["title"]}" frameborder="0" '
+            f'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" '
+            f'allowfullscreen></iframe>'
+            f'<p>{v["source"]}のYouTube動画です。</p>'
+        )
         if v["thumb"]:
             desc += f'<br><img src="{v["thumb"]}" alt="">'
         ET.SubElement(item, "description").text = desc
+        encoded = ET.SubElement(item, "{http://purl.org/rss/1.0/modules/content/}encoded")
+        encoded.text = desc
+        # Media RSS: the structured form readers use to find the player
+        # and thumbnail without parsing HTML.
+        group = ET.SubElement(item, "{http://search.yahoo.com/mrss/}group")
+        mc = ET.SubElement(group, "{http://search.yahoo.com/mrss/}content", {
+            "url": embed, "type": "text/html", "medium": "video",
+            "width": "1280", "height": "720",
+        })
+        ET.SubElement(mc, "{http://search.yahoo.com/mrss/}player", {"url": embed})
+        ET.SubElement(group, "{http://search.yahoo.com/mrss/}title").text = v["title"]
+        ET.SubElement(group, "{http://search.yahoo.com/mrss/}description").text = f"{v['source']}のYouTube動画です。"
+        if v["thumb"]:
+            ET.SubElement(group, "{http://search.yahoo.com/mrss/}thumbnail", {
+                "url": v["thumb"], "width": "480", "height": "360",
+            })
     ET.indent(ET.ElementTree(rss), space="  ")
     return rss
 
