@@ -14,12 +14,15 @@ in the feed's excluded_sources (any group -- OR exclusion) are dropped.
 Kept items are merged with the previously published feed (deduped by
 guid/link, exclusion re-applied) and the newest MAX_ITEMS are kept, so
 items do not roll off before Feedly polls. To exclude another
-publisher, add its exact title-suffix name to the list below.
+publisher, add its exact title-suffix name to config/yahoo-excluded.json
+(the lists below are only the fallback if that file is missing or
+invalid).
 
 Usage: python3 scripts/update_yahoo.py [business|world|all]
 Outputs: feeds/yahoo-business.xml, feeds/yahoo-world.xml
 """
 import copy
+import json
 import re
 import sys
 import unicodedata
@@ -31,6 +34,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_ITEMS = 200
+CONFIG_PATH = ROOT / "config" / "yahoo-excluded.json"
 
 FEEDS = {
     "business": {
@@ -136,10 +140,29 @@ def fetch(url):
         return res.read()
 
 
+def load_excluded(name, cfg):
+    """Excluded publishers for one feed, from config/yahoo-excluded.json.
+
+    The JSON file is the editable source of truth (the Muse space for
+    picking excluded media writes it); the embedded lists are only a
+    fallback so a broken config cannot silently unfilter the feed.
+    """
+    try:
+        data = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+        groups = data[name]
+        names = [s for group in groups.values() for s in group]
+        if not all(isinstance(s, str) and s.strip() for s in names):
+            raise ValueError("publisher names must be non-empty strings")
+        return {normalise(s) for s in names}
+    except Exception as e:
+        print(f"[{name}] using embedded exclusion list ({e})", file=sys.stderr)
+        return {
+            normalise(s) for group in cfg["excluded_sources"].values() for s in group
+        }
+
+
 def update_feed(name, cfg):
-    excluded = {
-        normalise(s) for group in cfg["excluded_sources"].values() for s in group
-    }
+    excluded = load_excluded(name, cfg)
     feed_path = ROOT / cfg["feed_path"]
     try:
         source_root = parse_feed(fetch(cfg["source_url"]))
