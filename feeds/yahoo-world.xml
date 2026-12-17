@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:07:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:12:54 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,33 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>米議会、大統領拒否権覆す　エプスタイン文書の開示法成立(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/2dec6d76aa53c2b2aafbe2e4d3525e71978c9058?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 20:12:54 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/2dec6d76aa53c2b2aafbe2e4d3525e71978c9058/comments</comments>
+      <description>【ワシントン共同】米上下両院は17日、少女らの性的人身売買罪で起訴されて自殺した富豪エプスタイン氏に関する資料を政府に追加開示させる法案をそれぞれ3分の2以上の賛成で再可決し、同法は成立した。トランプ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/2dec6d76aa53c2b2aafbe2e4d3525e71978c9058</guid>
+    </item>
+    <item>
+      <title>富豪文書「隠すこと何もない」とトランプ氏(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/554c5f4c00825151d126d31be91937276b41017b?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 20:11:22 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/554c5f4c00825151d126d31be91937276b41017b/comments</comments>
+      <description>【ワシントン共同】トランプ米大統領は17日、自身が行使した拒否権を上下両院が覆して富豪エプスタイン氏に関する資料の開示法が成立したことを受け「隠すことは何もない」と述べた。南部フロリダ州の会合で語った</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/554c5f4c00825151d126d31be91937276b41017b</guid>
+    </item>
+    <item>
+      <title>フランス暴動騒ぎでの「犯人捜し」…「民族、人種、宗教」を政治的タブーとする３つの背景、大統領候補の立ち位置は？(Wedge（ウェッジ）)</title>
+      <link>https://news.yahoo.co.jp/articles/6d36a188c99dccd1e81a9c2521fd29817e4e1516?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 20:00:36 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00141406-wedge-000-1-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/6d36a188c99dccd1e81a9c2521fd29817e4e1516/comments</comments>
+      <description>ウォールストリート・ジャーナル紙が、「フランスは長年の間、人種について語ることを避けてきたが、暴動騒ぎでの『犯人捜し』は、これを変えようとする新たなアプローチの前兆かもしれない」と指摘する長文の解説記</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6d36a188c99dccd1e81a9c2521fd29817e4e1516</guid>
+    </item>
     <item>
       <title>米富豪文書開示法案、拒否権覆し成立(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/3861ae96ad1637c151f0e76160fb5b329e70de21?source=rss</link>
