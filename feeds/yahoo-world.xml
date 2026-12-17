@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:22:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:12:50 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,60 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>米データセンターの送電停止も　計画停電回避へ送電網機関が見解(AP通信)</title>
+      <link>https://news.yahoo.co.jp/articles/f3e544488165084b3d74f06c099504e5c11a82d4?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 05:12:50 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010006-aptsushinv-000-1-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/f3e544488165084b3d74f06c099504e5c11a82d4/comments</comments>
+      <description>ハリスバーグ、ペンシルベニア州、12月17日 (AP) ー 全米最大の送電網運用機関は16日、来夏の最も暑い時期にワシントン都市圏全体で計画停電を実施するのを避けるため、データセンターへの送電を停止せ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/f3e544488165084b3d74f06c099504e5c11a82d4</guid>
+    </item>
+    <item>
+      <title>マカオの新規住宅ローン承認額が2ヶ月ぶり下落…2026年10月(マカオ新聞)</title>
+      <link>https://news.yahoo.co.jp/articles/96ebe27919e6c04cd00470765dd904d4c0d37557?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 05:10:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00015001-macau-000-1-view.jpg?pri=l&amp;w=450&amp;h=337&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/96ebe27919e6c04cd00470765dd904d4c0d37557/comments</comments>
+      <description>マカオ金融管理局が12月15日に公表した今年（2026年）10月の住宅および商業物件向けローン関連統計によると、対前月の新規ローン承認額は住宅不動産向けが2ヶ月ぶり下落、商業不動産向けが5ヶ月連続下落</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/96ebe27919e6c04cd00470765dd904d4c0d37557</guid>
+    </item>
+    <item>
+      <title>英BBC財源確保で全世帯徴収へ　バーナム首相が見直し計画に言及(AP通信)</title>
+      <link>https://news.yahoo.co.jp/articles/0912c1a43fd4417392a49ecfac94f07e961e2e91?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 05:07:31 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010005-aptsushinv-000-1-view.jpg?pri=l&amp;w=450&amp;h=448&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/0912c1a43fd4417392a49ecfac94f07e961e2e91/comments</comments>
+      <description>マイアミ、フロリダ州、12月17日 (AP) ー 英政府は16日、BBC（英国放送協会）の財源確保の仕組みを全面的に見直し、財務の安定性を高めるため受信料を全世帯対象の賦課金に置き換えると発表した。 </description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0912c1a43fd4417392a49ecfac94f07e961e2e91</guid>
+    </item>
+    <item>
+      <title>ウクライナとロシア、最大規模の捕虜交換　米特使が立ち会う(BBC News)</title>
+      <link>https://news.yahoo.co.jp/articles/b75e754c0a37ce92286715989c019614b4af2347?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 05:04:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-57778994-bbc-000-1-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/b75e754c0a37ce92286715989c019614b4af2347/comments</comments>
+      <description>ロシアとウクライナは15日と16日、ベラルーシで双方の捕虜計2004人を交換した。16日の交換には、アメリカの特使スティーヴ・ウィトコフ氏とジャレッド・クシュナー氏が立ち会った。双方は15日に捕虜50</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b75e754c0a37ce92286715989c019614b4af2347</guid>
+    </item>
+    <item>
+      <title>インド「白骨街道」歩き記憶残す　日本兵敗走、報道写真家CF募集(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/1886c83dad0613255f3d9e727f6b98c8190f295a?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 04:55:39 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000137-kyodonews-000-2-view.jpg?pri=l&amp;w=450&amp;h=347&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/1886c83dad0613255f3d9e727f6b98c8190f295a/comments</comments>
+      <description>第2次大戦中に日本軍がインド北東部の攻略を狙い惨敗したインパール作戦で、日本兵が敗走した「白骨街道」と呼ばれる道がある。インド国内でその一部とされる約200キロを愛知県出身の報道写真家武馬怜子さん（4</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/1886c83dad0613255f3d9e727f6b98c8190f295a</guid>
+    </item>
+    <item>
+      <title>米最高裁、トランプ氏に対するコラムニストへの賠償命令を再審理へ(BBC News)</title>
+      <link>https://news.yahoo.co.jp/articles/c9e9d1c1386efb23d21943a953217c9b61dbb32d?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 04:48:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-59383125-bbc-000-1-view.jpg?pri=l&amp;w=450&amp;h=252&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/c9e9d1c1386efb23d21943a953217c9b61dbb32d/comments</comments>
+      <description>アメリカの連邦最高裁判所は16日、元コラムニストのE・ジーン・キャロル氏がドナルド・トランプ米大統領を相手に起こした名誉毀損（きそん）訴訟で、トランプ氏に出された8300万ドル（約134億円）の賠償金</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c9e9d1c1386efb23d21943a953217c9b61dbb32d</guid>
+    </item>
     <item>
       <title>中国の地方幹部が出前配達員体験　共産党大会見据え(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/144689d59990f5b9df350300a24a33f2b9a83039?source=rss</link>
