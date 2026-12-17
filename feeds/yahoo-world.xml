@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:58:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:11:55 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>英首相「国を立て直す」10年間の国家戦略発表　若者バス運賃無料や公営住宅建設など(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/e2cdc2a39ef4bd6126a852bef021c568d5b77293?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 16:11:55 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000000-ann-000-9-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/e2cdc2a39ef4bd6126a852bef021c568d5b77293/comments</comments>
+      <description>生活費の高騰が問題となっているイギリスで、バーナム首相は今後10年間の国家戦略として交通や住宅への支援策を打ち出しました。英 バーナム首相「これはイギリスを立て直す計画です」 バーナム首相が17日に発</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e2cdc2a39ef4bd6126a852bef021c568d5b77293</guid>
+    </item>
     <item>
       <title>エヌビディア製を転売か　鴻海傘下企業から中国に(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/40f4fd06f6fdd7daeb967260f647c2651848e73d?source=rss</link>
