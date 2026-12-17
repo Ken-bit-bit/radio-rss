@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/business</link>
     <description>Yahoo!ニュース経済カテゴリから、車・バイク・乗りもの系と家計・マネー相談系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:07:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:00:47 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>為替相場　　18日（日本時間　3時）(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/0fe5c50958e9d1dc56bb7d91f31514bb39adef46?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 18:00:47 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/0fe5c50958e9d1dc56bb7d91f31514bb39adef46/comments</comments>
+      <description>3時現在 1ドル＝ 161円54銭～ 161円55銭 前日比 ＋0円62銭 1ユーロ＝ 173円06銭～ 173円08銭 前日比 ＋0円10銭</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0fe5c50958e9d1dc56bb7d91f31514bb39adef46</guid>
+    </item>
     <item>
       <title>米商務長官、フアンCEOを擁護(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/04ae884728629fdc0ef80076f35ff34ed349ccf2?source=rss</link>
@@ -1794,15 +1803,6 @@
       <comments>https://news.yahoo.co.jp/articles/7ab48c10150df683dc58057cfa03316a32ab832c/comments</comments>
       <description>すかいらーくレストランつが運営するイタリアンレストランの「グラッチェガーデンズ」は12月21日まで、すかいらーくアプリで対象メニュー5品が半額になる「半額クーポン祭り」を開催している。半額クーポン対象</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7ab48c10150df683dc58057cfa03316a32ab832c</guid>
-    </item>
-    <item>
-      <title>ゴンチャ、2色のおもちパールを合わせた「もっちり抹茶 ミルクティー」を発売(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/f6e4670927ae54b863b5e8ade7d2ad5416b59a5b?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 03:07:21 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00015004-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=337&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/f6e4670927ae54b863b5e8ade7d2ad5416b59a5b/comments</comments>
-      <description>ゴンチャは、2026年12月28日から、新年の「初茶」として「もっちり抹茶 ミルクティー」を国内の全店舗で期間限定販売する。ららぽーと豊洲店、秋葉原中央通り店では、12月21日から先行販売する。【ゴン</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/f6e4670927ae54b863b5e8ade7d2ad5416b59a5b</guid>
     </item>
   </channel>
 </rss>
