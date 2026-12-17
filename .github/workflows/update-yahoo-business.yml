@@ -3,7 +3,7 @@ name: Update Yahoo business RSS feed
 on:
   schedule:
     # Every 30 minutes (offset from :00/:30 to avoid the rush)
-    - cron: "7,37 * * * *"
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
 
 permissions:
