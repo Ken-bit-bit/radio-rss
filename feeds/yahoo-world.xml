@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:11:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:22:11 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>ペルーで大規模土砂崩れ　13人死亡　エルニーニョ現象で全国に非常事態宣言発令中(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/208f940ccaba94d15f810c68811a19cf474ac20d?source=rss</link>
+      <pubDate>Thu, 17 Dec 2026 18:22:11 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/208f940ccaba94d15f810c68811a19cf474ac20d/comments</comments>
+      <description>エルニーニョ現象に伴い非常事態宣言が出されている南米ペルーで大規模な土砂崩れが発生し、少なくとも13人が死亡、12人がけがをしました。 ペルーの国立民間防衛研究所によりますと、アンデス地方で豪雨が続く</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/208f940ccaba94d15f810c68811a19cf474ac20d</guid>
+    </item>
     <item>
       <title>英首相「国を立て直す」10年間の国家戦略発表　若者バス運賃無料や公営住宅建設など(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/e2cdc2a39ef4bd6126a852bef021c568d5b77293?source=rss</link>
