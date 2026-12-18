@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/business</link>
     <description>Yahoo!ニュース経済カテゴリから、車・バイク・乗りもの系と家計・マネー相談系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:12:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:30:33 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,33 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>お金が勝手に増える人が絶対にやらないこと、ワースト2は「チマチマ節約」、ではワースト1は？(ダイヤモンド・オンライン)</title>
+      <link>https://news.yahoo.co.jp/articles/5b1556034b7a2d032c439aedfb54b2f36725d748?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 23:30:33 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00406068-diamond-000-1-view.jpg?pri=l&amp;w=450&amp;h=236&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/5b1556034b7a2d032c439aedfb54b2f36725d748/comments</comments>
+      <description>20年前、当時ほとんど知られていなかったインデックス投資（今でいうオルカン）をいち早く紹介し、ブームにした勝間和代。当時、その教えに従って投資を続けた読者の中には、約20年間で資産が数百万円、数千万円</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5b1556034b7a2d032c439aedfb54b2f36725d748</guid>
+    </item>
+    <item>
+      <title>米国の11月EV販売は横ばい、シェア6.3％に：27年は8％に加速予測、中古EV市場も拡大へ(オルタナ)</title>
+      <link>https://news.yahoo.co.jp/articles/d06ba6e71ad324455e308b7cabc1357d574cba64?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 23:30:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015000-alterna-000-2-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/d06ba6e71ad324455e308b7cabc1357d574cba64/comments</comments>
+      <description>記事のポイント①米国の11月の新車EV販売は0.2％減、シェアは6.3％に②27年のEV市場はシェア8%予測、補助金なしでも回復見通し③中古EV販売は56.3％増、27年はリース満了車が倍増へ 米国の</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d06ba6e71ad324455e308b7cabc1357d574cba64</guid>
+    </item>
+    <item>
+      <title>「ちゃんと仕事をする人にばっかり、仕事が回ってくるんだよな……」と疲れ切った人に、手放してほしいもの(ダイヤモンド・オンライン)</title>
+      <link>https://news.yahoo.co.jp/articles/4326fca0b18f2db0526fafd9af297b169918b0d1?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 23:21:18 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00405948-diamond-000-1-view.jpg?pri=l&amp;w=450&amp;h=236&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/4326fca0b18f2db0526fafd9af297b169918b0d1/comments</comments>
+      <description>真面目に働き、頼まれた仕事には誠実に向き合う。そんな働き方を続けてきた結果、いつの間にか自分ばかりが忙しくなってしまったという人もいるでしょう。仕事に対する真面目さを失うことなく、もう少し気持ちを楽に</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4326fca0b18f2db0526fafd9af297b169918b0d1</guid>
+    </item>
     <item>
       <title>老後「もっと早く変えておけばよかった」と悔やむ朝の悪習慣・ワースト1(ダイヤモンド・オンライン)</title>
       <link>https://news.yahoo.co.jp/articles/741d03bd8fb51f179079d2f1ceb87d61e92e1260?source=rss</link>
@@ -125,7 +152,7 @@
       <title>FRB理事解任「したい」　米大統領、影響力拡大狙う(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/367bd4a69023b38159ed650c2c6f252bca44bf7f?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 22:40:46 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000044-kyodonews-000-2-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000044-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/367bd4a69023b38159ed650c2c6f252bca44bf7f/comments</comments>
       <description>【ワシントン共同】トランプ米大統領は18日、南部フロリダ州で記者団に、連邦準備制度理事会（FRB）のリサ・クック理事を解任したいかどうかを問われ「（解任）したい」と述べた。トランプ氏は昨年8月、解任を</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/367bd4a69023b38159ed650c2c6f252bca44bf7f</guid>
@@ -1785,33 +1812,6 @@
       <comments>https://news.yahoo.co.jp/articles/0274b04d6eb19685c3d68cf20ba0dcfe68cbbb0e/comments</comments>
       <description>日銀の植田総裁は記者会見で、今後の利上げについて「毎回の会合で、経済や物価情勢を分析し、適切に政策を判断する」と述べた。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0274b04d6eb19685c3d68cf20ba0dcfe68cbbb0e</guid>
-    </item>
-    <item>
-      <title>2027年度の一般会計の歳出総額は140兆円超へ(NRI研究員の時事解説)</title>
-      <link>https://news.yahoo.co.jp/articles/886b2b7ae3adf8acecb17d7a11e0d1059f6ef04c?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 06:41:06 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015002-nrin-000-1-view.jpg?pri=l&amp;w=450&amp;h=408&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/886b2b7ae3adf8acecb17d7a11e0d1059f6ef04c/comments</comments>
-      <description>共同通信が17日に報じたところでは、2027年度予算案で一般会計の歳出総額が140兆円を超える見通しとなった。2026年度当初予算の122.3兆円を20兆円近く上回り、3年連続で過去最大を更新する。各</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/886b2b7ae3adf8acecb17d7a11e0d1059f6ef04c</guid>
-    </item>
-    <item>
-      <title>東証続伸、716円高　米国株高の流れ引き継ぐ(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/bdc71f48e937c4943f995155e63520d5f7da1687?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 06:40:44 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000168-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=302&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/bdc71f48e937c4943f995155e63520d5f7da1687/comments</comments>
-      <description>18日の東京株式市場の日経平均株価（225種）は続伸した。人工知能（AI）ビジネスの先行き不透明感が後退し、米国市場で主要株価指数がそろって大幅高となった流れを引き継いだ。 終値は前日比716円39銭</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bdc71f48e937c4943f995155e63520d5f7da1687</guid>
-    </item>
-    <item>
-      <title>今年のX’masケーキ経済効果695億円、廃棄ロス45億円　関大の宮本名誉教授が試算(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/2be220b480cd00b9c766216ac5718645eb092755?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 06:38:43 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000126-san-000-1-view.jpg?pri=l&amp;w=377&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/2be220b480cd00b9c766216ac5718645eb092755/comments</comments>
-      <description>今年のクリスマスケーキの経済効果が約695億3300万円に上るとの推計を、関西大の宮本勝浩名誉教授が発表した。一方で、売れ残りなどの廃棄による経済ロスについては約45億8900万円と試算。物価上昇の影</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/2be220b480cd00b9c766216ac5718645eb092755</guid>
     </item>
   </channel>
 </rss>

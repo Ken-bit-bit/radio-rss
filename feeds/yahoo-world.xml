@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:59:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:39:05 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>米民主「100日」で政権に攻勢　イランや関税巡り(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/bf4e60d9c9a51143bb3275671ee3c33c10295d4a?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 23:39:05 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000047-kyodonews-000-2-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/bf4e60d9c9a51143bb3275671ee3c33c10295d4a/comments</comments>
+      <description>【ワシントン共同】米上院民主党トップのシューマー院内総務は18日、民主党が上下両院で多数派となる来年1月3日の新議会発足を前に記者会見した。「最初の100日」でトランプ大統領による「イランとの破滅的な</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bf4e60d9c9a51143bb3275671ee3c33c10295d4a</guid>
+    </item>
     <item>
       <title>トランプ氏、貿易赤字巡り在韓米軍撤退警告(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/e814c41391b81454f2d2f515f9eb2babf2d12e6b?source=rss</link>
@@ -1802,15 +1811,6 @@
       <comments>https://news.yahoo.co.jp/articles/cc0598f4981995d292638c61c2cd5fed89e7bf8c/comments</comments>
       <description>アメリカたばこ大手のアルトリア・グループとJT＝日本たばこ産業はイギリスのたばこ大手インペリアル・ブランズに3度目の買収提案をしたと明らかにしました。買収額はおよそ6兆円にのぼるとみられます。アメリカ</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/cc0598f4981995d292638c61c2cd5fed89e7bf8c</guid>
-    </item>
-    <item>
-      <title>米上院、中国車の輸入・販売・製造を15年以上禁止する法案を可決──日本車にも影響の恐れ(Forbes JAPAN)</title>
-      <link>https://news.yahoo.co.jp/articles/29f97c66e225d169dec95893f82f6f5aa125117b?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 05:53:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00109829-forbes-000-1-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/29f97c66e225d169dec95893f82f6f5aa125117b/comments</comments>
-      <description>米上院は米国時間2026年12月16日、中国車の輸入、販売、製造を少なくとも15年間禁止する法案を全会一致で可決した。広範な規制を盛り込んだ法案は下院に差し戻され、下院は16日夜に上院修正案を審議した</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/29f97c66e225d169dec95893f82f6f5aa125117b</guid>
     </item>
   </channel>
 </rss>
