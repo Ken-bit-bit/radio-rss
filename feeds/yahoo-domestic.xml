@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:32:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:00:35 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,10 +14,82 @@
       <height>18</height>
     </image>
     <item>
+      <title>気象庁、北海道東方沖の地震で震源の深さは52キロ、マグニチュードは7.4に更新(ABEMA TIMES)</title>
+      <link>https://news.yahoo.co.jp/articles/0b6402421b35b12e4ced795034080ee9abc1f4c5?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 16:00:35 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-10298855-abemav-000-1-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/0b6402421b35b12e4ced795034080ee9abc1f4c5/comments</comments>
+      <description>気象庁は18日午後10時前に北海道東方沖で発生した地震について、規模などを更新しました。【映像】地震発生時の様子 気象庁は今回の地震を精査したところ、19日午前0時15分に震源の深さは40キロから52</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0b6402421b35b12e4ced795034080ee9abc1f4c5</guid>
+    </item>
+    <item>
+      <title>北海道で震度5強　震源の深さ40キロから52キロに更新(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/6511e49bff308f17ac56bbb34892939f6fe25ce1?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 15:57:53 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000002-ann-000-5-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/6511e49bff308f17ac56bbb34892939f6fe25ce1/comments</comments>
+      <description>気象庁は北海道で震度5強を観測した地震について、震源の深さを40キロから52キロに更新しました。 また、地震を精査した結果、「北海道・三陸沖後発地震注意情報」の発表基準に用いられるモーメントマグニチュ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6511e49bff308f17ac56bbb34892939f6fe25ce1</guid>
+    </item>
+    <item>
+      <title>地震規模をマグニチュード7.4に更新(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/0f0ad7818a8dea494b63047edb4a2ce36f04c9fa?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 15:57:47 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/0f0ad7818a8dea494b63047edb4a2ce36f04c9fa/comments</comments>
+      <description>気象庁は、北海道で震度5強を観測した地震の規模をマグニチュード（M）7.4に、震源の深さを52キロに更新した。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0f0ad7818a8dea494b63047edb4a2ce36f04c9fa</guid>
+    </item>
+    <item>
+      <title>後発地震注意情報、特別な備えを呼びかけ(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/80f7ba0bf0ee14251f94b5507fcb6d5f58b68ac6?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 15:55:18 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/80f7ba0bf0ee14251f94b5507fcb6d5f58b68ac6/comments</comments>
+      <description>北海道・三陸沖後発地震注意情報について気象庁と防災庁が19日未明に記者会見を開き、大規模地震発生の可能性が平常時より高まっているとして、対象地域では1週間、すぐに逃げられる態勢の維持など、特別な備えを</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/80f7ba0bf0ee14251f94b5507fcb6d5f58b68ac6</guid>
+    </item>
+    <item>
+      <title>十分注意払い、日常生活継続をと防災相(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/147d7224ab19ff84a3032c6ef119a455ccc3e754?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 15:51:53 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/147d7224ab19ff84a3032c6ef119a455ccc3e754/comments</comments>
+      <description>細野豪志防災相は、北海道・三陸沖後発地震注意情報の発表を受け、自身のX（旧ツイッター）に「十分に注意を払い、備えを行いながら、冷静に落ち着いて、日常の生活や経済活動を継続してください」と投稿した。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/147d7224ab19ff84a3032c6ef119a455ccc3e754</guid>
+    </item>
+    <item>
+      <title>政府、午前1時45分から災害警戒会議(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/40e2c840e543552e97e605c643fa2ff96768bacb?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 15:49:38 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/40e2c840e543552e97e605c643fa2ff96768bacb/comments</comments>
+      <description>北海道・三陸沖後発地震注意情報の発表を受け、政府は、関係府省庁による災害警戒会議を19日午前1時45分から開くと発表した。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/40e2c840e543552e97e605c643fa2ff96768bacb</guid>
+    </item>
+    <item>
+      <title>北海道で震度5強、気象庁が緊急会見「1週間程度は注意、さらに強い揺れの可能性も」(ABEMA TIMES)</title>
+      <link>https://news.yahoo.co.jp/articles/98a8d7d87b21e0d7399c86f195cb914a23595a9a?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 15:48:17 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-10298848-abemav-000-1-view.jpg?pri=l&amp;w=450&amp;h=249&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/98a8d7d87b21e0d7399c86f195cb914a23595a9a/comments</comments>
+      <description>18日午後9時54分頃、北海道東方沖を震源とするマグニチュード（M）7.2（速報値）の地震があり、北海道別海町で最大震度5強を観測した。気象庁は19日午前0時に緊急記者会見を開き、今後1週間程度は同程</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/98a8d7d87b21e0d7399c86f195cb914a23595a9a</guid>
+    </item>
+    <item>
+      <title>北海道で震度5強　今後1週間程度は同じ規模の地震に注意　気象庁(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/aae4ec5b333e13a4d5fa06dffa8d12a6130ef893?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 15:38:05 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000001-ann-000-3-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/aae4ec5b333e13a4d5fa06dffa8d12a6130ef893/comments</comments>
+      <description>気象庁は北海道で震度5強を観測した地震について、揺れの強かった地域では今後1週間程度は同じ規模の地震に注意するよう呼び掛けました。 18日午後9時54分ごろ、北海道東方沖の深さ40キロを震源とするマグ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/aae4ec5b333e13a4d5fa06dffa8d12a6130ef893</guid>
+    </item>
+    <item>
       <title>北海道東方沖の地震を受け、気象庁が「北海道・三陸沖後発地震注意情報」を発表(産経新聞)</title>
       <link>https://news.yahoo.co.jp/articles/957beccacc48f3311da7dbd7d1ce6bef04cbfc80?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 15:32:06 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000001-san-000-1-view.jpg?pri=l&amp;w=450&amp;h=235&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000001-san-000-2-view.jpg?pri=l&amp;w=450&amp;h=235&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/957beccacc48f3311da7dbd7d1ce6bef04cbfc80/comments</comments>
       <description>気象庁は19日、北海道東方沖で18日に発生したマグニチュード（M）7.2（速報値）の地震を受け、巨大地震が発生する可能性が平時と比べて相対的に高まったとして「北海道・三陸沖後発地震注意情報」を発表した</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/957beccacc48f3311da7dbd7d1ce6bef04cbfc80</guid>
@@ -68,6 +140,15 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a5d2d03e30082d01c55b60640839eef73510c798</guid>
     </item>
     <item>
+      <title>北海道・東北・北陸で大荒れ天気…関東も20日から“警報級大雪”か(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 15:18:15 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-90206982-ann-000-2-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2/comments</comments>
+      <description>18日は冬型の気圧配置と寒気の影響で、北海道・東北・北陸を中心に大荒れの天気となりました。20日からは関東でも警報級の大雪となる可能性が出てきています。【動画】天気下り坂 あす雪への備えを!月曜日通勤</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2</guid>
+    </item>
+    <item>
       <title>後発地震注意情報を発表、4月以来3回目(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/dec8b79f28c9635e44e2a101980e209bed52e3e8?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 15:18:15 GMT</pubDate>
@@ -75,15 +156,6 @@
       <comments>https://news.yahoo.co.jp/articles/dec8b79f28c9635e44e2a101980e209bed52e3e8/comments</comments>
       <description>北海道別海町で震度5強を観測した地震で、気象庁は19日、北海道・三陸沖後発地震注意情報を発表した。4月以来3回目。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/dec8b79f28c9635e44e2a101980e209bed52e3e8</guid>
-    </item>
-    <item>
-      <title>北海道・東北・北陸で大荒れ天気…関東も20日から“警報級大雪”か(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 15:18:15 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-90206982-ann-000-1-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2/comments</comments>
-      <description>18日は冬型の気圧配置と寒気の影響で、北海道・東北・北陸を中心に大荒れの天気となりました。20日からは関東でも警報級の大雪となる可能性が出てきています。【動画】天気下り坂 あす雪への備えを!月曜日通勤</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2</guid>
     </item>
     <item>
       <title>北海道で震度5強、どこで起きた？ 震源値の分析で日米に約60キロのズレ 「後発地震注意情報」の発表を左右…背景に北方領土 専門家が解説(ABEMA TIMES)</title>
@@ -134,18 +206,18 @@
       <title>北海道震度5強、中標津町役場で天井の一部落下もけが人なし　道は災害対策連絡本部を設置(産経新聞)</title>
       <link>https://news.yahoo.co.jp/articles/c78b64bebe0287602c8840bc5f087d300ef08d11?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 14:28:13 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000215-san-000-1-view.jpg?pri=l&amp;w=450&amp;h=235&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000215-san-000-2-view.jpg?pri=l&amp;w=450&amp;h=235&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/c78b64bebe0287602c8840bc5f087d300ef08d11/comments</comments>
       <description>北海道東方沖を震源とする最大震度5強の地震を受け、北海道は18日午後9時55分に災害対策連絡本部を設置した。オホーツク、釧路の両総合振興局、根室振興局、東京事務所にそれぞれ設けた地方連絡本部と連携して</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c78b64bebe0287602c8840bc5f087d300ef08d11</guid>
     </item>
     <item>
-      <title>【速報中】北海道・別海町で震度5強(テレビ朝日系（ANN）)</title>
+      <title>【速報中】北海道・別海町で震度5強　気象庁が「北海道・三陸沖　後発地震注意情報」発表(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/e7ee3faa5f69644686fe9a94135117bdacc96dfe?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 14:21:16 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-90206979-ann-000-6-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-90206979-ann-000-8-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/e7ee3faa5f69644686fe9a94135117bdacc96dfe/comments</comments>
-      <description>18日午後9時55分ごろ、北海道地方で震度5強の地震がありました。若干の海面変動があっても津波被害の心配はありません。</description>
+      <description>18日午後9時55分ごろ、北海道地方で震度5強の地震がありました。気象庁は今回の地震を受け、「北海道・三陸沖後発地震注意情報」を発表しました。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e7ee3faa5f69644686fe9a94135117bdacc96dfe</guid>
     </item>
     <item>
@@ -295,7 +367,7 @@
       <title>北海道で震度5強　震源地は北海道東方沖、マグニチュード7.2と推定　津波の心配なし(産経新聞)</title>
       <link>https://news.yahoo.co.jp/articles/4a7f210b27cb86862ad24db981f38d840ce4406e?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 13:26:41 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000210-san-000-2-view.jpg?pri=l&amp;w=450&amp;h=235&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000210-san-000-3-view.jpg?pri=l&amp;w=450&amp;h=235&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/4a7f210b27cb86862ad24db981f38d840ce4406e/comments</comments>
       <description>12月18日午後9時55分ごろ、北海道で震度5強の地震があった。気象庁によると、震源地は北海道東方沖、震源の深さは約40km。地震の規模はマグニチュード（M）7.2と推定される。津波の心配はないという</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4a7f210b27cb86862ad24db981f38d840ce4406e</guid>
@@ -355,12 +427,12 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/45a30d6c7e77c43c6e57c37d21b5240456daf32a</guid>
     </item>
     <item>
-      <title>北海道別海町で震度5強　後発地震注意情報を発表(共同通信)</title>
+      <title>北海道で震度5強、後発地震情報　気象庁、1週間注意必要(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/394dcce0a39a6fa9585f7d5e7def3ce1a1869f0f?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 13:13:57 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000288-kyodonews-000-7-view.jpg?pri=l&amp;w=450&amp;h=354&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000288-kyodonews-000-8-view.jpg?pri=l&amp;w=450&amp;h=354&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/394dcce0a39a6fa9585f7d5e7def3ce1a1869f0f/comments</comments>
-      <description>18日午後9時55分ごろ、北海道別海町で震度5強の地震があった。気象庁によると、震源地は北海道東方沖で、震源の深さは約40キロ。震度5弱を根室市などで観測。北海道から東日本の各地で揺れがあった。地震の</description>
+      <description>18日午後9時55分ごろ、北海道別海町で震度5強の地震があった。気象庁によると震源地は北海道東方沖で、震源の深さは52キロ。北海道から東日本の各地で揺れがあった。地震の規模を示すマグニチュード（M）は</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/394dcce0a39a6fa9585f7d5e7def3ce1a1869f0f</guid>
     </item>
     <item>
@@ -1737,78 +1809,6 @@
       <comments>https://news.yahoo.co.jp/articles/a53b7597f75b3abb1e987f35192e8eedf1fd27f2/comments</comments>
       <description>高市早苗首相は18日、7月の熊本地震で被災した熊本県の農業協同組合（JA）幹部や県のPRキャラクター「くまモン」と官邸で面会した。復興に向けた取り組みを聞き「大変だと思うが頑張ってほしい」と激励した。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a53b7597f75b3abb1e987f35192e8eedf1fd27f2</guid>
-    </item>
-    <item>
-      <title>自衛隊員死亡の“私的訓練” なぜ殺人でなく「傷害」で逮捕？  弁護士が解説(弁護士ドットコムニュース)</title>
-      <link>https://news.yahoo.co.jp/articles/ccbcfac729542b545713519b57aef58a74f405c1?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:10:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00021671-bengocom-000-1-view.jpg?pri=l&amp;w=450&amp;h=337&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/ccbcfac729542b545713519b57aef58a74f405c1/comments</comments>
-      <description>陸上自衛隊のOBが企画した「私的な訓練」に参加した3等陸尉の男性が死亡した問題で、長野県警は12月17日、指導役だったOBと現役の自衛官の計5人を、傷害の疑いで逮捕しました。亡くなった男性自衛隊員の母</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ccbcfac729542b545713519b57aef58a74f405c1</guid>
-    </item>
-    <item>
-      <title>日本語教育112億円で調整、来年度予算(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/6e16bfa0d679bd4657da732fef1aa1843499cd2c?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:08:11 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/6e16bfa0d679bd4657da732fef1aa1843499cd2c/comments</comments>
-      <description>文部科学省が2027年度予算案で、日本語教育支援の総合パッケージに112億円を計上する方向で最終調整していることが18日、関係者への取材で分かった。来日直後の子どもたちが通う初期日本語指導教室の支援が</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6e16bfa0d679bd4657da732fef1aa1843499cd2c</guid>
-    </item>
-    <item>
-      <title>自ら「煙が出ている」と110番通報…集合住宅の自宅の一室に放火して室内を全焼させた疑い 56歳無職の女を逮捕(東海テレビ)</title>
-      <link>https://news.yahoo.co.jp/articles/f54fca06042ac1302c4d6eb10adc8f5ca4297961?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:05:51 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-90049890-tokaiv-000-1-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/f54fca06042ac1302c4d6eb10adc8f5ca4297961/comments</comments>
-      <description>集合住宅の一室が全焼しこの部屋に住む56歳の女が放火の疑いで逮捕されました。 警察によりますと、無職の小林弥生容疑者(56)は17日午後8時前、名古屋市名東区朝日が丘の集合住宅で自宅の一室に火を放ち、</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/f54fca06042ac1302c4d6eb10adc8f5ca4297961</guid>
-    </item>
-    <item>
-      <title>ナナちゃん人形のほど近くに「リユースショップ」オープン　名鉄バスターミナルビルの1階を「リユース」(メ〜テレ（名古屋テレビ）)</title>
-      <link>https://news.yahoo.co.jp/articles/68549f08b82cda1ab85aebb60911674215131b7b?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:04:01 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-90038488-nbnv-000-1-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/68549f08b82cda1ab85aebb60911674215131b7b/comments</comments>
-      <description>名鉄による名古屋駅エリアの再開発計画が見直しとなる中、エリアに新たな魅力を生み出そうと、リユースショップがオープンします 名鉄百貨店メンズ館が入っていた、名鉄バスターミナルビルの1階に19日オープンす</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/68549f08b82cda1ab85aebb60911674215131b7b</guid>
-    </item>
-    <item>
-      <title>事務局元3幹部不正認める　福岡百条委、1月に知事証人尋問(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/3209e160159ec193cce339a5a92025019bb8ea53?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:02:22 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000199-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=284&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/3209e160159ec193cce339a5a92025019bb8ea53/comments</comments>
-      <description>福岡県議会事務局で法律問題を担当する「法務監」を務めた安武弘光氏ら事務局元幹部3人は18日、高額な海外視察の不正支出問題を巡る調査特別委員会（百条委員会）の証人尋問で、いずれも不正を行っていたことを認</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3209e160159ec193cce339a5a92025019bb8ea53</guid>
-    </item>
-    <item>
-      <title>千葉・八千代市長が公務復帰　がん転移手術で11月から療養「市民の言葉が治療の支えに」(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/256a08f581b0abc2a7393306001d450b3fcd3423?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:00:28 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000140-san-000-1-view.jpg?pri=l&amp;w=450&amp;h=235&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/256a08f581b0abc2a7393306001d450b3fcd3423/comments</comments>
-      <description>千葉県八千代市は18日、リンパ節に転移したがん手術のため療養していた服部友則市長（69）が同日、登庁による公務を再開したと発表した。市長は「今後は治療や健康管理に努めながら公務に取り組む」としている。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/256a08f581b0abc2a7393306001d450b3fcd3423</guid>
-    </item>
-    <item>
-      <title>武居智久元海上幕僚長　時宜を得た安保3文書改定　「拒否力」前面も画期的(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/047a11f0e5f6629a4faf14d4626ab821f6a3a9f5?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 07:59:47 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000139-san-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/047a11f0e5f6629a4faf14d4626ab821f6a3a9f5/comments</comments>
-      <description>令和4年の安全保障関連3文書策定時の想定を超える速さで国際社会が変質している。現行計画では防衛上のニーズを賄えず、前倒しの改定は時宜を得たものだ。外交力やこれを裏付ける防衛力など6つの力を有機的に結び</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/047a11f0e5f6629a4faf14d4626ab821f6a3a9f5</guid>
-    </item>
-    <item>
-      <title>政府、改定安保3文書を決定　新しい戦い方へ、防衛力を変革、原潜導入「9年度中結論」(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/0c5346d1f02bf5617a28e00efa50d15c1f1b7d72?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 07:59:05 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000138-san-000-3-view.jpg?pri=l&amp;w=450&amp;h=279&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/0c5346d1f02bf5617a28e00efa50d15c1f1b7d72/comments</comments>
-      <description>政府は18日、新たな国家安全保障戦略など安保関連3文書を閣議決定した。人工知能（AI）や無人機（ドローン）などを活用した「新しい戦い方」に対応するため、防衛力の抜本的な強化、変革を掲げた。反撃能力（敵</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0c5346d1f02bf5617a28e00efa50d15c1f1b7d72</guid>
     </item>
   </channel>
 </rss>
