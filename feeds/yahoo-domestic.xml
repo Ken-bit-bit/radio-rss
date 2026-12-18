@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:14:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:47:27 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>余った牛乳、タンパク源に　脱脂粉乳プロテイン脚光(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/8148d994be10c3a95d961d70b25df0d912dfa2db?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 20:47:27 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000016-kyodonews-000-2-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/8148d994be10c3a95d961d70b25df0d912dfa2db/comments</comments>
+      <description>牛乳消費が低迷する中、余剰生乳を使ったバター生産の副産物である脱脂粉乳が新たなタンパク源として脚光を浴びている。熱視線の先にあるのは、世界的に拡大するプロテイン市場だ。チーズ製造で生まれる乳清（ホエイ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8148d994be10c3a95d961d70b25df0d912dfa2db</guid>
+    </item>
     <item>
       <title>「北海道・三陸沖後発地震注意情報」発表 「特別な注意」は25日まで(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/37088dd0aebb645f03f62d29120a2b2af9551890?source=rss</link>
@@ -1800,15 +1809,6 @@
       <comments>https://news.yahoo.co.jp/articles/271b78b3680f166aae6c4986b50bfa377e5a6b55/comments</comments>
       <description>最高検は18日、スマートフォンなどのデータ提供命令を拒んだとして刑事訴訟法違反罪で起訴した全国の6件について、全ての起訴を同日付で取り消したと発表した。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/271b78b3680f166aae6c4986b50bfa377e5a6b55</guid>
-    </item>
-    <item>
-      <title>全裸で塾侵入や殺人など10の罪　男に懲役28年判決　さいたま地裁(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/d9640650d54593ab958818005e85efe9faa6cf16?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:25:37 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000067-ann-000-4-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/d9640650d54593ab958818005e85efe9faa6cf16/comments</comments>
-      <description>埼玉県草加市の学習塾に全裸で侵入したほか、殺人など10の罪に問われた男に、さいたま地裁は懲役28年の判決を言い渡しました。 西村大輔被告は去年4月、さいたま市の路上で乗用車で原付バイクに追突し、男性（</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d9640650d54593ab958818005e85efe9faa6cf16</guid>
     </item>
   </channel>
 </rss>
