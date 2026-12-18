@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:51:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:02:32 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,24 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>米移民、72年ぶり流出超過　人口増加率は過去最低(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/356b45da8d0badb17d49516ad8e12274a00bc97e?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 01:02:32 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000068-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/356b45da8d0badb17d49516ad8e12274a00bc97e/comments</comments>
+      <description>【ロサンゼルス共同】米国勢調査局は17日、2025年7月からの1年間で、米国の移民が1954年以来72年ぶりに流出超過に転じたと発表した。トランプ政権の強硬な移民政策が影響した。人口増加率は0.15％</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/356b45da8d0badb17d49516ad8e12274a00bc97e</guid>
+    </item>
+    <item>
+      <title>NY地下鉄の中国人男性暴行死で新映像　逃げても馬乗りで暴行　訴追17歳は無罪主張(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/0e4d2a18c74d6ab8a4d0e3857a397b73bcc93146?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 00:52:58 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000017-ann-000-3-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/0e4d2a18c74d6ab8a4d0e3857a397b73bcc93146/comments</comments>
+      <description>先月アメリカ・ニューヨークの地下鉄で、中国人移民の調理師、リャン・ジエツァイさん（42）が首を踏みつけられるなどの激しい暴行を受け、今月4日に死亡した事件。 法廷で事件当時の防犯カメラの映像が公開され</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0e4d2a18c74d6ab8a4d0e3857a397b73bcc93146</guid>
+    </item>
     <item>
       <title>英首相「国を立て直す」 10年間の国家戦略発表(ABEMA TIMES)</title>
       <link>https://news.yahoo.co.jp/articles/e67fab8b0496909199f51f7479b947eee85da788?source=rss</link>
@@ -71,7 +89,7 @@
       <title>トランプ氏、ラトニック商務長官の強硬な議会証言を称賛　「見事に自己弁護」(CNN.co.jp)</title>
       <link>https://news.yahoo.co.jp/articles/9a76480f2b077d3ff6d6907cbc2093fb49740b1c?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 00:05:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-35256574-cnn-000-2-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-35256574-cnn-000-3-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/9a76480f2b077d3ff6d6907cbc2093fb49740b1c/comments</comments>
       <description>（CNN） トランプ米大統領は17日、米半導体大手エヌビディアを巡る疑惑に関するラトニック商務長官の議会証言を称賛し、「見事に自己弁護した」と述べた。トランプ氏は緊迫した空気に包まれた上院銀行委員会の</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9a76480f2b077d3ff6d6907cbc2093fb49740b1c</guid>
