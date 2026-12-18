@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "radio-rss-bot"
           git config user.email "radio-rss-bot@users.noreply.github.com"
-          git add feeds/yahoo-business.xml feeds/yahoo-world.xml
+          git add feeds/yahoo-business.xml feeds/yahoo-world.xml feeds/yahoo-domestic.xml
           if git diff --cached --quiet; then
             echo "no change"
             exit 0
