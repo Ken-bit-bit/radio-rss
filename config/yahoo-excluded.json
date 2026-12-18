@@ -27,7 +27,12 @@
       "36Kr Japan",
       "THE GOLD ONLINE（ゴールドオンライン）",
       "webオートバイ",
-      "あたらしい経済"
+      "あたらしい経済",
+      "GQ JAPAN",
+      "WATCHNAVI Salon",
+      "WWDJAPAN.com",
+      "食品産業新聞社ニュースWEB",
+      "鉄道コム"
     ]
   },
   "world": {
@@ -48,7 +53,8 @@
       "ブラジル日報",
       "週プレNEWS",
       "BuzzFeed Japan",
-      "MEGABRASIL"
+      "MEGABRASIL",
+      "日本ファクトチェックセンター"
     ]
   },
   "domestic": {
@@ -68,6 +74,10 @@
       "読売テレビ",
       "西日本新聞me",
       "CBCテレビ"
+    ],
+    "other": [
+      "NEWSポストセブン",
+      "日本ファクトチェックセンター"
     ]
   }
 }
