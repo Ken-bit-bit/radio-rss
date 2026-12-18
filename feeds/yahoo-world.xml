@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:31:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:50:19 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,24 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>米大統領、在韓米軍の駐留経費負担増額要求(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/d3f5f8a33d48858b0dade273d583d9e378a65f0b?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 21:50:19 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/d3f5f8a33d48858b0dade273d583d9e378a65f0b/comments</comments>
+      <description>【ワシントン共同】トランプ米大統領は18日、在韓米軍について「4万5千人の兵士を派遣しているのに何も得られないのは不公平だ。われわれは対価を受け取るべきだ」と述べ、韓国側の駐留経費負担の増額を求めた。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d3f5f8a33d48858b0dade273d583d9e378a65f0b</guid>
+    </item>
+    <item>
+      <title>トランプ氏、来年の米朝首脳会談実現に期待(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/d27b43b593487736b81208a3f915f603d7aacb73?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 21:48:20 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/d27b43b593487736b81208a3f915f603d7aacb73/comments</comments>
+      <description>【ワシントン共同】トランプ米大統領は18日、北朝鮮の金正恩朝鮮労働党総書記との会談について「来年のある時期に予定されることになるだろう」と述べ、実現に期待を示した。場所や詳細などは説明しなかった。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d27b43b593487736b81208a3f915f603d7aacb73</guid>
+    </item>
     <item>
       <title>国連安保理、年内の次期事務総長選出を断念(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/c0ec6f4004b7b63745dfcf57e4800f692927f796?source=rss</link>
@@ -1792,24 +1810,6 @@
       <comments>https://news.yahoo.co.jp/articles/b65a9b614ecaa75a8bb19761d4487432fc6900cf/comments</comments>
       <description>ラゴス、ナイジェリア、12月17日 (AP) ー 西アフリカの隣国ニジェールが追放を命じたことを受け、数千人のアラブ系遊牧民がナイジェリアへ逃れており、多くが国境の町に到着して住民らは食料や避難所が必</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b65a9b614ecaa75a8bb19761d4487432fc6900cf</guid>
-    </item>
-    <item>
-      <title>米大統領、エプスタイン文書開示に拒否権(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/5f967b51e3c5cb17e0c9257ee7ef5494e9282775?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 05:19:20 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/5f967b51e3c5cb17e0c9257ee7ef5494e9282775/comments</comments>
-      <description>【ワシントン共同】トランプ米大統領は16日、少女らの性的人身売買罪で起訴されて自殺した富豪エプスタイン氏に関する資料の追加開示を政府に強制できるようにする法案に拒否権を行使した。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5f967b51e3c5cb17e0c9257ee7ef5494e9282775</guid>
-    </item>
-    <item>
-      <title>米立公園での銃器携帯を容認　　国立公園局､司法省に方針合わせる(AP通信)</title>
-      <link>https://news.yahoo.co.jp/articles/79a07b30c79e587d7c24d1cc68214887fb17fe2e?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 05:16:49 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010007-aptsushinv-000-2-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/79a07b30c79e587d7c24d1cc68214887fb17fe2e/comments</comments>
-      <description>コロンビア特別区、12月17日 (AP) ー 米国の国立公園で、ビジターセンターなどの建物の公共エリアで銃器の携帯が認められることになったと、国立公園局が16日に発表した。 同局によると、今回の変更は</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/79a07b30c79e587d7c24d1cc68214887fb17fe2e</guid>
     </item>
   </channel>
 </rss>
