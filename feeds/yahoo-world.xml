@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:56:00 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>フィリピンのドゥテルテ副大統領、罷免され公職追放　2028年大統領選に出られず(BBC News)</title>
+      <link>https://news.yahoo.co.jp/articles/c1570f07435a15a1874155bfaf2b8d1d0cc49c71?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 13:56:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-59815175-bbc-000-1-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/c1570f07435a15a1874155bfaf2b8d1d0cc49c71/comments</comments>
+      <description>フィリピン上院は17日、説明のつかない財産を蓄積したとして弾劾裁判にかけていたサラ・ドゥテルテ副大統領（48）に対し、有罪の評決を言い渡した。ドゥテルテ氏は罷免され、公職に就くことを禁止された。202</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c1570f07435a15a1874155bfaf2b8d1d0cc49c71</guid>
+    </item>
     <item>
       <title>民家に侵入しようとした体長4.5メートルの巨大ヘビ...太すぎる体が鉄格子に挟まり、まさかの事態に(ニューズウィーク日本版)</title>
       <link>https://news.yahoo.co.jp/articles/c46ee4792979851a2bbea0bda9f52b94368ded15?source=rss</link>
@@ -251,7 +260,7 @@
       <title>台湾めぐるトランプ氏の発言　中国政府が「不正確に引用」　米当局者「政策変更ない」(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/a00396d4d1379abe02b13193314e79dbdf6899f9?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 08:26:34 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000066-ann-000-4-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000066-ann-000-7-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/a00396d4d1379abe02b13193314e79dbdf6899f9/comments</comments>
       <description>米中首脳会談でのトランプ大統領の発言として中国外務省が発表した台湾に関する内容について、アメリカ政府当局者は「不正確だ」と指摘しました。 中国外務省は16日、アメリカ・フロリダ州で15日に行われた米中</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a00396d4d1379abe02b13193314e79dbdf6899f9</guid>
@@ -1800,15 +1809,6 @@
       <comments>https://news.yahoo.co.jp/articles/bb86784dca5d93a9b400288fc48c6d8f5dbafee5/comments</comments>
       <description>（ＣＮＮ） ロンドンでは今、ある帽子が最強の人気を誇っている。ユニオンジャックのニット帽だ。英国旗が描かれた、人目を引く鮮やかなニット帽が、ロンドン市内の肌寒い街路にあふれている。ソーシャルメディアが</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bb86784dca5d93a9b400288fc48c6d8f5dbafee5</guid>
-    </item>
-    <item>
-      <title>イギリス政府、国内全世帯がBBC受信料を払う新計画発表(BBC News)</title>
-      <link>https://news.yahoo.co.jp/articles/d403a4c84cb92ba2cdcbf807e4092bbd71c2bfb0?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 02:54:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-61193367-bbc-000-3-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/d403a4c84cb92ba2cdcbf807e4092bbd71c2bfb0/comments</comments>
-      <description>ケイト・ワネル政治記者イギリス政府は16日、公共放送BBCの年間受信料として国内全世帯に150ポンド（約3万1000円）を課す新計画を発表した。従来の年間180ポンドのテレビ受信料に代わるものとなる。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d403a4c84cb92ba2cdcbf807e4092bbd71c2bfb0</guid>
     </item>
   </channel>
 </rss>
