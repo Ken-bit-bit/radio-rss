@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/business</link>
     <description>Yahoo!ニュース経済カテゴリから、車・バイク・乗りもの系と家計・マネー相談系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:09:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:52:18 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,51 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>NY株、続伸して始まる(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/5509daa10abb5ac9d9bd1f7a335ffa35b355aaee?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 14:52:18 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/5509daa10abb5ac9d9bd1f7a335ffa35b355aaee/comments</comments>
+      <description>【ニューヨーク共同】18日のニューヨーク株式市場のダウ工業株30種平均は続伸し、午前9時45分現在は前日比207.31ドル高の4万9181.10ドルを付けた。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5509daa10abb5ac9d9bd1f7a335ffa35b355aaee</guid>
+    </item>
+    <item>
+      <title>NY株、続伸して始まる(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/c001e0c88349b1721ea095c04450f20ebfa2c2dc?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 14:49:48 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/c001e0c88349b1721ea095c04450f20ebfa2c2dc/comments</comments>
+      <description>【ニューヨーク共同】18日のニューヨーク株式市場のダウ工業株30種平均は続伸し、午前9時45分現在は前日比207.31ドル高の4万9181.10ドルを付けた。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c001e0c88349b1721ea095c04450f20ebfa2c2dc</guid>
+    </item>
+    <item>
+      <title>ファミマ印刷情報漏えいか　最大36万件、不正アクセス(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/e1dbbd0ad873fcf2366ca92a274bd37ebdcbf144?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 14:43:18 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/e1dbbd0ad873fcf2366ca92a274bd37ebdcbf144/comments</comments>
+      <description>ファミリーマートは18日、ファミマ店舗のコピー機に連動して、印刷できるスマートフォン向けサービスが不正アクセスを受けたと発表した。店舗で印刷するために顧客が登録した情報の一部が外部に漏えいした可能性が</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e1dbbd0ad873fcf2366ca92a274bd37ebdcbf144</guid>
+    </item>
+    <item>
+      <title>【北海道で震度5強】NTTドコモ、KDDI、ソフトバンク、楽天モバイル 影響なし(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/3af4fff2844421a4cbe3f57dc484753896107e0e?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 14:16:42 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000115-ann-000-3-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/3af4fff2844421a4cbe3f57dc484753896107e0e/comments</comments>
+      <description>18日午後9時55分ごろ、北海道地方で震度5強の地震がありました。 地震による通信への影響です。NTTドコモ、KDDI、ソフトバンク、楽天モバイルによりますと、この地震による影響はないとしています。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3af4fff2844421a4cbe3f57dc484753896107e0e</guid>
+    </item>
+    <item>
+      <title>米経常赤字39％増　7～9月期、2期連続拡大(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/58d694f48467bc77743b5d3fc3305f0814432b59?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 14:16:32 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/58d694f48467bc77743b5d3fc3305f0814432b59/comments</comments>
+      <description>【ワシントン共同】米商務省が18日発表した2026年7～9月期の経常収支の赤字額（季節調整済み）は3614億ドル（約58兆4千億円）となり、前期より39.0％増えた。赤字幅は2期連続で拡大し、第2次ト</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/58d694f48467bc77743b5d3fc3305f0814432b59</guid>
+    </item>
     <item>
       <title>ファミマ不正アクセスで情報36万件流出か(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/581f57f8b2a2eb77c945a0ffb79c8020bd063bd6?source=rss</link>
@@ -46,7 +91,7 @@
       <pubDate>Fri, 18 Dec 2026 14:04:04 GMT</pubDate>
       <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/e94254f73afb79f1e94e792fd266703b26e5fa16/comments</comments>
-      <description>自動車メーカーなどの労働組合が加盟する自動車総連は来年の春闘で過去最高となる月額1万5000円以上のベースアップを求める方針を明らかにしました。 自動車総連は今月18日、2027年の春闘に向けた取り組</description>
+      <description>自動車メーカーなどの労働組合が加盟する自動車総連は来年の春闘で過去最高となる月額1万5000円以上のベースアップを求める方針を明らかにしました。 自動車総連は今月18日に、2027年の春闘に向けた取り</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e94254f73afb79f1e94e792fd266703b26e5fa16</guid>
     </item>
     <item>
@@ -158,15 +203,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/1caa43e209c12c6bde0a90e30c3d086527bfcf72</guid>
     </item>
     <item>
-      <title>ガーミン最高峰「MARQ (Gen 3)」全6モデル｜128GBメモリに増設されて大型液晶、世界地図、音声入力対応に進化(WATCHNAVI Salon)</title>
-      <link>https://news.yahoo.co.jp/articles/b458c614b53e63d2238a4469413895d90e3bd110?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 12:20:06 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00010000-watchnavi-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/b458c614b53e63d2238a4469413895d90e3bd110/comments</comments>
-      <description>GPS機器メーカーとして創業し、現在は多岐にわたるデータ活用のプロフェッショナルとして世界に知られたアメリカ発のガーミンが、プレミアムGPSウオッチの「MARQ（マーク）」最新世代を発表した。新作「M</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b458c614b53e63d2238a4469413895d90e3bd110</guid>
-    </item>
-    <item>
       <title>JAL、A350-900 19号機が羽田到着　国内線仕様を最終受領(Aviation Wire)</title>
       <link>https://news.yahoo.co.jp/articles/baefe22450ecaa7a1c79ec1ef1fc1fe9f1cf588c?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 12:14:46 GMT</pubDate>
@@ -246,24 +282,6 @@
       <comments>https://news.yahoo.co.jp/articles/b0f019a5e56346e4b84089de87f14f717ea22f30/comments</comments>
       <description>文房具愛好家・古川耕の手書きをめぐる冒険文房具愛好家の古川 耕さんが、筆記具について解説しながら考察する人気連載。今回取り上げるのは、2011年に惜しまれながらも廃盤となり、今年、装い新たに復活したシ</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b0f019a5e56346e4b84089de87f14f717ea22f30</guid>
-    </item>
-    <item>
-      <title>新型ホンダ ZR-V e:HEVクロスツーリングは泥臭さゼロ！ 走りはプレミアム！(GQ JAPAN)</title>
-      <link>https://news.yahoo.co.jp/articles/b259a1d1d71b6de43b89b7e35435c07440e7a67f?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015002-gqjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/b259a1d1d71b6de43b89b7e35435c07440e7a67f/comments</comments>
-      <description>一部改良を受けたホンダの「ZR-V」に、特別仕様車「e:HEVクロスツーリングが設定された！ 『GQ JAPAN』ライフスタイルエディターのイナガキがリポートする。【写真を見る】新型ホンダ ZR-V </description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b259a1d1d71b6de43b89b7e35435c07440e7a67f</guid>
-    </item>
-    <item>
-      <title>新型ホンダ ZR-V e:HEVクロスツーリングの、無骨すぎない絶妙な匙加減とは？(GQ JAPAN)</title>
-      <link>https://news.yahoo.co.jp/articles/6f6c9d5f1f0e28bd726d9faf6764e25ad3019d08?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015001-gqjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/6f6c9d5f1f0e28bd726d9faf6764e25ad3019d08/comments</comments>
-      <description>一部改良を受けたホンダの「ZR-V」に、特別仕様車「e:HEVクロスツーリングが設定された！ 『GQ JAPAN』ライフスタイルエディターのイナガキがリポートする。【写真を見る】新型ホンダ ZR-V </description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6f6c9d5f1f0e28bd726d9faf6764e25ad3019d08</guid>
     </item>
     <item>
       <title>NTTドコモ 1000円分クオカード送付へ(ABEMA TIMES)</title>
@@ -365,15 +383,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d8a67c43ad604312b4d85f873f3df49d3f915c78</guid>
     </item>
     <item>
-      <title>ローソン、消費税減税にあわせ外食企業約20社監修の商品を発売へ　串カツ田中や布袋など(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/56620a580f470cb7d5fae5d1d89432e47230a5e1?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 10:20:19 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015024-ssnp-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/56620a580f470cb7d5fae5d1d89432e47230a5e1/comments</comments>
-      <description>ローソンは2027年4月から、約20社の外食企業と連携した監修商品を発売する。全国展開の商品に加え、北海道、東北、関東、中部、近畿、中四国、九州の各エリアで、地域の外食企業が監修した限定商品も販売する</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/56620a580f470cb7d5fae5d1d89432e47230a5e1</guid>
-    </item>
-    <item>
       <title>核燃料再処理工場、成し遂げたい　電事連会長、原発に不可欠(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/913d5b0360fc30f344160a61ebf4e3ae1463d5fe?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 10:13:58 GMT</pubDate>
@@ -453,15 +462,6 @@
       <comments>https://news.yahoo.co.jp/articles/ae793df16dad27387bf8584852b751f9f444620f/comments</comments>
       <description>三井物産は12月18日、取締役会で自己株式取得枠の拡大と新たな自己株式取得を決議したと発表した。2026年8月4日決議分の取得上限を2,000億円から3,000億円に引き上げ、新たに4,000億円の枠</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ae793df16dad27387bf8584852b751f9f444620f</guid>
-    </item>
-    <item>
-      <title>【ステーキのあさくま福袋】4644円・5400円・5724円の3種類、最大1万3912円相当の「2027HAPPY BAG」12月26日から販売(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/0bd588e4eb9068e3fdb11097e80e34f3e68af19f?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 10:03:54 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015023-ssnp-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/0bd588e4eb9068e3fdb11097e80e34f3e68af19f/comments</comments>
-      <description>ステーキのあさくまは12月26日、全国の「ステーキのあさくま」各店で「2027HAPPY BAG（福袋）」を数量限定で販売する。価格は税込4644円、5400円、5724円の3種類。コーンスープやドレ</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0bd588e4eb9068e3fdb11097e80e34f3e68af19f</guid>
     </item>
     <item>
       <title>税制大綱、経済界から評価の声相次ぐ　防衛財源には「社会全体で負担を」(テレビ朝日系（ANN）)</title>
@@ -608,15 +608,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b0fa28c6c75722da3a000753cae3319acb311aa5</guid>
     </item>
     <item>
-      <title>第一三共ヘルスケアが6年かけて新ブランド「レルダ」　EC起点で20〜30代を開拓(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/0d43551863d61033aec7412870d6fbf5c63d88f9?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 09:15:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578806-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/0d43551863d61033aec7412870d6fbf5c63d88f9/comments</comments>
-      <description>第一三共ヘルスケアは2027年2月24日、新スキンケアブランド「レルダ（RELDA）」を立ち上げる。肌の変化を感じ始める20代後半〜30代をターゲットに、肌の“自己回復力”に着目した皮膚科学研究と、香</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0d43551863d61033aec7412870d6fbf5c63d88f9</guid>
-    </item>
-    <item>
       <title>日経、1.8億円過大請求　広告料金、社長ら処分(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/3571d2a66b62ba937604a468986df04509a6b989?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 09:14:31 GMT</pubDate>
@@ -633,15 +624,6 @@
       <comments>https://news.yahoo.co.jp/articles/38002cf826f29375a011261e3ebebf153f82c90b/comments</comments>
       <description>コメの平均小売価格が1カ月ぶりに値上がりしました。 農林水産省によりますと、13日までの1週間に全国のスーパー約1000店で販売されたコメの平均価格は5キロあたり2734円で、前の週から30円値上がり</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/38002cf826f29375a011261e3ebebf153f82c90b</guid>
-    </item>
-    <item>
-      <title>化粧品「シロ」でクレカ全ケタやセキュリティーコードなど流出か　公式ECとアプリを一時停止(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/27befeb05d4037344caf91646d1d9acf1b5b50eb?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 09:14:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578851-wwdjapan-000-3-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/27befeb05d4037344caf91646d1d9acf1b5b50eb/comments</comments>
-      <description>コスメブランド「シロ（SHIRO）」を展開するシロは12月16日、外部サービスへの不正アクセスにより、EC「SHIRO オンラインストア」を利用した顧客のクレジットカード情報が流出した可能性があると発</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/27befeb05d4037344caf91646d1d9acf1b5b50eb</guid>
     </item>
     <item>
       <title>東京円、161円台前半(共同通信)</title>
@@ -669,33 +651,6 @@
       <comments>https://news.yahoo.co.jp/articles/d47741f1ef257b9e11ad86251eca5fcfe6665e14/comments</comments>
       <description>NECグループのシンクタンク、国際社会経済研究所は18日、人工知能（AI）を駆使し独力で事業を立ち上げる起業家「ソロプレナー」を支援する「ソロユニコーン・ラボラトリーズ東京」を設立した。前LINEヤフ</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d47741f1ef257b9e11ad86251eca5fcfe6665e14</guid>
-    </item>
-    <item>
-      <title>写真家・遠藤文香が銀座・蔦屋書店で個展「羊たちのゆくえ」、12月19日から(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/d84cd11fc86dfa057366317165309efe33911583?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 09:10:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02577971-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/d84cd11fc86dfa057366317165309efe33911583/comments</comments>
-      <description>銀座 蔦屋書店は12月19日〜2027年1月13日、写真家・遠藤文香の個展「羊たちのゆくえ ― 光と沈黙のあいだで Between light and silence, where the sheep</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d84cd11fc86dfa057366317165309efe33911583</guid>
-    </item>
-    <item>
-      <title>日本スポーツ協会、国スポの将来構想を提示　大塚製薬は競技現場の知見を生活者の健康づくりに(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/4f508859e8dfda9ad3f609384344330a410aac2a?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 09:08:06 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00010001-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=337&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/4f508859e8dfda9ad3f609384344330a410aac2a/comments</comments>
-      <description>日本スポーツ協会(JSPO)は12月14日、「JAPAN GAMES将来構想フォーラム」を東京都内で開催した。国民スポーツ大会(国スポ)の改革を通じ、スポーツの価値を地域や生活者へ広げる将来構想を示し</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4f508859e8dfda9ad3f609384344330a410aac2a</guid>
-    </item>
-    <item>
-      <title>大戸屋、国産黒毛和牛150g使用の「国産黒毛和牛のすき鍋」を3万食限定販売(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/74562de19c33344f03cd5095f17d7928fe32eddc?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 09:04:48 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015021-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/74562de19c33344f03cd5095f17d7928fe32eddc/comments</comments>
-      <description>大戸屋は12月25日、「国産黒毛和牛のすき鍋」を大戸屋ごはん処全店（フードコート店舗を除く）で3万食限定販売する。「国産黒毛和牛のすき鍋」の画像はこちら</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/74562de19c33344f03cd5095f17d7928fe32eddc</guid>
     </item>
     <item>
       <title>「こんな状況のままでは自分も働きたくない」サカナカケル3代目が挑む組織改革(ツギノジダイ)</title>
@@ -743,15 +698,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/08a9ba6a97cf722c46cf7d93802b6c14836d3c46</guid>
     </item>
     <item>
-      <title>日本に恋したパリジェンヌ　SNS総フォロワー数100万人超のクララ・ブランが切り開く新しいキャリア(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/0d07f810bfef0bb54c61a788354ce6aecbc24ea5?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02576901-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/0d07f810bfef0bb54c61a788354ce6aecbc24ea5/comments</comments>
-      <description>クリエイター、経営者、ディレクターなど、複数の肩書きを持つ“キャリアスラッシャー“は今や珍しいものではない。クララ・ブラン（Klara Blanc）も多数の顔を持つキャリアスラッシャーの1人だ。フラン</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0d07f810bfef0bb54c61a788354ce6aecbc24ea5</guid>
-    </item>
-    <item>
       <title>コメ5キロ2734円　4週ぶり値上がり(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/5e3b503f83ac2abfab31ed0a365d6d3f201bfff3?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 08:59:31 GMT</pubDate>
@@ -797,15 +743,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/566a8a136c5d7d9644af1367440457398a05ddf4</guid>
     </item>
     <item>
-      <title>ゴールドウイン渡辺社長「開発体制が遅れた」と反省の弁　「ザ・ノース・フェイス」成長に壁(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/3f204efcdea3071d99dc5a1b9e512116674cb319?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:45:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578709-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/3f204efcdea3071d99dc5a1b9e512116674cb319/comments</comments>
-      <description>主力事業「ザ・ノース・フェイス（THE NORTH FACE）」の不振を受けて、中期5カ年経営計画を取り下げたゴールドウインは18日、都内でメディアとアナリストに向けた説明会を開いた。渡辺貴生社長は「</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3f204efcdea3071d99dc5a1b9e512116674cb319</guid>
-    </item>
-    <item>
       <title>総裁記者会見：慎重な発言でメッセージ性は弱め(NRI研究員の時事解説)</title>
       <link>https://news.yahoo.co.jp/articles/279b97cb4ba11dafc37bed39f9921e10ebc2bf5d?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 08:40:48 GMT</pubDate>
@@ -822,15 +759,6 @@
       <comments>https://news.yahoo.co.jp/articles/e3f453b2e11a86a97228785eb9ea13b96660ff0c/comments</comments>
       <description>インテージは、このほど「2026年、売れたものランキング」を公表し、販売金額の前年同期比で「玩具メーカー菓子」が首位となった。 伸び率は47％増。推し活ブームの広がりやキャラクター関連商品の人気を背景</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e3f453b2e11a86a97228785eb9ea13b96660ff0c</guid>
-    </item>
-    <item>
-      <title>スターバックス、2027年干支「ひつじ」グッズなど15品発売　マグやベアリスタ、タンブラーなど(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/93b4a74b144ac54b1f2519ad2dff479e01095162?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:34:32 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015020-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=338&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/93b4a74b144ac54b1f2519ad2dff479e01095162/comments</comments>
-      <description>スターバックス コーヒー ジャパンは12月26日、全国のスターバックス店舗で、2027年の干支「ひつじ」をモチーフにしたグッズなどを発売する。【画像33点】スタバ新作グッズ15品全ラインアップ ベアリ</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/93b4a74b144ac54b1f2519ad2dff479e01095162</guid>
     </item>
     <item>
       <title>スズキが航空機製造に進出へ。国産の空飛ぶクルマを量産し、専用レーンを走るEV自動運転タクシー「Glydways」の開発支援も実施(スマートモビリティJP)</title>
@@ -858,15 +786,6 @@
       <comments>https://news.yahoo.co.jp/articles/61c103a3b38792e58acbd7b9882d261f8f259389/comments</comments>
       <description>「これ、買ってよかった！」かわいい雑貨や便利グッズが大好きな河合さんが、生活に彩りを添えるアイテムをご紹介します。【画像23枚】3COINSの「ミニ財布になるキーケース」貴重品をまるっと収納できて天才</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/61c103a3b38792e58acbd7b9882d261f8f259389</guid>
-    </item>
-    <item>
-      <title>「3000円出せば十分においしいワインに出合える」　「フィガロジャポン」金井洋介が手土産にしたいおすすめワイン6選(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/6daa84959445f208ac291beb84a5f157a972124b?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:30:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578515-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/6daa84959445f208ac291beb84a5f157a972124b/comments</comments>
-      <description>クリスマスや忘年会、新年会、年末年始の帰省など、人と集まる機会が増えるホリデーシーズン。場に華やかさを添える手土産として気が利いたワインを選びたいと思っても、産地やブドウの品種、価格帯もさまざま。今回</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6daa84959445f208ac291beb84a5f157a972124b</guid>
     </item>
     <item>
       <title>「ヱヴァンゲリヲン新劇場版」Netflix配信開始。今夜20時からYouTube特番も(AV Watch)</title>
@@ -930,15 +849,6 @@
       <comments>https://news.yahoo.co.jp/articles/cc7762292e99fd7ea85788d715fc73f6db1fffe6/comments</comments>
       <description>神奈川屈指の名門女子校から東京大学を経て、大手総合商社に入社した弥生さん。年収1500万円の安定した生活を送っていた彼女は、会社を辞めてライバーに転身した。TikTokライブ配信のデイリーランキングで</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/cc7762292e99fd7ea85788d715fc73f6db1fffe6</guid>
-    </item>
-    <item>
-      <title>【ファミリーマート】2027年の恵方巻予約開始　「銀座おのでら」「焼肉トラジ」監修商品、「鬼滅の刃」コラボ商品も登場(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/2412f5a84cc8e753a77086fc82a5f1c530e68713?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 08:05:08 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015018-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/2412f5a84cc8e753a77086fc82a5f1c530e68713/comments</comments>
-      <description>ファミリーマートは12月18日、2027年の恵方巻の予約受け付けを全国の店舗とファミマオンラインで開始した。定番の恵方巻や海鮮恵方巻などを展開するほか、「銀座おのでら」「焼肉トラジ」監修商品や、アニメ</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/2412f5a84cc8e753a77086fc82a5f1c530e68713</guid>
     </item>
     <item>
       <title>「2.5%＋α」を要求へ…36万人余りが加盟する全トヨタ労連 7年ぶりに“ベア目標”掲げる方針 月額1万5千円を水準に(東海テレビ)</title>
@@ -1013,15 +923,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/f2c61320033690ead61d97acd535e083772130b9</guid>
     </item>
     <item>
-      <title>三陽商会の新生「ハナエモリ」　1月にパリでデビューコレクションを披露(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/3fc618ff626020df9271ce5244828bd7638cb67f?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 07:45:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578665-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/3fc618ff626020df9271ce5244828bd7638cb67f/comments</comments>
-      <description>三陽商会は2027年1月22〜28日、27-28年秋冬シーズンから展開するウィメンズブランド「ハナエモリ（HANAE MORI）」のデビューコレクションを披露する。【画像】三陽商会の新生「ハナエモリ」</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3fc618ff626020df9271ce5244828bd7638cb67f</guid>
-    </item>
-    <item>
       <title>《りくりゅう》結婚＆紅白出演への反応に「大谷ハラスメント」の“既視感”…何も悪くないのに批判されてしまうワケ(東洋経済オンライン)</title>
       <link>https://news.yahoo.co.jp/articles/670ffc066a3fe2c17ae06aaba6aa90ac452a90a0?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 07:30:39 GMT</pubDate>
@@ -1031,15 +932,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/670ffc066a3fe2c17ae06aaba6aa90ac452a90a0</guid>
     </item>
     <item>
-      <title>「フリークス ストア」が「マーベル」コレクションを発売　「アベンジャーズ／ドゥームズデイ」や「スパイダーマン」のデザイン(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/119e67d582e2b76a070650d5cc12c845f5e7b0a7?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 07:30:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578604-wwdjapan-000-2-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/119e67d582e2b76a070650d5cc12c845f5e7b0a7/comments</comments>
-      <description>デイトナ・インターナショナルの「フリークス ストア（FREAK’S STORE）」は、映像事業「フリークスムービー（FREAK’S MOVIE）」監修のもと、映画「アベンジャーズ／ドゥームズデイ」のグ</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/119e67d582e2b76a070650d5cc12c845f5e7b0a7</guid>
-    </item>
-    <item>
       <title>年末年始の関空国際線の旅客数予想　出国ピークは今月２７日の見込み　行き先は韓国が最多(ABCニュース)</title>
       <link>https://news.yahoo.co.jp/articles/8956f33a994ddc6b5603568405135edde0f023af?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 07:27:50 GMT</pubDate>
@@ -1047,15 +939,6 @@
       <comments>https://news.yahoo.co.jp/articles/8956f33a994ddc6b5603568405135edde0f023af/comments</comments>
       <description>関西空港における年末年始期間の国際線旅客数の予想が発表され、出国のピークは今月２７日になる見込みです。北陸新幹線の全面開業に伴い特急「サンダーバード」廃止へ 並行在来線は運営継続の方針 ＪＲ西日本 関</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8956f33a994ddc6b5603568405135edde0f023af</guid>
-    </item>
-    <item>
-      <title>台湾版新幹線に「S0系」ベースの新型車両導入へ、JR東海・台湾高速鉄路が覚書を締結(鉄道コム)</title>
-      <link>https://news.yahoo.co.jp/articles/518370b5604f3a5b1ca5cfe24b7b6243f168d1fd?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 07:27:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10004345-tetsucom-000-1-view.jpg?pri=l&amp;w=450&amp;h=282&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/518370b5604f3a5b1ca5cfe24b7b6243f168d1fd/comments</comments>
-      <description>JR東海と台湾高速鉄路は12月18日、次期新幹線車両「S0系」をベースとした新型車両の導入に向けた検討を両社で進めることを目的に、覚書を締結したと発表しました。【イメージ画像】台湾高速鉄路が現在導入計</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/518370b5604f3a5b1ca5cfe24b7b6243f168d1fd</guid>
     </item>
     <item>
       <title>為替相場「政策判断の重要要因」と日銀総裁(共同通信)</title>
@@ -1074,15 +957,6 @@
       <comments>https://news.yahoo.co.jp/articles/9eb44c79ba609eafea59686fcb19d81d951e4740/comments</comments>
       <description>「シヤチハタ」と聞いて、多くの人が思い浮かべるのは、朱肉のいらないネーム印だろう。そんなシヤチハタが、化粧品事業に参入すると発表した。2027年春に新ブランドを立ち上げ、第1弾としてスキンケア製品を発</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9eb44c79ba609eafea59686fcb19d81d951e4740</guid>
-    </item>
-    <item>
-      <title>「マメ クロゴウチ」がブランド初のスニーカー　「ムーンスター」と協業(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/dff0b2e3cb302d50d6fdeacbc8c21f4cc2a1a935?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 07:15:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578312-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/dff0b2e3cb302d50d6fdeacbc8c21f4cc2a1a935/comments</comments>
-      <description>「マメ クロゴウチ（MAME KUROGOUCHI）」は12月23日、2027年春夏コレクションから「ムーンスター（MOONSTAR）」と協業したブランド初のスニーカーを発売する。学生服をテーマとする</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/dff0b2e3cb302d50d6fdeacbc8c21f4cc2a1a935</guid>
     </item>
     <item>
       <title>【2027年は金融株に期待できない？】億り人が警鐘を鳴らす「金利上昇のマイナス面」とは　今年の株予想が好成績だった資産6億円投資家は「個別銘柄からの撤退」を明かす(マネーポストWEB)</title>
@@ -1130,15 +1004,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8a582b500e574cde1f0beab5c01032a8d0f6f4e0</guid>
     </item>
     <item>
-      <title>【ほっかほっか亭】2027年の恵方巻3種を予約販売、新作「牛プルコギ巻」も登場(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/7f8f165e8359819b0ae9b38c0428da69e06e6c78?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 07:04:06 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015015-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=337&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/7f8f165e8359819b0ae9b38c0428da69e06e6c78/comments</comments>
-      <description>ほっかほっか亭は12月21日、2027年の節分に向けた「恵方巻」の店頭予約受付を開始する。2027年の節分は2月3日（水）で、今年の恵方は「北北西」だ。恵方巻は、店舗で炊き上げた国産米を使用した酢飯と</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7f8f165e8359819b0ae9b38c0428da69e06e6c78</guid>
-    </item>
-    <item>
       <title>映画「バックルームズ」27年3月にBD化。アトモス音声収録(AV Watch)</title>
       <link>https://news.yahoo.co.jp/articles/2f8295f2af3a385a0b27272ae6a4344ce876758c?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 07:00:00 GMT</pubDate>
@@ -1146,15 +1011,6 @@
       <comments>https://news.yahoo.co.jp/articles/2f8295f2af3a385a0b27272ae6a4344ce876758c/comments</comments>
       <description>A24史上No.1ヒットを記録した映画「バックルームズ」が2027年3月31日にBlu-ray＆DVD化される。価格はBD豪華版が8,800円、BD通常版が6,050円、DVDが4,400円。【画像】</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/2f8295f2af3a385a0b27272ae6a4344ce876758c</guid>
-    </item>
-    <item>
-      <title>「ポーター」が洋梨に着想を得た新作財布　立体的なキルトレザーを採用(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/3254e6b4764dd569682500acc4d33474bbe1c7c6?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 07:00:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578212-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/3254e6b4764dd569682500acc4d33474bbe1c7c6/comments</comments>
-      <description>吉田カバンの「ポーター（PORTER）」は12月19日、洋梨に着想を得た新作ウオレットシリーズ“ペア キルト（PEAR QUILT）”を発売する。オリジナルのキルトレザーを使用した財布やカードケースな</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3254e6b4764dd569682500acc4d33474bbe1c7c6</guid>
     </item>
     <item>
       <title>利上げは「適切なペース」と日銀総裁(共同通信)</title>
@@ -1182,15 +1038,6 @@
       <comments>https://news.yahoo.co.jp/articles/c73c872c7e8056423cebf395a5c2852c9da21de3/comments</comments>
       <description>企業が年末年始の長期休みを迎えるのを前に、政府は不正アクセスなどへの警戒と対策を呼びかけました。【映像】サイバーセキュリティー対策を呼びかける古川大臣 NCO＝国家サイバー統括室とIPA＝情報処理推進</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c73c872c7e8056423cebf395a5c2852c9da21de3</guid>
-    </item>
-    <item>
-      <title>スタバ新作「深煎り焙煎 ほうじ茶」「濃いくち 抹茶 クリーミー」フラペチーノ・ラテ発売(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/52c2f3bd51986812f54feba67834bdb136ed6493?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 06:47:18 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015014-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=337&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/52c2f3bd51986812f54feba67834bdb136ed6493/comments</comments>
-      <description>全国のスターバックス店舗（一部店舗を除く）は12月26日から、「深煎り焙煎 ほうじ茶 フラペチーノ」と「深煎り焙煎 ほうじ茶 ラテ」を発売する。いずれもTallサイズのみで、店内価格はフラペチーノが7</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/52c2f3bd51986812f54feba67834bdb136ed6493</guid>
     </item>
     <item>
       <title>利上げ「毎回の会合で判断」と日銀総裁(共同通信)</title>
@@ -1265,15 +1112,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d1c088d3de52dc3331fa37c407c9e962e0707966</guid>
     </item>
     <item>
-      <title>【かっぱ寿司】2027年の恵方巻全8種を予約開始、食べきりやすいハーフサイズも登場(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/c2b5fb62aff650d7116bb8c57ea86c5b1617209a?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 06:33:13 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015013-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=310&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/c2b5fb62aff650d7116bb8c57ea86c5b1617209a/comments</comments>
-      <description>かっぱ寿司は12月17日、2027年の恵方巻の予約受付を店舗、公式アプリ、WEB予約サイトで開始した。販売期間は2027年2月1日～3日を予定し、かっぱ寿司全店（一部改装中･休業中店舗を除く）で全8種</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c2b5fb62aff650d7116bb8c57ea86c5b1617209a</guid>
-    </item>
-    <item>
       <title>北陸新幹線の全面開業に伴い特急「サンダーバード」廃止へ　並行在来線は運営継続の方針　ＪＲ西日本(ABCニュース)</title>
       <link>https://news.yahoo.co.jp/articles/6e0fc3b795eb4abad441eb0e493e3aade05e19b6?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 06:32:33 GMT</pubDate>
@@ -1281,15 +1119,6 @@
       <comments>https://news.yahoo.co.jp/articles/6e0fc3b795eb4abad441eb0e493e3aade05e19b6/comments</comments>
       <description>ＪＲ西日本は北陸新幹線の全面開通に伴い、大阪～敦賀間を結ぶ特急「サンダーバード」を廃止する方針を明らかにしました。一方で、延伸ルートに並行する在来線については、運営を継続する方針です。「みせるモバイル</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6e0fc3b795eb4abad441eb0e493e3aade05e19b6</guid>
-    </item>
-    <item>
-      <title>ナリス化粧品「ルクエ」に乳液とクリームの機能を備えた濃密乳液が登場(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/ddf0ce9806c88bde9fed79878e84d56c28f1bc54?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 06:30:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578237-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/ddf0ce9806c88bde9fed79878e84d56c28f1bc54/comments</comments>
-      <description>ナリス化粧品は12月21日、スキンケアブランド「ルクエ（LUQUE）」から、乳液とクリームの機能を兼ね備えた濃密乳液“クリーム イン ミルク”（80g、4620円）をリニューアル発売する。全国のナリス</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ddf0ce9806c88bde9fed79878e84d56c28f1bc54</guid>
     </item>
     <item>
       <title>【ヤフコメで話題】「消費税減税前の駆け込み値上げ」「便乗値上げへの不信感」 - 減税と値上げの関係に注目集まる(Yahoo!ニュース オリジナル THE PAGE)</title>
@@ -1308,15 +1137,6 @@
       <comments>https://news.yahoo.co.jp/articles/21bed70dcfe751c24c3bcde6567fe55594ea8052/comments</comments>
       <description>日本たばこ産業は18日から、紙巻きたばこブランド「Peace（ピース）」の誕生80周年を記念したイベント「Peaceful Vol．02」を東京都港区の「Grand Hyatt Tokyo Madur</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/21bed70dcfe751c24c3bcde6567fe55594ea8052</guid>
-    </item>
-    <item>
-      <title>東武、鬼怒川温泉駅をリニューアル　待合室は「SL転車台」が見えるガラス張り空間に(鉄道コム)</title>
-      <link>https://news.yahoo.co.jp/articles/3e15ee3f9a78ce485247b2a054e972816aac9945?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 06:18:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10004344-tetsucom-000-1-view.jpg?pri=l&amp;w=450&amp;h=314&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/3e15ee3f9a78ce485247b2a054e972816aac9945/comments</comments>
-      <description>東武鉄道は12月17日、鬼怒川温泉駅をリニューアルすると発表しました。 本リニューアルは、「SL大樹」が2027年8月に運行開始10周年を迎えることにあわせて実施するもの。「日光・鬼怒川エリアの活性化</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3e15ee3f9a78ce485247b2a054e972816aac9945</guid>
     </item>
     <item>
       <title>タリーズ、10～40円値上げ　「本日のコーヒー」400円超に(テレビ朝日系（ANN）)</title>
@@ -1418,15 +1238,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/df13773c19d0ac1f921e8ca88e5c812b152e24fd</guid>
     </item>
     <item>
-      <title>江ノ電、鉄道125周年・バス100周年にあわせ「純金製フリーきっぷ」発売　有効期間はなんと「2年間」(鉄道コム)</title>
-      <link>https://news.yahoo.co.jp/articles/c86880ccafc9c3f4037bdda988a11a04cdf3eaa3?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 05:58:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10004343-tetsucom-000-1-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/c86880ccafc9c3f4037bdda988a11a04cdf3eaa3/comments</comments>
-      <description>江ノ島電鉄、江ノ電バスは12月18日、「江ノ電鉄道開業125周年・バス開業100周年記念純金フリーきっぷ」を発売すると発表しました。 本フリーきっぷは、2027年に江ノ島電鉄の鉄道線開業125周年、江</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c86880ccafc9c3f4037bdda988a11a04cdf3eaa3</guid>
-    </item>
-    <item>
       <title>ボンネットを高くすれば燃費悪化、低くすれば危険…自動車メーカーの「究極ジレンマ」とは？(Merkmal)</title>
       <link>https://news.yahoo.co.jp/articles/a8d02e03f969e73e361e4da0839061dbf2375eb8?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 05:51:00 GMT</pubDate>
@@ -1490,15 +1301,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6eb13c9bdd3cbdf7153afb667e4acaea9191eb48</guid>
     </item>
     <item>
-      <title>紀ノ国屋、光沢感のある生地にプリンアラモードを描いたエコバッグ「シャイニーバッグ」3色を発売(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/7212644597a16f84e32b8ebe218288661ea02630?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 05:33:54 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015012-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/7212644597a16f84e32b8ebe218288661ea02630/comments</comments>
-      <description>紀ノ国屋は、光沢感のある生地にプリンアラモードをデザインした「シャイニーバッグ」全3色を、2026年12月18日から紀ノ国屋公式オンラインストアで発売し、12月19日から対象店舗で順次販売する。【紀ノ</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7212644597a16f84e32b8ebe218288661ea02630</guid>
-    </item>
-    <item>
       <title>ソニー生命 元営業社員の不正な金銭受け取り　顧客被害が2億3000万円超に　さらに膨らむ可能性も(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/a12f04c9480a573014c41960407b28a8cc5e4869?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 05:33:03 GMT</pubDate>
@@ -1506,24 +1308,6 @@
       <comments>https://news.yahoo.co.jp/articles/a12f04c9480a573014c41960407b28a8cc5e4869/comments</comments>
       <description>ソニー生命は、営業社員が顧客からだまし取るなどした総額が2億3850万円に上ると発表しました。調査は進行中で、今後さらに被害額が膨らむ可能性があります。ソニー生命では、複数の営業社員が退職前に顧客に対</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a12f04c9480a573014c41960407b28a8cc5e4869</guid>
-    </item>
-    <item>
-      <title>「ディオール」の“リップ マキシマイザー”が進化　新作ティントやフレグランスも登場(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/3d33a6598219ec8f74d02ea813a8d525b5f85090?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 05:30:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578316-wwdjapan-000-2-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/3d33a6598219ec8f74d02ea813a8d525b5f85090/comments</comments>
-      <description>「ディオール（DIOR）」は2027年1月1日、“ディオール アディクト”からリニューアルしたリップマキシマイザー、新作リップティント、フレグランス2種を発売する。ディオール メイクアップ クリエイテ</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3d33a6598219ec8f74d02ea813a8d525b5f85090</guid>
-    </item>
-    <item>
-      <title>【ガストの福袋】オリジナルグッズや2,000円分の食事券入りで税込2,000円 「HAPPY BAG」発売(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/56fc016524dcd73311f52602e993307fde21fec2?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 05:21:14 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015011-ssnp-000-1-view.jpg?pri=l&amp;w=359&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/56fc016524dcd73311f52602e993307fde21fec2/comments</comments>
-      <description>ガストは12月22日、「HAPPY BAG」を全国の店舗で販売する。価格は税込2,000円。2027年の干支「ひつじ」に変身したネコロボのオリジナルトートバッグや、すかいらーくグループで使える2,00</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/56fc016524dcd73311f52602e993307fde21fec2</guid>
     </item>
     <item>
       <title>金利上昇でマイナス影響が大きい企業58.5％、半数近くに利上げ打診(マネーの達人)</title>
@@ -1535,15 +1319,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/f1cca0759fd559940b9b1cdcc8f748f89b6b5ca5</guid>
     </item>
     <item>
-      <title>ZOZO傘下の英リスト、新CEOにZOZO執行役員の乾卯太弘氏　エマ・マクフェラン氏はプレジデントに(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/3318af64cb054237c5e1038725697a786d1ed33c?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 05:10:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578484-wwdjapan-000-2-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/3318af64cb054237c5e1038725697a786d1ed33c/comments</comments>
-      <description>ZOZOは12月18日、英子会社のリスト（LYST）のCEOに、乾卯太弘（いぬい・うたひろ）執行役員（45）が2027年1月1日付で就任すると発表した。現CEOのエマ・マクフェラン（Emma McFe</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3318af64cb054237c5e1038725697a786d1ed33c</guid>
-    </item>
-    <item>
       <title>スマホから床暖房オンオフできるスマホHEMS　Nature Remo(家電 Watch)</title>
       <link>https://news.yahoo.co.jp/articles/4638e8c86233d0859bc85587f9fa634fae9843c1?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 05:04:00 GMT</pubDate>
@@ -1551,15 +1326,6 @@
       <comments>https://news.yahoo.co.jp/articles/4638e8c86233d0859bc85587f9fa634fae9843c1/comments</comments>
       <description>Natureは、スマホHEMS「Nature Remo E(ネイチャーリモイー)」「Nature Remo E2(ネイチャーリモイーツー)」の対応機器に、通信規格「ECHONET Lite」対応の床暖</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4638e8c86233d0859bc85587f9fa634fae9843c1</guid>
-    </item>
-    <item>
-      <title>ピエール・エルメ・パリ、1人用のクリスマス限定パティスリー5品を12月20日発売(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/d493fffd590f9c519bdb946951651aeef1cb053b?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 05:03:30 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015010-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/d493fffd590f9c519bdb946951651aeef1cb053b/comments</comments>
-      <description>ピエール･エルメ･パリでは、2026年クリスマスコレクション「invisible -Équilibre du goût-(アンヴィジブル ー味わいのバランスー)」より、ブティック店頭で購入できる一人用</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d493fffd590f9c519bdb946951651aeef1cb053b</guid>
     </item>
     <item>
       <title>総務省　サイバー攻撃への対策取りまとめ案公表　攻撃力の弱体化の取り組み強化(テレビ朝日系（ANN）)</title>
@@ -1587,15 +1353,6 @@
       <comments>https://news.yahoo.co.jp/articles/fd7817a8cdd83de4706f25ce8a39aeb2288dced4/comments</comments>
       <description>ミックスウェーブは、Campfire AudioのユニバーサルIEM「Cascara MK2」を2027年1月下旬に発売する。価格はオープンで、市場想定価格は99,000円前後。【この記事に関する別の</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/fd7817a8cdd83de4706f25ce8a39aeb2288dced4</guid>
-    </item>
-    <item>
-      <title>「ベリーテイジ」×「アンブロ」　90年代のドリルトップを現代的に再解釈(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/fcd435dc8ab2792ad697819a99a3974e9e4f33e8?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02577802-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/fcd435dc8ab2792ad697819a99a3974e9e4f33e8/comments</comments>
-      <description>「ベリーテイジ（VERYTAGE）」は12月24日、英国のフットボールブランド「アンブロ（UMBRO）」との初のコラボレーションアイテムを発売する。「ベリーテイジ」のデザイナーを務める河合淳が愛用して</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/fcd435dc8ab2792ad697819a99a3974e9e4f33e8</guid>
     </item>
     <item>
       <title>ルネサス エレクトロニクス、PLMのアラスを3,645億円で買収　製品データを一本化へ(ビジネス＋IT)</title>
@@ -1715,15 +1472,6 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c4f5bb67df20bbf1d850a8c6ff2f223c98605c6f</guid>
     </item>
     <item>
-      <title>紀ノ国屋、カップケーキチャーム付き「ミニミニバッグスイーツ」を発売(食品産業新聞社ニュースWEB)</title>
-      <link>https://news.yahoo.co.jp/articles/abcae425ef6bc9475b73eec855c5a00071dddb66?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 04:36:39 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015009-ssnp-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/abcae425ef6bc9475b73eec855c5a00071dddb66/comments</comments>
-      <description>紀ノ国屋は、「ミニミニバッグスイーツ」を2026年12月18日から公式オンラインストアで先行発売し、12月19日から店頭で発売する。【紀ノ国屋「ミニミニバッグスイーツ」の画像はこちら】</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/abcae425ef6bc9475b73eec855c5a00071dddb66</guid>
-    </item>
-    <item>
       <title>【ヤフコメで話題】「中国製EVの安全保障リスクと規制論」「BYDの欧州進出がもたらす波紋」 - 中国車規制を巡る多角的な議論(Yahoo!ニュース オリジナル THE PAGE)</title>
       <link>https://news.yahoo.co.jp/articles/a3a6b63d2a911f789534dda8d27352ddc04108dc?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 04:33:19 GMT</pubDate>
@@ -1731,15 +1479,6 @@
       <comments>https://news.yahoo.co.jp/articles/a3a6b63d2a911f789534dda8d27352ddc04108dc/comments</comments>
       <description>中国の自動車メーカーBYDをはじめとする中国製EVの安全保障リスクや規制の必要性について、Yahoo!ニュースのコメント欄で話題になっています。コメントでは、米国が中国車を市場から締め出す法案を可決し</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a3a6b63d2a911f789534dda8d27352ddc04108dc</guid>
-    </item>
-    <item>
-      <title>2種のモリンガオイルと天然ヒト型セラミドを配合　「アムリターラ」のオイルセラム(WWDJAPAN.com)</title>
-      <link>https://news.yahoo.co.jp/articles/5011d9339334247f23178478ddbd57356d5e149e?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 04:30:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-02578047-wwdjapan-000-1-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/5011d9339334247f23178478ddbd57356d5e149e/comments</comments>
-      <description>「アムリターラ（AMRITARA）」は12月21日、2種類のモリンガオイルと天然ヒト型セラミドを配合した美容オイル“デュアルモリンガ バリアオイルセラム”（20mL、6380円）を数量限定で発売する。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5011d9339334247f23178478ddbd57356d5e149e</guid>
     </item>
     <item>
       <title>「自前GPU持ち込み」で初期投資84%減、オラクルが描くAIインフラ資金調達のからくり(Forbes JAPAN)</title>
