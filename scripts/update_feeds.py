@@ -179,10 +179,25 @@ def main():
         weekdays = program["weekday"]
         if isinstance(weekdays, int):
             weekdays = [weekdays]
-        if today.weekday() not in weekdays:
+        # Add the most recent broadcast that has already started, not
+        # only one dated "today": the 24:00/25:00 programs start after
+        # midnight JST, and a delayed Actions run crosses the date
+        # boundary, which used to skip the episode entirely. With
+        # --date, "today" is that date (end of day) for backfilling.
+        horizon = now if not args.date else datetime(
+            today.year, today.month, today.day, 23, 59, 59, tzinfo=JST)
+        broadcast_date = None
+        for back in range(8):
+            candidate = horizon.date() - timedelta(days=back)
+            if candidate.weekday() not in weekdays:
+                continue
+            if broadcast_datetime(candidate, program["start_hour"]) <= horizon:
+                broadcast_date = candidate
+                break
+        if broadcast_date is None:
             continue
-        added, path = add_item(program, today, now)
-        print(f"{program['slug']} {today}: {'added' if added else 'already present'} -> {path}")
+        added, path = add_item(program, broadcast_date, now)
+        print(f"{program['slug']} {broadcast_date}: {'added' if added else 'already present'} -> {path}")
         if added:
             changed.append(path)
     if not changed:
