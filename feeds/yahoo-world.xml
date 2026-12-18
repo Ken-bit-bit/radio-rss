@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:29:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:01:23 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>寒さに耐えられず衰弱した体重約400キロの巨大なマナティー...米ジョージア州で救出された海洋哺乳類の姿(ニューズウィーク日本版)</title>
+      <link>https://news.yahoo.co.jp/articles/a81c06f45a5adde857329657ddf29816fd189cfc?source=rss</link>
+      <pubDate>Fri, 18 Dec 2026 12:01:23 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00010019-newsweek-000-1-view.jpg?pri=l&amp;w=450&amp;h=296&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/a81c06f45a5adde857329657ddf29816fd189cfc/comments</comments>
+      <description>米ジョージア州サバンナ近郊で、寒さによって衰弱した体重875ポンド（約397キロ）のマナティーが救出された。【映像】寒さによって衰弱した体重約400キロのマナティー、その救出の様子米地元テレビ局WJC</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a81c06f45a5adde857329657ddf29816fd189cfc</guid>
+    </item>
     <item>
       <title>日本防衛費増額、「軍事化は明白」とロ高官(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/706ac55fcd376f12bbf52701b4cb0c0e5a53c8dc?source=rss</link>
@@ -1800,15 +1809,6 @@
       <comments>https://news.yahoo.co.jp/articles/aee3521dab57e67fca058f0d618c8065e4cac037/comments</comments>
       <description>（CNN） 米空軍は16日、核戦力近代化を目的とした大陸間弾道ミサイル（ICBM）「センチネル」の開発計画を前に進める方針を明らかにした。ただ、開発費用は当初の見積もりの2倍以上に膨らんでいる。【映像</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/aee3521dab57e67fca058f0d618c8065e4cac037</guid>
-    </item>
-    <item>
-      <title>トランプ大統領　習近平国家主席とイラン情勢やAIの安全対策について議論(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/8f6e906d2cf23d9fd80ec2f2ff7af0162eb04407?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 02:35:36 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010007-annd-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/8f6e906d2cf23d9fd80ec2f2ff7af0162eb04407/comments</comments>
-      <description>アメリカのトランプ大統領は、中国の習近平国家主席との会談でイラン情勢やAIの安全対策について議論したと明らかにしました。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8f6e906d2cf23d9fd80ec2f2ff7af0162eb04407</guid>
     </item>
   </channel>
 </rss>
