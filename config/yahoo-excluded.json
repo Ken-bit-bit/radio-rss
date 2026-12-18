@@ -41,5 +41,24 @@
     "other": [
       "マカオ新聞"
     ]
+  },
+  "domestic": {
+    "weekly": [
+      "AERA DIGITAL",
+      "SPA!",
+      "プレジデントオンライン",
+      "文春オンライン",
+      "FRIDAY",
+      "週刊女性PRIME"
+    ],
+    "weather": [
+      "日本気象協会tenki.jp",
+      "ウェザーマップ"
+    ],
+    "local": [
+      "読売テレビ",
+      "西日本新聞me",
+      "CBCテレビ"
+    ]
   }
 }

@@ -10,6 +10,8 @@ in the feed's excluded_sources (any group -- OR exclusion) are dropped.
             B household-money advice media
   world:    A Korean newspaper Japanese editions,
             B columns / weekly magazines / local media
+  domestic: A weekly magazines / columns,
+            B weather, C local media
 
 Kept items are merged with the previously published feed (deduped by
 guid/link, exclusion re-applied) and the newest MAX_ITEMS are kept, so
@@ -18,8 +20,8 @@ publisher, add its exact title-suffix name to config/yahoo-excluded.json
 (the lists below are only the fallback if that file is missing or
 invalid).
 
-Usage: python3 scripts/update_yahoo.py [business|world|all]
-Outputs: feeds/yahoo-business.xml, feeds/yahoo-world.xml
+Usage: python3 scripts/update_yahoo.py [business|world|domestic|all]
+Outputs: feeds/yahoo-business.xml, feeds/yahoo-world.xml, feeds/yahoo-domestic.xml
 """
 import copy
 import json
@@ -90,6 +92,38 @@ FEEDS = {
                 "クーリエ・ジャポン",
                 "みんなの経済新聞ネットワーク",
                 "NEWSポストセブン",
+            ],
+        },
+    },
+    "domestic": {
+        "source_url": "https://news.yahoo.co.jp/rss/categories/domestic.xml",
+        "feed_path": "feeds/yahoo-domestic.xml",
+        "title": "国内 - Yahoo!ニュース（週刊誌・天気・ローカル系を除く）",
+        "link": "https://news.yahoo.co.jp/categories/domestic",
+        "description": (
+            "Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と"
+            "天気系、ローカル系の媒体を除いたフィードです。"
+        ),
+        "excluded_sources": {
+            # A: 週刊誌・コラム
+            "weekly": [
+                "AERA DIGITAL",
+                "SPA!",
+                "プレジデントオンライン",
+                "文春オンライン",
+                "FRIDAY",
+                "週刊女性PRIME",
+            ],
+            # B: 天気
+            "weather": [
+                "日本気象協会tenki.jp",
+                "ウェザーマップ",
+            ],
+            # C: ローカル
+            "local": [
+                "読売テレビ",
+                "西日本新聞me",
+                "CBCテレビ",
             ],
         },
     },
