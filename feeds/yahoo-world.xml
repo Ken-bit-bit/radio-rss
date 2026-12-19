@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:18:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:09:00 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,10 +14,64 @@
       <height>18</height>
     </image>
     <item>
+      <title>NYの通りに巨大陥没穴　道路を閉鎖、建物の避難措置も(CNN.co.jp)</title>
+      <link>https://news.yahoo.co.jp/articles/d0ad9ececf407669d8c53d3169ff6838858b5c64?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 02:09:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-35256642-cnn-000-2-view.jpg?pri=l&amp;w=253&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/d0ad9ececf407669d8c53d3169ff6838858b5c64/comments</comments>
+      <description>（CNN） 米ニューヨーク市ブルックリンの通りに、巨大な陥没穴が出現した。現場はブルックリンの4番街49丁目。陥没穴の出現を受けて道路は閉鎖され、建物4棟で避難措置が取られた。【映像付き記事】NYの通</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d0ad9ececf407669d8c53d3169ff6838858b5c64</guid>
+    </item>
+    <item>
+      <title>台湾製半導体は「中国製」　トランプ氏、同一視か(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/9f940c3259303f623889c4b4f682b7f6809ee636?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 01:51:41 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000064-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/9f940c3259303f623889c4b4f682b7f6809ee636/comments</comments>
+      <description>【ワシントン共同】トランプ米大統領は18日、台湾で製造されている人工知能（AI）向け先端半導体「ブラックウェル」について「中国製だ」と述べた。台湾と中国を同一視するかのような発言で、従来の米国の立場と</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9f940c3259303f623889c4b4f682b7f6809ee636</guid>
+    </item>
+    <item>
+      <title>トランプ、拒否権を行使⇒議会で圧倒的多数で覆される「屈辱的」な結果に。エプスタイン文書開示を巡る法案を支持せず(ハフポスト日本版)</title>
+      <link>https://news.yahoo.co.jp/articles/5a53bf31315f95962ce55f11ba95d6bc2fa0ab3f?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 01:48:30 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015002-huffpost-000-1-view.jpg?pri=l&amp;w=450&amp;h=224&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/5a53bf31315f95962ce55f11ba95d6bc2fa0ab3f/comments</comments>
+      <description>アメリカのトランプ大統領は12月16日、性的人身売買の容疑で起訴された故ジェフリー・エプスタイン被告に関連する文書公開を義務付ける法案に対して拒否権を行使した。【画像】「何度でも拒否権を行使する」と宣</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5a53bf31315f95962ce55f11ba95d6bc2fa0ab3f</guid>
+    </item>
+    <item>
+      <title>トランプ氏、司法長官らとの電話で怒りぶちまけ　政敵への捜査難航で説明要求　CNN EXCLUSIVE(CNN.co.jp)</title>
+      <link>https://news.yahoo.co.jp/articles/70d620d67cb5f015d9f9ff03be73170c3da82466?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 01:40:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-35256640-cnn-000-2-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/70d620d67cb5f015d9f9ff03be73170c3da82466/comments</comments>
+      <description>（CNN） トランプ米大統領が先週、ブランチ司法長官らとの電話で激しいやり取りになり、自身の捜査を担当した政権高官を訴追するとの約束が果たされていない現状に不満をぶちまけていたことが分かった。【映像】</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/70d620d67cb5f015d9f9ff03be73170c3da82466</guid>
+    </item>
+    <item>
+      <title>フーシ派、サウジの配電施設攻撃　南部ジザン、電力供給に影響(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/8d5da60d07133d514a9b6fe671675dbb4f4c3786?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 01:38:51 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/8d5da60d07133d514a9b6fe671675dbb4f4c3786/comments</comments>
+      <description>【カイロ共同】サウジアラビアのエネルギー省は18日、南部ジザンの配電施設が攻撃を受け、地域の一部で電力供給に影響が出たと明らかにした。これに先立ち、サウジ主導の連合軍はジザンの配電施設がイエメンの親イ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8d5da60d07133d514a9b6fe671675dbb4f4c3786</guid>
+    </item>
+    <item>
+      <title>パリで在留資格求め移民がデモ　国際移住者デー、1万人参加(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/c6fc6affe544972600b3a2d651a5476f3c71f8a7?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 01:32:29 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000061-kyodonews-000-2-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/c6fc6affe544972600b3a2d651a5476f3c71f8a7/comments</comments>
+      <description>【パリ共同】国際移住者デーの18日、パリ中心部で在留資格のない非正規移民や支援者、労働組合が在留資格の付与を求めデモを実施した。主催者によると1万人近くが参加。参加者は「移住労働者に平等な権利を」と書</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c6fc6affe544972600b3a2d651a5476f3c71f8a7</guid>
+    </item>
+    <item>
       <title>北朝鮮、党重要会議始まる　対米、核開発方針が焦点(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/a8d76bcc5c89f371b032064584bce0d8cfd9f232?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 01:18:07 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000059-kyodonews-000-2-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000059-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/a8d76bcc5c89f371b032064584bce0d8cfd9f232/comments</comments>
       <description>【北京共同】北朝鮮で来年の重要政策を決める朝鮮労働党中央委員会の拡大総会が18日、平壌で招集された。金正恩党総書記が出席し、今年の政策全般の総括や規律制度を強化する方針などの議題について討議を始めた。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a8d76bcc5c89f371b032064584bce0d8cfd9f232</guid>
@@ -152,7 +206,7 @@
       <title>米医療保険大手CEO殺害、マンジオーニ被告に禁錮35年　遺族は失望表明(CNN.co.jp)</title>
       <link>https://news.yahoo.co.jp/articles/be65ac6b9b50264cf996807ffc5cd949d4070b63?source=rss</link>
       <pubDate>Fri, 18 Dec 2026 23:55:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-35256626-cnn-000-2-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-35256626-cnn-000-3-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/be65ac6b9b50264cf996807ffc5cd949d4070b63/comments</comments>
       <description>（CNN） 米医療保険大手ユナイテッドヘルスケアのブライアン・トンプソン最高経営責任者（CEO）が2024年に射殺された事件で、米連邦裁判所は18日、ルイージ・マンジオーニ被告に禁錮35年の刑を言い渡</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/be65ac6b9b50264cf996807ffc5cd949d4070b63</guid>
@@ -1757,60 +1811,6 @@
       <comments>https://news.yahoo.co.jp/articles/751b54d05b1c34d1c68695ff1cfd57acba21fc93/comments</comments>
       <description>イギリス政府は16日、公共放送BBCの年間受信料として国内全世帯に150ポンド（約3万1000円）を課す新計画を発表した。従来の年間180ポンドのテレビ受信料に代わるものとなる。政府は、支払いに苦労す</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/751b54d05b1c34d1c68695ff1cfd57acba21fc93</guid>
-    </item>
-    <item>
-      <title>中国が日台の包括的経済枠組みに「断固反対」　反発し日本に抗議　「台湾問題で挑発するな」(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/a7e2445c320d392b29ad9242340300518ce0faee?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 08:43:51 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000144-san-000-2-view.jpg?pri=l&amp;w=450&amp;h=422&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/a7e2445c320d392b29ad9242340300518ce0faee/comments</comments>
-      <description>【北京＝三塚聖平】中国外務省の郭嘉昆報道官は17日の記者会見で、日本と台湾の窓口機関が包括的経済枠組みの取り決めに署名したことに対し、「断固とした反対」を表明した。日本側に「厳正な申し入れ」を行ったと</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a7e2445c320d392b29ad9242340300518ce0faee</guid>
-    </item>
-    <item>
-      <title>ほぼ真上にミサイルを発射...ロシア軍のジェット推進型無人機を撃墜するウクライナ兵の映像(ニューズウィーク日本版)</title>
-      <link>https://news.yahoo.co.jp/articles/7cb70ba2ed9edd0563dc9166037363c3b960b3e3?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 08:40:27 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010008-newsweek-000-1-view.jpg?pri=l&amp;w=337&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/7cb70ba2ed9edd0563dc9166037363c3b960b3e3/comments</comments>
-      <description>ウクライナ軍の兵士が空に向けてミサイルを発射する。その標的は、ロシア軍のジェット推進型無人機だという。【映像】ほぼ垂直にミサイルを発射...ロシア軍のジェット推進型無人機を迎撃するウクライナ兵12月1</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7cb70ba2ed9edd0563dc9166037363c3b960b3e3</guid>
-    </item>
-    <item>
-      <title>「物語」にとらわれず、世界を味わうために…人間が生きる「5つの遊びのモード」それぞれに魅力と危うさ(ニューズウィーク日本版)</title>
-      <link>https://news.yahoo.co.jp/articles/5c8a3643d8c7ab0d19b5037e1f544d0d7e4b37a0?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 08:40:14 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010007-newsweek-000-1-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/5c8a3643d8c7ab0d19b5037e1f544d0d7e4b37a0/comments</comments>
-      <description>研究がとても好きです。いろいろな本や論文を読んで、友人たちと議論をして、編集者の方と構想を練って、街に出て人の話を聞いて、YouTubeを観たり、生活しているなかで、ある考えが急にかたちを持ち始める。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5c8a3643d8c7ab0d19b5037e1f544d0d7e4b37a0</guid>
-    </item>
-    <item>
-      <title>【ヤフコメで話題】「BYDなど中国EVメーカーへの警戒感」「EV普及と安全保障リスク」 - 中華EVの市場拡大と日本の対応に議論(Yahoo!ニュース オリジナル THE PAGE)</title>
-      <link>https://news.yahoo.co.jp/articles/87f0911dd5fb744ccda2cb72815253f5b82c0aaa?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 08:25:01 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000042-wordleafai-000-1-view.jpg?pri=l&amp;w=450&amp;h=337&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/87f0911dd5fb744ccda2cb72815253f5b82c0aaa/comments</comments>
-      <description>中国の自動車メーカーBYDをはじめとするEV（電気自動車）の普及や安全保障上のリスクについて、Yahoo!ニュースのコメント欄で話題になっています。コメントでは、BYDなど中国EVの世界的な販売拡大や</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/87f0911dd5fb744ccda2cb72815253f5b82c0aaa</guid>
-    </item>
-    <item>
-      <title>橋の下で9歳女児の遺体が散乱、近所の犬がそれを口で…《殺されたのは彼女だけじゃない》両親まで銃殺された“悲劇のその後”（平成14年・海外の事件）(文春オンライン)</title>
-      <link>https://news.yahoo.co.jp/articles/394e7bf4903c976587c054888be237a3733b7e9e?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 08:21:16 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00094555-bunshun-000-1-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/394e7bf4903c976587c054888be237a3733b7e9e/comments</comments>
-      <description>緑に囲まれた田舎の家で、就寝中の夫婦が頭部を撃たれた。9歳の娘だけが跡形もなく消え、約6週間後、隣の州で遺骨となって見つかった。 2002年8月15日朝、アメリカ・バージニア州ヘンリー郡オーク・レベル</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/394e7bf4903c976587c054888be237a3733b7e9e</guid>
-    </item>
-    <item>
-      <title>透明なカヤックの真下に巨大ザメが...何度も接近する姿を捉えた恐怖の映像(ニューズウィーク日本版)</title>
-      <link>https://news.yahoo.co.jp/articles/8fab8b9c80bbe2576520dbc1db97e9a650053afd?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 08:20:01 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010006-newsweek-000-1-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/8fab8b9c80bbe2576520dbc1db97e9a650053afd/comments</comments>
-      <description>透き通った海を進む透明なカヤック。そのすぐそばに巨大なサメが姿を現す。水中に姿を消したかと思うと、再びカヤックに向かって泳いでくる。【映像】透明なカヤックに何度も接近する巨大ザメ...恐怖に思わず叫び</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8fab8b9c80bbe2576520dbc1db97e9a650053afd</guid>
     </item>
   </channel>
 </rss>
