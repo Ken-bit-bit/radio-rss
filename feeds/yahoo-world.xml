@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:43:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:21:16 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>「下腹部に体液が残っていた」浴槽にうつ伏せで死んでいたのは23歳大学生…彼女を殺した「パイプカット男」はどこへ消えた（平成24年・海外の事件）(文春オンライン)</title>
+      <link>https://news.yahoo.co.jp/articles/8237e9538f940d71a6d8a236e4c85608e9d01773?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 08:21:16 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00094619-bunshun-000-2-view.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/8237e9538f940d71a6d8a236e4c85608e9d01773/comments</comments>
+      <description>2012年12月、米ミシガン州のアパートで23歳の女子学生が浴槽にうつ伏せで沈んだ遺体で見つかった。部屋は荒らされていたが金品は奪われず、拘束の痕跡や体液の分析からは「パイプカットを受けた男」の存在が</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8237e9538f940d71a6d8a236e4c85608e9d01773</guid>
+    </item>
     <item>
       <title>アイゼンコット首相　イスラエル軍のガザ駐留は「非常に長期間にわたって続く」(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/5ab278784fa84852ff7e47aac6e9b8a307892f6a?source=rss</link>
@@ -134,7 +143,7 @@
       <title>【分析】対キューバ軍事作戦、ベネズエラ急襲ほどあっさりとはいかない可能性　その理由は(CNN.co.jp)</title>
       <link>https://news.yahoo.co.jp/articles/bee25190423db8372372c21bccdfb1949de85fe0?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 05:08:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-35256646-cnn-000-6-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-35256646-cnn-000-7-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/bee25190423db8372372c21bccdfb1949de85fe0/comments</comments>
       <description>（CNN） 1月3日未明にベネズエラのマドゥロ大統領とその妻を拘束してからというもの、トランプ米大統領は自らが命令した作戦の成功に酔いしれてきた。まるで次の高揚感を追い求めるエクストリームスポーツの選</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bee25190423db8372372c21bccdfb1949de85fe0</guid>
@@ -1802,15 +1811,6 @@
       <comments>https://news.yahoo.co.jp/articles/e3bb355f13b04b21f8bc9a6d1c354c386964a817/comments</comments>
       <description>12月5日、ポーランドのヴィエルカ・ウォンカで、十数頭の野生のイノシシが住宅の敷地内に侵入する様子が監視カメラで撮影された。【映像】鉄製の門を変形させ、次々と柵を突破...住宅に押し寄せるイノシシの群</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e3bb355f13b04b21f8bc9a6d1c354c386964a817</guid>
-    </item>
-    <item>
-      <title>プーチン大統領、今井記者に触れずJTを“におわせ”…解放のカギ握る「身柄交換」と日本政府の対応とは(ABEMA TIMES)</title>
-      <link>https://news.yahoo.co.jp/articles/e9095bbe2b7d1c87144c666521dc62e81858391c?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 11:30:37 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-10298442-abemav-000-1-view.jpg?pri=l&amp;w=450&amp;h=251&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/e9095bbe2b7d1c87144c666521dc62e81858391c/comments</comments>
-      <description>10日、ロシアのプーチン大統領が年末恒例の記者会見と国民との直接対話を行った。スパイ容疑で拘束されている北海道新聞の今井裕紀記者への言及があるか注目されていたが、今回の会見で触れられることはなかった。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e9095bbe2b7d1c87144c666521dc62e81858391c</guid>
     </item>
   </channel>
 </rss>
