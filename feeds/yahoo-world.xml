@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:07:08 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>秘密警察指導者に「復権」の動き　ロシア、来年生誕150年控え(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/29dda646e19e5c6a578e2b005717e55a915697a7?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 06:07:08 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000082-kyodonews-000-2-view.jpg?pri=l&amp;w=349&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/29dda646e19e5c6a578e2b005717e55a915697a7/comments</comments>
+      <description>【モスクワ共同】旧ソ連の秘密警察である国家保安委員会（KGB）の前身機関トップを務め、苛烈な人権弾圧の象徴であるジェルジンスキー（1877～1926年）の生誕150年を来年9月に控え、ロシアで「復権」</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/29dda646e19e5c6a578e2b005717e55a915697a7</guid>
+    </item>
     <item>
       <title>トランプの女性軽視発言に、メキシコ大統領がさらりと返答⇒「強烈な一撃」「メキシコが羨ましい」と反響(ハフポスト日本版)</title>
       <link>https://news.yahoo.co.jp/articles/ca7a75e55575c9223d8f7734057a9ff2a291372c?source=rss</link>
@@ -26,7 +35,7 @@
       <title>日本が防衛費を大幅増額　「強い危機感の下」で決定と高市首相(BBC News)</title>
       <link>https://news.yahoo.co.jp/articles/b85728110e180f53dc3923e90dde6d0097e0bca4?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 05:30:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-59789463-bbc-000-1-view.jpg?pri=l&amp;w=450&amp;h=252&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-59789463-bbc-000-2-view.jpg?pri=l&amp;w=450&amp;h=252&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/b85728110e180f53dc3923e90dde6d0097e0bca4/comments</comments>
       <description>日本政府は18日、外交や安全保障の政府方針となる「安全保障関連3文書」を閣議決定した。今後5年間の防衛費を、従来の計画の1.5倍の総額66兆3000億円とすることも盛り込まれた。高市早苗首相は官邸で記</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b85728110e180f53dc3923e90dde6d0097e0bca4</guid>
@@ -35,7 +44,7 @@
       <title>【分析】対キューバ軍事作戦、ベネズエラ急襲ほどあっさりとはいかない可能性　その理由は(CNN.co.jp)</title>
       <link>https://news.yahoo.co.jp/articles/bee25190423db8372372c21bccdfb1949de85fe0?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 05:08:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-35256646-cnn-000-3-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-35256646-cnn-000-4-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/bee25190423db8372372c21bccdfb1949de85fe0/comments</comments>
       <description>（CNN） 1月3日未明にベネズエラのマドゥロ大統領とその妻を拘束してからというもの、トランプ米大統領は自らが命令した作戦の成功に酔いしれてきた。まるで次の高揚感を追い求めるエクストリームスポーツの選</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bee25190423db8372372c21bccdfb1949de85fe0</guid>
@@ -1802,15 +1811,6 @@
       <comments>https://news.yahoo.co.jp/articles/82b943da7fe68f4b044153a69e73928b4a13ec98/comments</comments>
       <description>今月末で退任する国連のグテーレス事務総長は、最後の記者会見で自身の任期を「激動の10年だった」と振り返りました。国連 グテーレス事務総長「私たちは激動の10年間を生きてきました。私は『極端な10年』と</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/82b943da7fe68f4b044153a69e73928b4a13ec98</guid>
-    </item>
-    <item>
-      <title>フィリピン副大統領が弾劾罷免　公職資格剥奪、蓄財疑惑(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/8120b98ea48732c028bab83ea6edbac39f615e2c?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 09:37:08 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000227-kyodonews-000-4-view.jpg?pri=l&amp;w=450&amp;h=295&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/8120b98ea48732c028bab83ea6edbac39f615e2c/comments</comments>
-      <description>【マニラ共同】フィリピンの上院は17日、不正蓄財の疑惑がかかるサラ・ドゥテルテ副大統領の弾劾裁判を開いた。出席議員20人のうち、3分の2以上の15人が有罪判断を示し、罷免が決定した。公職に就く資格の剥</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8120b98ea48732c028bab83ea6edbac39f615e2c</guid>
     </item>
   </channel>
 </rss>
