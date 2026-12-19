@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:41:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:50:00 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,15 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>バーナム英首相、イギリスは「博物館国家」であってはならないと　貴族院廃止の意図説明(BBC News)</title>
+      <link>https://news.yahoo.co.jp/articles/25b580c9d10f7bf7b831d7f56917470d97a710ba?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 03:50:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-60403204-bbc-000-1-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/25b580c9d10f7bf7b831d7f56917470d97a710ba/comments</comments>
+      <description>イギリスのアンディ・バーナム首相は18日、選挙で選ばれていない貴族を中心に構成される現在の上院（貴族院）を廃止する方針についてBBCに対し、イギリスは政治への信頼よりも「華美な式典」が重視される「博物</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/25b580c9d10f7bf7b831d7f56917470d97a710ba</guid>
+    </item>
     <item>
       <title>メガスピード法人を「輸出規制リスト」に追加　米商務省、日本拠点の3事業者も(産経新聞)</title>
       <link>https://news.yahoo.co.jp/articles/ca7324e1c7074f5922026bfea9c9d28967574270?source=rss</link>
@@ -98,7 +107,7 @@
       <title>台湾製半導体は「中国製」　トランプ氏、同一視か(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/9f940c3259303f623889c4b4f682b7f6809ee636?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 01:51:41 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000064-kyodonews-000-4-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000064-kyodonews-000-5-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/9f940c3259303f623889c4b4f682b7f6809ee636/comments</comments>
       <description>【ワシントン共同】トランプ米大統領は18日、台湾で製造されている人工知能（AI）向け先端半導体「ブラックウェル」について「中国製だ」と述べた。台湾と中国を同一視するかのような発言で、従来の米国の立場と</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9f940c3259303f623889c4b4f682b7f6809ee636</guid>
@@ -1802,15 +1811,6 @@
       <comments>https://news.yahoo.co.jp/articles/d469ae1f63d3d3644b5a8f17309ac65b67f527f5/comments</comments>
       <description>【マニラ共同】フィリピンの上院の弾劾裁判で17日、不正蓄財疑惑を巡りサラ・ドゥテルテ副大統領の弾劾が成立、罷免が決まった。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d469ae1f63d3d3644b5a8f17309ac65b67f527f5</guid>
-    </item>
-    <item>
-      <title>在日中国大使館でチベットの写真展　「平和解放」から75年を回顧　「発展と変化を実感」(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/458f7775b9e8c6cce0e576501dbef9ced6b99bd5?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 09:25:51 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000160-san-000-1-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/458f7775b9e8c6cce0e576501dbef9ced6b99bd5/comments</comments>
-      <description>在日中国大使館で17日、中国が1951年にチベットを「平和解放」してから今年で75年となったのを回顧する写真展が開かれた。写真展は大使館とチベット自治区政府の共催で、パネル66枚に写真と説明文を記載。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/458f7775b9e8c6cce0e576501dbef9ced6b99bd5</guid>
     </item>
   </channel>
 </rss>
