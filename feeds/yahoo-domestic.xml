@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:51:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:00:38 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,19 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>カザフ族の女性から見えてきた中国共産党の少数民族支配(Wedge（ウェッジ）)</title>
+      <link>https://news.yahoo.co.jp/articles/03f72a1bf051c4c675b81864d03ca3ff1f0a2ab7?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 20:00:38 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/03f72a1bf051c4c675b81864d03ca3ff1f0a2ab7/comments</comments>
+      <description>（2026.7.15〜7.24 10日間 総費用32万円〈航空券含む〉）【画像】カザフ族の女性から見えてきた中国共産党の少数民族支配</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/03f72a1bf051c4c675b81864d03ca3ff1f0a2ab7</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;（2026.7.15〜7.24 10日間 総費用32万円〈航空券含む〉）【画像】カザフ族の女性から見えてきた中国共産党の少数民族支配&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>福岡県議　意図的な関与否定　“海外視察” 巡る不正　いったい誰が主導？(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/7f3bb4a72fc703f4b2cf0855f5cc6d6677531e20?source=rss</link>
