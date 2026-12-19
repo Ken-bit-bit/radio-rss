@@ -35,7 +35,42 @@
       "鉄道コム",
       "NEWSポストセブン",
       "ダイヤモンド・オンライン",
-      "中日スポーツ"
+      "中日スポーツ",
+      "BUSINESS INSIDER JAPAN",
+      "Finasee",
+      "Merkmal",
+      "SPA!",
+      "スマートモビリティJP",
+      "ハフポスト日本版",
+      "朝日新聞デジタルマガジン＆［and］"
+    ]
+  },
+  "domestic": {
+    "local": [
+      "読売テレビ",
+      "西日本新聞me",
+      "CBCテレビ"
+    ],
+    "other": [
+      "NEWSポストセブン",
+      "日本ファクトチェックセンター",
+      "ダイヤモンド・オンライン",
+      "withnews by 朝日新聞",
+      "週プレNEWS",
+      "中日スポーツ",
+      "日刊スポーツ"
+    ],
+    "weather": [
+      "日本気象協会tenki.jp",
+      "ウェザーマップ"
+    ],
+    "weekly": [
+      "AERA DIGITAL",
+      "SPA!",
+      "プレジデントオンライン",
+      "文春オンライン",
+      "FRIDAY",
+      "週刊女性PRIME"
     ]
   },
   "world": {
@@ -57,31 +92,8 @@
       "週プレNEWS",
       "BuzzFeed Japan",
       "MEGABRASIL",
-      "日本ファクトチェックセンター"
-    ]
-  },
-  "domestic": {
-    "weekly": [
-      "AERA DIGITAL",
-      "SPA!",
-      "プレジデントオンライン",
-      "文春オンライン",
-      "FRIDAY",
-      "週刊女性PRIME"
-    ],
-    "weather": [
-      "日本気象協会tenki.jp",
-      "ウェザーマップ"
-    ],
-    "local": [
-      "読売テレビ",
-      "西日本新聞me",
-      "CBCテレビ"
-    ],
-    "other": [
-      "NEWSポストセブン",
       "日本ファクトチェックセンター",
-      "ダイヤモンド・オンライン"
+      "BUSINESS INSIDER JAPAN"
     ]
   }
 }
