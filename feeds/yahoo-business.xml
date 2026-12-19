@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/business</link>
     <description>Yahoo!ニュース経済カテゴリから、車・バイク・乗りもの系と家計・マネー相談系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:53:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:01:23 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,32 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>安川電機がAI人型ロボを2028年に市場投入へ　「ヒューマノイド開発本部」を来年3月新設(西日本新聞me)</title>
+      <link>https://news.yahoo.co.jp/articles/999c05d446d89d67f64d186b28e314f66d18d8f1?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 13:01:23 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015001-nishinp-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/999c05d446d89d67f64d186b28e314f66d18d8f1/comments</comments>
+      <description>産業用ロボット大手、安川電機（北九州市）の小笠原浩会長兼社長は18日、西日本新聞のインタビューに応じ、2028年に人工知能（AI）を搭載した人型ロボット（ヒューマノイド）の市場投入を目指していることを</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/999c05d446d89d67f64d186b28e314f66d18d8f1</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015001-nishinp-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015001-nishinp-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015001-nishinp-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015001-nishinp-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;産業用ロボット大手、安川電機（北九州市）の小笠原浩会長兼社長は18日、西日本新聞のインタビューに応じ、2028年に人工知能（AI）を搭載した人型ロボット（ヒューマノイド）の市場投入を目指していることを&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>味名はあえて非公開の「キットカット 謎味」 ツルハ・ウエルシア経営統合1年目を祝福　「何味だと思う？」と会話が弾む(食品新聞)</title>
+      <link>https://news.yahoo.co.jp/articles/7d57b7d2c1f30391b7344751576727a587079016?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 12:58:03 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010010-shokuhin-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/7d57b7d2c1f30391b7344751576727a587079016/comments</comments>
+      <description>ネスレ日本は10月1日から「キットカット 謎味」を一部販路で期間限定発売している。 同商品は、チョコレートカテゴリーの需要活性化に向け、ツルハグループ・ウエルシアグループ限定フレーバーとして開発された</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7d57b7d2c1f30391b7344751576727a587079016</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010010-shokuhin-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010010-shokuhin-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010010-shokuhin-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010010-shokuhin-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;ネスレ日本は10月1日から「キットカット 謎味」を一部販路で期間限定発売している。 同商品は、チョコレートカテゴリーの需要活性化に向け、ツルハグループ・ウエルシアグループ限定フレーバーとして開発された&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>博水社「ハイサワー」史上最も糖度高く甘酸っぱい新商品がヒット　デザートカクテルに着目し固定観念取り払い食中飲料として提案(食品新聞)</title>
       <link>https://news.yahoo.co.jp/articles/b792ce2a82eb6814fae5fa8a97d66a0fb97052cf?source=rss</link>
