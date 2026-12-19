@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:12:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:54:14 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,10 +14,46 @@
       <height>18</height>
     </image>
     <item>
+      <title>自衛隊 ヘリ2機で上空から情報収集(ABEMA TIMES)</title>
+      <link>https://news.yahoo.co.jp/articles/4b35098b7e258ac6bba074714cd390e86f55d3ef?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 04:54:14 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-10298937-abemav-000-1-view.jpg?pri=l&amp;w=450&amp;h=251&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/4b35098b7e258ac6bba074714cd390e86f55d3ef/comments</comments>
+      <description>防衛省は北海道で起きた最大震度5強の地震を受け、ヘリコプターなどで上空から情報収集を行っています。【映像】北海道で震度5強 地震発生時の様子 小泉防衛大臣は陸上自衛隊に指示を出し、帯広駐屯地から多用途</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4b35098b7e258ac6bba074714cd390e86f55d3ef</guid>
+    </item>
+    <item>
+      <title>「私的な訓練」で陸自隊員死亡、専門家「こんな組織では有事を戦えない」 自衛隊に求められる倫理教育とは(ABEMA TIMES)</title>
+      <link>https://news.yahoo.co.jp/articles/b893c0a8142dca86817a2ed6aaadea5f5433ca54?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 04:51:16 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-10298964-abemav-000-1-view.jpg?pri=l&amp;w=450&amp;h=250&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/b893c0a8142dca86817a2ed6aaadea5f5433ca54/comments</comments>
+      <description>20代の陸上自衛隊員が長野県の山中で行われた「私的な訓練」に参加した後に死亡した事件。小泉進次郎防衛大臣が当初「格闘技イベントに参加した後に死亡した」と報告を受けていたと明らかにし、防衛省・自衛隊の報</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b893c0a8142dca86817a2ed6aaadea5f5433ca54</guid>
+    </item>
+    <item>
+      <title>群馬・太田市の住宅で女性遺体発見　事件の可能性も視野に捜査(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/5bbea6544bfc79df8417ceeb3c584579885266ad?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 04:41:41 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000041-ann-000-8-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/5bbea6544bfc79df8417ceeb3c584579885266ad/comments</comments>
+      <description>群馬県太田市の住宅で高齢とみられる女性が意識不明の状態で発見され、搬送先の病院で死亡が確認されました。警察は事件の可能性も視野に捜査しています。 19日午前8時半すぎ、太田市下浜田町の住宅で、関係者の</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5bbea6544bfc79df8417ceeb3c584579885266ad</guid>
+    </item>
+    <item>
+      <title>ロケット部品で工作体験、和歌山　串本町の展示施設(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/1f04fc0496b56d450f530f03d651cc1d1680bd6e?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 04:17:49 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000076-kyodonews-000-4-view.jpg?pri=l&amp;w=450&amp;h=289&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/1f04fc0496b56d450f530f03d651cc1d1680bd6e/comments</comments>
+      <description>来年1月の小型ロケット「カイロス」4号機打ち上げを前に、和歌山県串本町の展示施設「宇宙ふれあいホール Sora―Miru（ソラミル）」で19日、部品を加工してキーホルダーを作れる体験プログラムが始まっ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/1f04fc0496b56d450f530f03d651cc1d1680bd6e</guid>
+    </item>
+    <item>
       <title>三日月氏「副首都圏」で発展を　関西広域連合長3期目スタート(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/cb52f1b6138ebe060a3cab53ff89d36548907431?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 04:12:34 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000074-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/cb52f1b6138ebe060a3cab53ff89d36548907431/comments</comments>
       <description>12月から関西広域連合の連合長として3期目がスタートした滋賀県の三日月大造知事は19日までに大阪市内で共同通信のインタビューに応じた。大阪府が目指す副首都指定について、関西が「副首都圏」として発展する</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/cb52f1b6138ebe060a3cab53ff89d36548907431</guid>
@@ -152,7 +188,7 @@
       <title>女性にわいせつ、警官停職　岡山(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/c23a568e012142341f8467ae5b58665988d9e211?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 03:06:16 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000070-kyodonews-000-3-view.jpg?pri=l&amp;w=299&amp;h=450&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000070-kyodonews-000-4-view.jpg?pri=l&amp;w=299&amp;h=450&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/c23a568e012142341f8467ae5b58665988d9e211/comments</comments>
       <description>兵庫県内で女性にわいせつな行為をしたとして、岡山県警が倉敷署の40代男性巡査部長を停職1カ月の懲戒処分としていたことが19日、県警への情報公開請求や県警関係者への取材で分かった。11月11日付。巡査部</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c23a568e012142341f8467ae5b58665988d9e211</guid>
@@ -1771,42 +1807,6 @@
       <comments>https://news.yahoo.co.jp/articles/4065088772ea276c5043faa859fc39537da49697/comments</comments>
       <description>自衛官が死亡し、傷害の疑いで現役自衛官を含む5人が逮捕された事件は、“私的訓練”という言葉が独り歩きしがちですが、この記事では、小泉進次郎防衛大臣の発言に注目し、新たに分かったこととあわせて時系列で振</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4065088772ea276c5043faa859fc39537da49697</guid>
-    </item>
-    <item>
-      <title>電気・ガス料金支援、来年3月も実施　ガソリン価格175円に据え置き　高市首相が表明(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/a7738cdce6caa4ce44f84b6fda8bae25466e7741?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 11:13:11 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000189-san-000-3-view.jpg?pri=l&amp;w=348&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/a7738cdce6caa4ce44f84b6fda8bae25466e7741/comments</comments>
-      <description>高市早苗首相は18日、エネルギー価格高騰対策として、電気・ガス料金支援を来年3月も実施すると表明した。当初、実施期間は12月から来年2月までの3カ月間としていた。ガソリン価格については来年1月以降、春</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a7738cdce6caa4ce44f84b6fda8bae25466e7741</guid>
-    </item>
-    <item>
-      <title>日本人拉致問題解決へ「より一層、取り組み」　東京都の小池知事、都条例成立を受け決意(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/8528d06332feed173e25a766d038c9a66a515560?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 11:12:25 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000188-san-000-1-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/8528d06332feed173e25a766d038c9a66a515560/comments</comments>
-      <description>北朝鮮による拉致問題解決や拉致被害者の早期帰国を「責務」に掲げた都条例が都議会本会議で可決・成立したことを受けて、東京都の小池百合子知事は18日の定例記者会見で、「北朝鮮に残された方々、帰国を待ち望む</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8528d06332feed173e25a766d038c9a66a515560</guid>
-    </item>
-    <item>
-      <title>スマホデータ提出拒否、検察庁が起訴6件取り消し　運用「違法」とした最高裁決定受け(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/70ab70beb6aee646a0d88ab0ab4f4f9dc24768bb?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 11:11:28 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000187-san-000-1-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/70ab70beb6aee646a0d88ab0ab4f4f9dc24768bb/comments</comments>
-      <description>捜査機関が裁判所の令状により容疑者や被告にスマートフォンなどのデータ提出を命じる「電磁的記録提供命令」を巡り、最高検は18日、命令に従わなかったとして、刑事訴訟法違反罪で起訴した6件について起訴を取り</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/70ab70beb6aee646a0d88ab0ab4f4f9dc24768bb</guid>
-    </item>
-    <item>
-      <title>激変する日本の安保環境「抑止力の発揮には国民世論の下支えが必要」　産経・田北氏が講演　沖縄「正論」友の会(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/b9e2034d61b927eecf509c95b2781c1cd66f6179?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 11:10:46 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000186-san-000-1-view.jpg?pri=l&amp;w=428&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/b9e2034d61b927eecf509c95b2781c1cd66f6179/comments</comments>
-      <description>沖縄「正論」友の会第69回セミナーが18日、那覇市内で開かれ、産経新聞編集局特任部長の田北真樹子氏が「国民世論と安全保障」と題して講演した。田北氏は、中国や北朝鮮の影響力が拡大し、沖縄を含めた日本の安</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b9e2034d61b927eecf509c95b2781c1cd66f6179</guid>
     </item>
   </channel>
 </rss>
