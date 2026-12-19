@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,17 +14,56 @@
       <height>18</height>
     </image>
     <item>
-      <title>中央線(快速)で人身事故 運転見合わせ(レスキューナウニュース)</title>
+      <title>海自、無人機運用隊を新設へ　VLS潜水艦の基盤も整備(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/17775a853276ac76a2e7b7e453666dcd25099f7f?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000124-kyodonews-000-2-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/17775a853276ac76a2e7b7e453666dcd25099f7f/comments</comments>
+      <description>政府が年内に編成する2027年度防衛省予算案の全容が判明した。自衛隊の体制強化のため海上自衛隊に無人機を専門に運用する部隊を新設する。反撃能力（敵基地攻撃能力）の手段となる垂直ミサイル発射装置（VLS</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/17775a853276ac76a2e7b7e453666dcd25099f7f</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000124-kyodonews-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000124-kyodonews-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000124-kyodonews-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000124-kyodonews-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;政府が年内に編成する2027年度防衛省予算案の全容が判明した。自衛隊の体制強化のため海上自衛隊に無人機を専門に運用する部隊を新設する。反撃能力（敵基地攻撃能力）の手段となる垂直ミサイル発射装置（VLS&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>国民民主大阪、「都構想」に反対　「副首都と別もの、必要ない」(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/3842d36a8fecd4e5df5a4a0106721f7036c9159a?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 11:55:36 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000123-kyodonews-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/3842d36a8fecd4e5df5a4a0106721f7036c9159a/comments</comments>
+      <description>国民民主党大阪府連は19日、大阪市を廃止し特別区に再編する日本維新の会の看板政策「大阪都構想」に反対する方針を正式に表明した。大阪府の副首都化には賛成した上で、都構想について「副首都と別のもので必要な</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3842d36a8fecd4e5df5a4a0106721f7036c9159a</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000123-kyodonews-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000123-kyodonews-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000123-kyodonews-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000123-kyodonews-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;国民民主党大阪府連は19日、大阪市を廃止し特別区に再編する日本維新の会の看板政策「大阪都構想」に反対する方針を正式に表明した。大阪府の副首都化には賛成した上で、都構想について「副首都と別のもので必要な&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>後発地震情報、冬場避難では防寒着や断熱シートが必要に　積雪時は避難路の複数確保も重要(産経新聞)</title>
+      <link>https://news.yahoo.co.jp/articles/cea8d3fc23714fb2f94226ffca9d695622f0df69?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 11:46:01 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000136-san-000-2-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/cea8d3fc23714fb2f94226ffca9d695622f0df69/comments</comments>
+      <description>北海道別海町で震度5強の地震があり、19日に北海道・三陸沖後発地震注意情報が発表された。北海道から千葉県までの広い範囲で、気象庁と防災庁は25日まで「特別な備え」を求めている。関東甲信では20日から2</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/cea8d3fc23714fb2f94226ffca9d695622f0df69</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000136-san-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000136-san-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000136-san-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000136-san-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;北海道別海町で震度5強の地震があり、19日に北海道・三陸沖後発地震注意情報が発表された。北海道から千葉県までの広い範囲で、気象庁と防災庁は25日まで「特別な備え」を求めている。関東甲信では20日から2&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>中央線(快速)で人身事故 一部運転見合わせ(レスキューナウニュース)</title>
       <link>https://news.yahoo.co.jp/articles/6be2c837c50acb4cf2b74c3b785d1702acabc6a9?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 11:10:00 GMT</pubDate>
       <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/6be2c837c50acb4cf2b74c3b785d1702acabc6a9/comments</comments>
-      <description>西八王子駅で発生した人身事故の影響で、中央線(快速)は東京～高尾駅間の運転を見合わせています。振替輸送を行っています。</description>
+      <description>西八王子駅で発生した人身事故の影響で、中央線(快速)は八王子～高尾駅間の運転を見合わせています。振替輸送を行っています。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6be2c837c50acb4cf2b74c3b785d1702acabc6a9</guid>
       <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;西八王子駅で発生した人身事故の影響で、中央線(快速)は東京～高尾駅間の運転を見合わせています。振替輸送を行っています。&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;西八王子駅で発生した人身事故の影響で、中央線(快速)は八王子～高尾駅間の運転を見合わせています。振替輸送を行っています。&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>介護保険制度を空洞化させないために今しなければならないこと／小島美里氏（「暮らしネット・えん」代表理事）(ビデオニュース・ドットコム)</title>
@@ -82,14 +121,14 @@
       <title>京都・舞鶴高専が最優秀賞　原発廃炉ロボコン、福島(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/a71b4555fbc1d0eae0aa13e044863ace80287de1?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 10:09:40 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000115-kyodonews-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/a71b4555fbc1d0eae0aa13e044863ace80287de1/comments</comments>
       <description>ロボット製作を通して高等専門学校（高専）生らに東京電力福島第1原発の廃炉に興味を持ってもらおうと、福島県楢葉町で19日、第11回「廃炉創造ロボコン」が開かれた。全国14校16チームとタイ高専（KOSE</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a71b4555fbc1d0eae0aa13e044863ace80287de1</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;ロボット製作を通して高等専門学校（高専）生らに東京電力福島第1原発の廃炉に興味を持ってもらおうと、福島県楢葉町で19日、第11回「廃炉創造ロボコン」が開かれた。全国14校16チームとタイ高専（KOSE&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000115-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000115-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000115-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000115-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;ロボット製作を通して高等専門学校（高専）生らに東京電力福島第1原発の廃炉に興味を持ってもらおうと、福島県楢葉町で19日、第11回「廃炉創造ロボコン」が開かれた。全国14校16チームとタイ高専（KOSE&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>子どもたちがしめ縄作りに挑戦　三重・熊野市(中京テレビＮＥＷＳ)</title>
@@ -186,14 +225,14 @@
       <title>車の下敷きになり女性死亡　女児はマンホールに転落か　大阪・岸和田の公園　運転の男逮捕(産経新聞)</title>
       <link>https://news.yahoo.co.jp/articles/c3f3ca6dc61cbddf38f8bcc371cfab7bece365c2?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:29:24 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-3-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-4-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/c3f3ca6dc61cbddf38f8bcc371cfab7bece365c2/comments</comments>
       <description>19日午後1時25分ごろ、大阪府岸和田市地蔵浜町の浜工業公園で「車の単独事故です。1人が車の下敷きになっています」と通行人の男性から119番があった。岸和田市消防本部によると、救急隊が現場でワンボック</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c3f3ca6dc61cbddf38f8bcc371cfab7bece365c2</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-3-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;19日午後1時25分ごろ、大阪府岸和田市地蔵浜町の浜工業公園で「車の単独事故です。1人が車の下敷きになっています」と通行人の男性から119番があった。岸和田市消防本部によると、救急隊が現場でワンボック&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-4-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;19日午後1時25分ごろ、大阪府岸和田市地蔵浜町の浜工業公園で「車の単独事故です。1人が車の下敷きになっています」と通行人の男性から119番があった。岸和田市消防本部によると、救急隊が現場でワンボック&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>東京23区でも積雪の可能性　関東甲信では「警報級の大雪」の恐れ　24時間予想降雪量は東京23区5センチ、関東北部・南部の平地7センチ、甲信地方20センチ（20日午後6時から21日午後6時まで 多い所で）　　　　　　　　　(FNNプライムオンライン)</title>
@@ -209,17 +248,17 @@
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274939-fnnprimev-000-5-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;気象庁によりますと、関東甲信地方では、20日昼過ぎから21日にかけて、山沿いや山地を中心に大雪となり、関東地方の平地でも大雪となる所がある見込みです。大雪や路面の凍結による交通障害に注意・警戒するよう&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>【速報】関東地方、東京・埼玉など平野部も「大雪」恐れ　20日昼過ぎ以降、大雪警報の可能性も　(京都新聞)</title>
+      <title>関東地方、東京・埼玉など平野部も「大雪」恐れ　20日昼過ぎ以降、大雪警報の可能性も　(京都新聞)</title>
       <link>https://news.yahoo.co.jp/articles/7af4106f16a506959f245cde14741d96db080298?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:21:19 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-1-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-2-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/7af4106f16a506959f245cde14741d96db080298/comments</comments>
       <description>気象庁は19日夕、大雪に関する関東甲信地方の気象情報を発表し、関東甲信地方は20日昼過ぎ〜21日にかけ、警報級の大雪になる可能性があるとして、大雪による交通障害に警戒を呼び掛けた。関東地方の平野部でも</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7af4106f16a506959f245cde14741d96db080298</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;気象庁は19日夕、大雪に関する関東甲信地方の気象情報を発表し、関東甲信地方は20日昼過ぎ〜21日にかけ、警報級の大雪になる可能性があるとして、大雪による交通障害に警戒を呼び掛けた。関東地方の平野部でも&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01947519-kyt-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;気象庁は19日夕、大雪に関する関東甲信地方の気象情報を発表し、関東甲信地方は20日昼過ぎ〜21日にかけ、警報級の大雪になる可能性があるとして、大雪による交通障害に警戒を呼び掛けた。関東地方の平野部でも&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>「私的訓練」 衛生隊員が搬送勧めたが…駐屯地関係者「ショックです」(テレビ朝日系（ANN）)</title>
