@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:48:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:00:08 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,43 +14,121 @@
       <height>18</height>
     </image>
     <item>
-      <title>【速報】【大雪】中央道と圏央道、予防的通行止め開始へ　東京・神奈川・山梨の3区間、20日午前9時頃～(京都新聞)</title>
+      <title>21日の天気（西日本）(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/ac4f85b66f41652305429800ff32f72ce29550ee?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 22:00:08 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/ac4f85b66f41652305429800ff32f72ce29550ee/comments</comments>
+      <description>◆大阪 曇りのち晴れ◆京都 曇りのち晴れ◆広島 曇り◆高松 曇り時々晴れ◆福岡 雨のち曇り◆鹿児島 曇りのち晴れ◆那覇 曇り</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ac4f85b66f41652305429800ff32f72ce29550ee</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;◆大阪 曇りのち晴れ◆京都 曇りのち晴れ◆広島 曇り◆高松 曇り時々晴れ◆福岡 雨のち曇り◆鹿児島 曇りのち晴れ◆那覇 曇り&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>古代ローマ遺跡のエネルギー、客室で感じて　トルコ・シリア大地震の被災地、ホテル再開(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/3df7a9e4f624c5c2db6b0204e7ee359a1790b89a?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 22:00:02 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000008-kyodonews-000-5-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/3df7a9e4f624c5c2db6b0204e7ee359a1790b89a/comments</comments>
+      <description>2023年2月のトルコ・シリア大地震で最大級の被災地になったトルコ南部アンタキヤに、古代ローマ遺跡を客室や空中通路から見下ろせる珍しいホテルがある。地震の被害を受け一時閉館したが、修復を経て営業を再開</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3df7a9e4f624c5c2db6b0204e7ee359a1790b89a</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000008-kyodonews-000-5-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000008-kyodonews-000-5-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000008-kyodonews-000-5-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000008-kyodonews-000-5-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;2023年2月のトルコ・シリア大地震で最大級の被災地になったトルコ南部アンタキヤに、古代ローマ遺跡を客室や空中通路から見下ろせる珍しいホテルがある。地震の被害を受け一時閉館したが、修復を経て営業を再開&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>21日の天気（東日本）(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/7ea152644e056ab5968573e72f4b8822648aa302?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 22:00:02 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/7ea152644e056ab5968573e72f4b8822648aa302/comments</comments>
+      <description>◆札幌 曇り◆秋田 晴れのち曇り◆仙台 曇りのち晴れ◆新潟 曇り◆東京 雪か雨のち晴れ◆名古屋 晴れ一時雨</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7ea152644e056ab5968573e72f4b8822648aa302</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;◆札幌 曇り◆秋田 晴れのち曇り◆仙台 曇りのち晴れ◆新潟 曇り◆東京 雪か雨のち晴れ◆名古屋 晴れ一時雨&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>小田急小田原線で人身事故 一部運転見合わせ(レスキューナウニュース)</title>
+      <link>https://news.yahoo.co.jp/articles/c27e4ec08d65952deae43cb82587e75a7c9285c2?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 21:55:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/c27e4ec08d65952deae43cb82587e75a7c9285c2/comments</comments>
+      <description>06:37頃、足柄～小田原駅間で発生した人身事故の影響で、小田急小田原線は新松田～小田原駅間の運転を見合わせています。振替輸送を行っています。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c27e4ec08d65952deae43cb82587e75a7c9285c2</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;06:37頃、足柄～小田原駅間で発生した人身事故の影響で、小田急小田原線は新松田～小田原駅間の運転を見合わせています。振替輸送を行っています。&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>【速報】【大雪】中央道や圏央道など4高速7区間、予防的通行止め開始見込み　関東甲信、20日午前9時以降(京都新聞)</title>
       <link>https://news.yahoo.co.jp/articles/18d049a64c677f3d8de1827dafd99385c158324d?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 21:48:16 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-1-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-5-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/18d049a64c677f3d8de1827dafd99385c158324d/comments</comments>
-      <description>中日本高速道路（ネクスコ中日本）は20日朝、大雪が予想されるとして、中央自動車道と圏央自動車道の高速道路2路線3区間で、20日午前9時ごろから予防的通行止めを開始する見込みだと発表した。 区間は、中央</description>
+      <description>中日本高速道路（ネクスコ中日本）は20日朝、大雪が予想されるとして、中央自動車道と圏央自動車道の高速道路4路線7区間で、20日午前9時以降に予防的通行止めを開始する見込みだと発表した。【地図画像】12</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/18d049a64c677f3d8de1827dafd99385c158324d</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;中日本高速道路（ネクスコ中日本）は20日朝、大雪が予想されるとして、中央自動車道と圏央自動車道の高速道路2路線3区間で、20日午前9時ごろから予防的通行止めを開始する見込みだと発表した。 区間は、中央&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-5-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-5-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-5-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-01947591-kyt-000-5-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;中日本高速道路（ネクスコ中日本）は20日朝、大雪が予想されるとして、中央自動車道と圏央自動車道の高速道路4路線7区間で、20日午前9時以降に予防的通行止めを開始する見込みだと発表した。【地図画像】12&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>東京・阿佐谷で4軒燃える火事　男性を救助も搬送先で死亡確認(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/c0399d7e516aba9e8021c6595eaf96b0d2986353?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 21:33:32 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000003-ann-000-3-thumb.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/c0399d7e516aba9e8021c6595eaf96b0d2986353/comments</comments>
+      <description>東京・阿佐谷の駅近くで建物4軒が燃える火事がありました。現場から救助された男性の死亡が確認されました。 警視庁などによりますと、19日午後8時半すぎ、杉並区阿佐谷北で「隣の家が燃えている」と通報があり</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c0399d7e516aba9e8021c6595eaf96b0d2986353</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000003-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000003-ann-000-3-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000003-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000003-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;東京・阿佐谷の駅近くで建物4軒が燃える火事がありました。現場から救助された男性の死亡が確認されました。 警視庁などによりますと、19日午後8時半すぎ、杉並区阿佐谷北で「隣の家が燃えている」と通報があり&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>最大震度5強で臨時会合　地震調査委「備えは万全に」(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/57a661ca84a23ec4a4eb11b7d28c5a9a53d09444?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 21:31:34 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000002-ann-000-5-thumb.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/57a661ca84a23ec4a4eb11b7d28c5a9a53d09444/comments</comments>
+      <description>北海道東方沖で発生した地震を受け、政府の地震調査委員会は臨時の会合を開催し、震源の周辺で過去に同じ規模の地震が繰り返し発生したとして注意を呼び掛けました。地震調査委員会 小原一成委員長「大きな地震に対</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/57a661ca84a23ec4a4eb11b7d28c5a9a53d09444</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000002-ann-000-5-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000002-ann-000-5-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000002-ann-000-5-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000002-ann-000-5-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;北海道東方沖で発生した地震を受け、政府の地震調査委員会は臨時の会合を開催し、震源の周辺で過去に同じ規模の地震が繰り返し発生したとして注意を呼び掛けました。地震調査委員会 小原一成委員長「大きな地震に対&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>雪予報に鉄道や空の便も影響か　高速道路「予防的通行止め」も(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/47cdd049d3842967a3c73c1b055e9b0cabf06cb0?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 21:30:35 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-2-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-5-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/47cdd049d3842967a3c73c1b055e9b0cabf06cb0/comments</comments>
       <description>雪の予報を受けて一部の高速道路では、予防的通行止めが実施される可能性があります。 国土交通省などによりますと、積雪や路面の凍結による事故などを防ぐため、20日午前6時以降に一部の区間で予防的通行止めを</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/47cdd049d3842967a3c73c1b055e9b0cabf06cb0</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-2-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-2-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-2-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-2-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;雪の予報を受けて一部の高速道路では、予防的通行止めが実施される可能性があります。 国土交通省などによりますと、積雪や路面の凍結による事故などを防ぐため、20日午前6時以降に一部の区間で予防的通行止めを&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-5-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-5-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-5-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ann-000-5-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;雪の予報を受けて一部の高速道路では、予防的通行止めが実施される可能性があります。 国土交通省などによりますと、積雪や路面の凍結による事故などを防ぐため、20日午前6時以降に一部の区間で予防的通行止めを&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>東京都心も積雪か　関東甲信で大雪の恐れ(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/be502dd1e9ef7ae4649a6ab4a4e1a1c5342ff007?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 21:29:36 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-2-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-5-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/be502dd1e9ef7ae4649a6ab4a4e1a1c5342ff007/comments</comments>
       <description>関東甲信地方では21日にかけて市街地でも雪が積もり、警報級の大雪となる恐れがあります。 南岸低気圧の影響で関東甲信はこの後、雪の範囲が拡大する見込みです。 20日午前中は甲信地方や関東の山間部で雪が降</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/be502dd1e9ef7ae4649a6ab4a4e1a1c5342ff007</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-2-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-2-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-2-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-2-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;関東甲信地方では21日にかけて市街地でも雪が積もり、警報級の大雪となる恐れがあります。 南岸低気圧の影響で関東甲信はこの後、雪の範囲が拡大する見込みです。 20日午前中は甲信地方や関東の山間部で雪が降&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-5-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-5-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-5-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-ann-000-5-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;関東甲信地方では21日にかけて市街地でも雪が積もり、警報級の大雪となる恐れがあります。 南岸低気圧の影響で関東甲信はこの後、雪の範囲が拡大する見込みです。 20日午前中は甲信地方や関東の山間部で雪が降&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>カザフ族の女性から見えてきた中国共産党の少数民族支配(Wedge（ウェッジ）)</title>
