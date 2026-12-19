@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:52:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:23:13 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,10 +14,37 @@
       <height>18</height>
     </image>
     <item>
+      <title>大阪・岸和田の公園の事故で39歳女性死亡(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/6e53c380753ba6fbfed32b57021cc0a43f686856?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 10:23:13 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/6e53c380753ba6fbfed32b57021cc0a43f686856/comments</comments>
+      <description>大阪府警岸和田署によると、岸和田市内の公園で起きた事故で、車の下敷きになった同市の女性（39）が搬送先の病院で死亡した。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6e53c380753ba6fbfed32b57021cc0a43f686856</guid>
+    </item>
+    <item>
+      <title>京都・舞鶴高専が最優秀賞　原発廃炉ロボコン、福島(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/a71b4555fbc1d0eae0aa13e044863ace80287de1?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 10:09:40 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/a71b4555fbc1d0eae0aa13e044863ace80287de1/comments</comments>
+      <description>ロボット製作を通して高等専門学校（高専）生らに東京電力福島第1原発の廃炉に興味を持ってもらおうと、福島県楢葉町で19日、第11回「廃炉創造ロボコン」が開かれた。全国14校16チームとタイ高専（KOSE</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a71b4555fbc1d0eae0aa13e044863ace80287de1</guid>
+    </item>
+    <item>
+      <title>本田航空機墜落、機体引き揚げ完了　ANAウイングス社員ら3人全員死亡(Aviation Wire)</title>
+      <link>https://news.yahoo.co.jp/articles/a761eb6a514933b99fd2af57830e52e479f031ae?source=rss</link>
+      <pubDate>Sat, 19 Dec 2026 10:09:29 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015002-awire-000-1-view.jpg?pri=l&amp;w=450&amp;h=290&amp;exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/a761eb6a514933b99fd2af57830e52e479f031ae/comments</comments>
+      <description>本田航空は12月19日、愛媛県伊方町沖で墜落した同社の訓練機について、機体の引き揚げ作業が完了したと発表した。ANAホールディングス（ANAHD、9202）傘下のANAウイングス（AKX/EH）から出</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a761eb6a514933b99fd2af57830e52e479f031ae</guid>
+    </item>
+    <item>
       <title>子どもたちがしめ縄作りに挑戦　三重・熊野市(中京テレビＮＥＷＳ)</title>
       <link>https://news.yahoo.co.jp/articles/b240b201b8028fa704c65a622ba45fc24ccd36a9?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:52:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-08268749-sp_ctv-000-1-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-08268749-sp_ctv-000-2-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/b240b201b8028fa704c65a622ba45fc24ccd36a9/comments</comments>
       <description>三重県熊野市で、お正月を前に、家族連れらがしめ縄作りに挑戦しました。この「しめ縄作り体験教室」には熊野市内の小・中学校に通う子どもと保護者、19日は約30人が参加しました。講師は世界遺産・花の窟神社総</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b240b201b8028fa704c65a622ba45fc24ccd36a9</guid>
@@ -26,7 +53,7 @@
       <title>青森のねぶた、映画村で輝く　由来の地・京都で(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/2a88d91950a9db5231ffba21189486a6aec8fd09?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:47:01 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000113-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=299&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/2a88d91950a9db5231ffba21189486a6aec8fd09/comments</comments>
       <description>京都市右京区の太秦映画村で19日、江戸時代の京都の町並みを再現したエリアに青森のねぶたの明かりをともすイベントが始まった。ねぶたが京都で行われていた行事に由来するという説にちなんで企画された。来年2月</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/2a88d91950a9db5231ffba21189486a6aec8fd09</guid>
@@ -35,7 +62,7 @@
       <title>ドローンを使った物流の拡大に向け実証実験　愛知・豊川市(中京テレビＮＥＷＳ)</title>
       <link>https://news.yahoo.co.jp/articles/76e290da81fdafcfa521b9e9542965673bb35725?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:47:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-09315642-sp_ctv-000-1-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-09315642-sp_ctv-000-2-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/76e290da81fdafcfa521b9e9542965673bb35725/comments</comments>
       <description>ドローンを使った物流の拡大に向け、住宅地での実用化を目指した実証実験が愛知県豊川市で行われました。これは、愛知県がドローンを使った物流の、さらなる拡大に向けた実証実験で、これまで、山間部や離島で行われ</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/76e290da81fdafcfa521b9e9542965673bb35725</guid>
@@ -44,7 +71,7 @@
       <title>「傍観者にならないで」　同性婚、大分で支援者講演(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/bf586804764a8e4f732e3ce25fc15839a9474758?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:45:24 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000112-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/bf586804764a8e4f732e3ce25fc15839a9474758/comments</comments>
       <description>LGBTQ＋（性的少数者）を支援する認定NPO法人「虹色ダイバーシティ」（大阪市）代表の村木真紀さん（52）が19日、大分市で講演した。今後、国内で同性婚に関する議論が活発になれば、反対派の声も高まる</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bf586804764a8e4f732e3ce25fc15839a9474758</guid>
@@ -62,7 +89,7 @@
       <title>闇に浮かぶ那智の滝と三重塔　和歌山の世界遺産で試験点灯(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/668941c20915c180deb34526ad4a4933e4f99bf1?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:41:02 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000111-kyodonews-000-2-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000111-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/668941c20915c180deb34526ad4a4933e4f99bf1/comments</comments>
       <description>和歌山県那智勝浦町の世界遺産・熊野那智大社のご神体「那智の滝」と近くの青岸渡寺の「三重塔」で19日、大みそかのライトアップに備えた試験点灯が行われた。 日没に合わせて水銀灯がともされると、朱色の三重塔</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/668941c20915c180deb34526ad4a4933e4f99bf1</guid>
@@ -71,7 +98,7 @@
       <title>若田さん「一緒に仕事しよう」　未来の飛行士へ講演会で呼びかけ(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/efafea231f8577d6616d65d68bdba7e59f2ce731?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:35:14 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000109-kyodonews-000-3-view.jpg?pri=l&amp;w=450&amp;h=279&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/efafea231f8577d6616d65d68bdba7e59f2ce731/comments</comments>
       <description>埼玉県大宮市（現さいたま市）出身の宇宙飛行士若田光一さん（63）が19日、さいたま市の青少年宇宙科学館で講演した。参加した小学生らに「宇宙飛行士は多くの国の人と協力して生活を豊かにする手助けができる。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/efafea231f8577d6616d65d68bdba7e59f2ce731</guid>
@@ -80,7 +107,7 @@
       <title>車の下敷きになり女性死亡　女児はマンホールに転落か　大阪・岸和田の公園　運転の男逮捕(産経新聞)</title>
       <link>https://news.yahoo.co.jp/articles/c3f3ca6dc61cbddf38f8bcc371cfab7bece365c2?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:29:24 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-2-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000120-san-000-3-view.jpg?pri=l&amp;w=450&amp;h=300&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/c3f3ca6dc61cbddf38f8bcc371cfab7bece365c2/comments</comments>
       <description>19日午後1時25分ごろ、大阪府岸和田市地蔵浜町の浜工業公園で「車の単独事故です。1人が車の下敷きになっています」と通行人の男性から119番があった。岸和田市消防本部によると、救急隊が現場でワンボック</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c3f3ca6dc61cbddf38f8bcc371cfab7bece365c2</guid>
@@ -95,10 +122,10 @@
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d2ef5477854d4946bc5b8c07db4a1018bb8bf317</guid>
     </item>
     <item>
-      <title>東京23区でも積雪の可能性　関東甲信では「警報級の大雪」の恐れ　24時間予想降雪量は東京23区5センチ、関東北部・南部の平地7センチ、甲信地方20センチ（20日午後6時から21日午後6時まで 多い所で）　　　　　　　　　　(FNNプライムオンライン)</title>
+      <title>東京23区でも積雪の可能性　関東甲信では「警報級の大雪」の恐れ　24時間予想降雪量は東京23区5センチ、関東北部・南部の平地7センチ、甲信地方20センチ（20日午後6時から21日午後6時まで 多い所で）　　　　　　　　　(FNNプライムオンライン)</title>
       <link>https://news.yahoo.co.jp/articles/9e37f1cac7db4201177b04ced64a37961a3f55d7?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 09:26:20 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274939-fnnprimev-000-4-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274939-fnnprimev-000-5-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/9e37f1cac7db4201177b04ced64a37961a3f55d7/comments</comments>
       <description>気象庁によりますと、関東甲信地方では、20日昼過ぎから21日にかけて、山沿いや山地を中心に大雪となり、関東地方の平地でも大雪となる所がある見込みです。大雪や路面の凍結による交通障害に注意・警戒するよう</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9e37f1cac7db4201177b04ced64a37961a3f55d7</guid>
@@ -323,7 +350,7 @@
       <title>逆走車にはねられ女性死亡　ひき逃げ事件とみて捜査　横浜市中区(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/84aed7b5de4a0f86a7f72977f26719916c6d62d8?source=rss</link>
       <pubDate>Sat, 19 Dec 2026 08:18:48 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000048-ann-000-9-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000048-ann-000-10-thumb.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/84aed7b5de4a0f86a7f72977f26719916c6d62d8/comments</comments>
       <description>横浜市中区の路上で女性が逆走してきた車にはねられ、死亡しました。警察はひき逃げ事件とみて捜査しています。 19日午前8時前、横浜市中区の路上で「意識なし。歩行者出血あり」と119番通報がありました。 </description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/84aed7b5de4a0f86a7f72977f26719916c6d62d8</guid>
@@ -1781,33 +1808,6 @@
       <comments>https://news.yahoo.co.jp/articles/a5d2d03e30082d01c55b60640839eef73510c798/comments</comments>
       <description>気象庁は北海道で震度5強を観測した今回の地震を受け、「北海道・三陸沖後発地震注意情報」を発表しました。 これは日本海溝・千島海溝付近でマグニチュード7.0以上の地震が起きた場合に、その後、発生する可能</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a5d2d03e30082d01c55b60640839eef73510c798</guid>
-    </item>
-    <item>
-      <title>北海道・東北・北陸で大荒れ天気…関東も20日から“警報級大雪”か(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 15:18:15 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-90206982-ann-000-3-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2/comments</comments>
-      <description>18日は冬型の気圧配置と寒気の影響で、北海道・東北・北陸を中心に大荒れの天気となりました。20日からは関東でも警報級の大雪となる可能性が出てきています。【動画】天気下り坂 あす雪への備えを!月曜日通勤</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/69d32b91800cc82a9a897a3423287fab45fbbef2</guid>
-    </item>
-    <item>
-      <title>後発地震注意情報を発表、4月以来3回目(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/dec8b79f28c9635e44e2a101980e209bed52e3e8?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 15:18:15 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?pri=l&amp;w=450&amp;h=450&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/dec8b79f28c9635e44e2a101980e209bed52e3e8/comments</comments>
-      <description>北海道別海町で震度5強を観測した地震で、気象庁は19日、北海道・三陸沖後発地震注意情報を発表した。4月以来3回目。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/dec8b79f28c9635e44e2a101980e209bed52e3e8</guid>
-    </item>
-    <item>
-      <title>北海道で震度5強、どこで起きた？ 震源値の分析で日米に約60キロのズレ 「後発地震注意情報」の発表を左右…背景に北方領土 専門家が解説(ABEMA TIMES)</title>
-      <link>https://news.yahoo.co.jp/articles/2ddc29bf26c4303c983bafc9b693e3e1d3ab663f?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 15:15:34 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-10298840-abemav-000-2-view.jpg?pri=l&amp;w=450&amp;h=253&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/2ddc29bf26c4303c983bafc9b693e3e1d3ab663f/comments</comments>
-      <description>18日午後9時55分頃、北海道東方沖を震源とするマグニチュード（M）7.2の地震があり、北海道別海町で震度5強、根室市、清里町、浜中町、中標津町、標津町で震度5弱を観測した（若干の海面変動があっても津</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/2ddc29bf26c4303c983bafc9b693e3e1d3ab663f</guid>
     </item>
   </channel>
 </rss>
