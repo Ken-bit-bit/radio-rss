@@ -24,10 +24,12 @@ Usage: python3 scripts/update_yahoo.py [business|world|domestic|all]
 Outputs: feeds/yahoo-business.xml, feeds/yahoo-world.xml, feeds/yahoo-domestic.xml
 """
 import copy
+import html as html_lib
 import json
 import re
 import sys
 import unicodedata
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import format_datetime, parsedate_to_datetime
@@ -129,6 +131,11 @@ FEEDS = {
     },
 }
 
+MEDIA_NS = "http://search.yahoo.com/mrss/"
+CONTENT_NS = "http://purl.org/rss/1.0/modules/content/"
+ET.register_namespace("media", MEDIA_NS)
+ET.register_namespace("content", CONTENT_NS)
+
 SOURCE_RE = re.compile(r"\(([^()]*)\)\s*$")
 SOURCE_RE_FW = re.compile(r"（([^（）]*)）\s*$")
 
@@ -195,6 +202,44 @@ def load_excluded(name, cfg):
         }
 
 
+def enrich_item(item):
+    """Make Feedly show a large image when the article is opened.
+
+    Yahoo items carry a non-standard <image> element (small, w=450)
+    that Feedly ignores in the article view. Reuse that image at its
+    original size (drop the w/h sizing parameters) and expose it the
+    standard ways: media:content, enclosure, and an <img> at the top
+    of content:encoded followed by the description.
+    """
+    image = (item.findtext("image") or "").strip()
+    if not image:
+        return
+    parts = urllib.parse.urlsplit(image)
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query)
+             if k not in ("pri", "w", "h")]
+    large = urllib.parse.urlunsplit(
+        parts._replace(query=urllib.parse.urlencode(query)))
+    img_el = item.find("image")
+    if img_el is not None:
+        img_el.text = large
+    for tag in (f"{{{MEDIA_NS}}}content", f"{{{MEDIA_NS}}}thumbnail",
+                "enclosure", f"{{{CONTENT_NS}}}encoded"):
+        for old in item.findall(tag):
+            item.remove(old)
+    ET.SubElement(item, f"{{{MEDIA_NS}}}content",
+                  {"url": large, "medium": "image", "type": "image/jpeg"})
+    ET.SubElement(item, f"{{{MEDIA_NS}}}thumbnail", {"url": large})
+    ET.SubElement(item, "enclosure",
+                  {"url": large, "type": "image/jpeg", "length": "0"})
+    desc = item.findtext("description") or ""
+    encoded = ET.SubElement(item, f"{{{CONTENT_NS}}}encoded")
+    encoded.text = (
+        f'<p><img src="{html_lib.escape(large, quote=True)}" '
+        f'style="max-width:100%;height:auto;" /></p>'
+        f"<p>{html_lib.escape(desc)}</p>"
+    )
+
+
 def update_feed(name, cfg):
     excluded = load_excluded(name, cfg)
     feed_path = ROOT / cfg["feed_path"]
@@ -239,6 +284,7 @@ def update_feed(name, cfg):
         if item.find("guid") is None and item.findtext("link"):
             guid = ET.SubElement(item, "guid", {"isPermaLink": "false"})
             guid.text = item.findtext("link").split("?")[0]
+        enrich_item(item)
         merged.append(item)
 
     epoch = parsedate_to_datetime("Thu, 01 Jan 1970 00:00:00 GMT")
