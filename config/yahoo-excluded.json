@@ -42,7 +42,11 @@
       "SPA!",
       "スマートモビリティJP",
       "ハフポスト日本版",
-      "朝日新聞デジタルマガジン＆［and］"
+      "朝日新聞デジタルマガジン＆［and］",
+      "Aviation Wire",
+      "THE21オンライン",
+      "マネーポストWEB",
+      "東海テレビ"
     ]
   },
   "world": {
@@ -65,7 +69,8 @@
       "BuzzFeed Japan",
       "MEGABRASIL",
       "日本ファクトチェックセンター",
-      "BUSINESS INSIDER JAPAN"
+      "BUSINESS INSIDER JAPAN",
+      "ハフポスト日本版"
     ]
   },
   "domestic": {
@@ -93,7 +98,14 @@
       "withnews by 朝日新聞",
       "週プレNEWS",
       "中日スポーツ",
-      "日刊スポーツ"
+      "日刊スポーツ",
+      "ABEMA TIMES",
+      "Aviation Wire",
+      "BUSINESS INSIDER JAPAN",
+      "MBC南日本放送",
+      "RSK山陽放送",
+      "スポニチアネックス",
+      "東海テレビ"
     ]
   }
 }
