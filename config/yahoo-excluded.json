@@ -57,7 +57,44 @@
       "文春オンライン"
     ]
   },
+  "world": {
+    "column": [
+      "クーリエ・ジャポン",
+      "みんなの経済新聞ネットワーク",
+      "NEWSポストセブン"
+    ],
+    "korean": [
+      "中央日報日本語版",
+      "朝鮮日報日本語版",
+      "ハンギョレ新聞",
+      "聯合ニュース"
+    ],
+    "other": [
+      "マカオ新聞",
+      "GLOBE＋",
+      "ブラジル日報",
+      "週プレNEWS",
+      "BuzzFeed Japan",
+      "MEGABRASIL",
+      "日本ファクトチェックセンター",
+      "BUSINESS INSIDER JAPAN",
+      "ハフポスト日本版",
+      "AERA DIGITAL"
+    ]
+  },
   "domestic": {
+    "weekly": [
+      "AERA DIGITAL",
+      "SPA!",
+      "プレジデントオンライン",
+      "文春オンライン",
+      "FRIDAY",
+      "週刊女性PRIME"
+    ],
+    "weather": [
+      "日本気象協会tenki.jp",
+      "ウェザーマップ"
+    ],
     "local": [
       "読売テレビ",
       "西日本新聞me",
@@ -85,43 +122,6 @@
       "集英社オンライン",
       "中京テレビＮＥＷＳ",
       "福祉新聞WEB"
-    ],
-    "weather": [
-      "日本気象協会tenki.jp",
-      "ウェザーマップ"
-    ],
-    "weekly": [
-      "AERA DIGITAL",
-      "SPA!",
-      "プレジデントオンライン",
-      "文春オンライン",
-      "FRIDAY",
-      "週刊女性PRIME"
-    ]
-  },
-  "world": {
-    "column": [
-      "クーリエ・ジャポン",
-      "みんなの経済新聞ネットワーク",
-      "NEWSポストセブン"
-    ],
-    "korean": [
-      "中央日報日本語版",
-      "朝鮮日報日本語版",
-      "ハンギョレ新聞",
-      "聯合ニュース"
-    ],
-    "other": [
-      "マカオ新聞",
-      "GLOBE＋",
-      "ブラジル日報",
-      "週プレNEWS",
-      "BuzzFeed Japan",
-      "MEGABRASIL",
-      "日本ファクトチェックセンター",
-      "BUSINESS INSIDER JAPAN",
-      "ハフポスト日本版",
-      "AERA DIGITAL"
     ]
   }
 }
