@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:15:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:00:08 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,17 +14,43 @@
       <height>18</height>
     </image>
     <item>
+      <title>22日の天気（西日本）(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/7b98731e710233e3630eb0ebf064bf8a63c863c4?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 22:00:08 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/7b98731e710233e3630eb0ebf064bf8a63c863c4/comments</comments>
+      <description>◆大阪 晴れ◆京都 晴れ◆広島 晴れ時々曇り◆高松 晴れ◆福岡 曇り時々晴れ◆鹿児島 晴れ◆那覇 曇り時々晴れ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7b98731e710233e3630eb0ebf064bf8a63c863c4</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;◆大阪 晴れ◆京都 晴れ◆広島 晴れ時々曇り◆高松 晴れ◆福岡 曇り時々晴れ◆鹿児島 晴れ◆那覇 曇り時々晴れ&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>22日の天気（東日本）(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/6adbb1aa889ac5826e493d2e97459fd3f72b5cec?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 22:00:01 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/6adbb1aa889ac5826e493d2e97459fd3f72b5cec/comments</comments>
+      <description>◆札幌 曇り一時雪◆秋田 曇り一時雨か雪◆仙台 晴れ◆新潟 曇りのち一時雨◆東京 晴れ◆名古屋 晴れ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6adbb1aa889ac5826e493d2e97459fd3f72b5cec</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;◆札幌 曇り一時雪◆秋田 曇り一時雨か雪◆仙台 晴れ◆新潟 曇りのち一時雨◆東京 晴れ◆名古屋 晴れ&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>山形で住宅火災、2人死亡　住人親子と連絡取れず(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/eccae34bb2dfb8b4569a4417b292eec44c755aa0?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 21:15:52 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-2-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/eccae34bb2dfb8b4569a4417b292eec44c755aa0/comments</comments>
       <description>20日午後8時15分ごろ、山形市肴町の伊藤利美さん（62）方で「炎が上がっている」と付近の住民から110番があった。山形署によると、一部2階建て住宅が焼け、焼け跡から性別不明の2人の遺体が見つかった。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/eccae34bb2dfb8b4569a4417b292eec44c755aa0</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-2-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;20日午後8時15分ごろ、山形市肴町の伊藤利美さん（62）方で「炎が上がっている」と付近の住民から110番があった。山形署によると、一部2階建て住宅が焼け、焼け跡から性別不明の2人の遺体が見つかった。&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000017-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;20日午後8時15分ごろ、山形市肴町の伊藤利美さん（62）方で「炎が上がっている」と付近の住民から110番があった。山形署によると、一部2階建て住宅が焼け、焼け跡から性別不明の2人の遺体が見つかった。&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>山形市で住宅火災、2人死亡(共同通信)</title>
@@ -43,53 +69,53 @@
       <title>特急列車と軽自動車が衝突　60歳男性死亡　愛媛・JR予讃線(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/fda57e12f4680f6afba2ae69346ec0ce1c487938?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 20:55:26 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-1-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-2-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/fda57e12f4680f6afba2ae69346ec0ce1c487938/comments</comments>
       <description>愛媛県伊予市のJR予讃線で特急列車と軽自動車が衝突する事故があり、車を運転していた60歳の男性が死亡しました。 警察によりますと、20日午前10時半すぎ、伊予市下三谷のJR予讃線の踏切で松山発宇和島行</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/fda57e12f4680f6afba2ae69346ec0ce1c487938</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-1-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-1-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-1-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-1-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;愛媛県伊予市のJR予讃線で特急列車と軽自動車が衝突する事故があり、車を運転していた60歳の男性が死亡しました。 警察によりますと、20日午前10時半すぎ、伊予市下三谷のJR予讃線の踏切で松山発宇和島行&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-2-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-2-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-2-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000005-ann-000-2-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;愛媛県伊予市のJR予讃線で特急列車と軽自動車が衝突する事故があり、車を運転していた60歳の男性が死亡しました。 警察によりますと、20日午前10時半すぎ、伊予市下三谷のJR予讃線の踏切で松山発宇和島行&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>「予防的通行止め」順次解除へ　羽田発着の空の便に影響か(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/de30b95914c4deda3963f5be5912388c251d3207?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 20:52:28 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-1-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-3-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/de30b95914c4deda3963f5be5912388c251d3207/comments</comments>
       <description>雪の影響で高速道路では予防的通行止めが実施されました。 首都高速では4号新宿線の下り・三宅坂ジャンクションと高井戸インターチェンジの間や中央環状線の内回りと外回りの一部の区間が通行止めとなりましたが、</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/de30b95914c4deda3963f5be5912388c251d3207</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-1-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-1-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-1-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-1-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;雪の影響で高速道路では予防的通行止めが実施されました。 首都高速では4号新宿線の下り・三宅坂ジャンクションと高井戸インターチェンジの間や中央環状線の内回りと外回りの一部の区間が通行止めとなりましたが、&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-3-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000004-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;雪の影響で高速道路では予防的通行止めが実施されました。 首都高速では4号新宿線の下り・三宅坂ジャンクションと高井戸インターチェンジの間や中央環状線の内回りと外回りの一部の区間が通行止めとなりましたが、&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>東京都心で強い冷え込み　通勤・通学ラッシュ前の新宿駅は(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/66a86ee9899242c42b3917b64b7ce96b36fbbf84?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 20:51:29 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-2-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-3-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/66a86ee9899242c42b3917b64b7ce96b36fbbf84/comments</comments>
       <description>雪のピークは過ぎたものの、都心は1℃台の気温となり、強く冷え込んでいます。間もなく通勤・通学ラッシュの時間帯となるJR新宿駅から報告です。 新宿では現在、雨や雪は降っていませんが、21日朝は気温が低く</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/66a86ee9899242c42b3917b64b7ce96b36fbbf84</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-2-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-2-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-2-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-2-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;雪のピークは過ぎたものの、都心は1℃台の気温となり、強く冷え込んでいます。間もなく通勤・通学ラッシュの時間帯となるJR新宿駅から報告です。 新宿では現在、雨や雪は降っていませんが、21日朝は気温が低く&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-3-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000003-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;雪のピークは過ぎたものの、都心は1℃台の気温となり、強く冷え込んでいます。間もなく通勤・通学ラッシュの時間帯となるJR新宿駅から報告です。 新宿では現在、雨や雪は降っていませんが、21日朝は気温が低く&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>関東の各地で初雪を観測　平地も積雪　路面凍結注意(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/4619f4675e29fc0bd37fea0698345387de74fdf1?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 20:50:30 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-7-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-9-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/4619f4675e29fc0bd37fea0698345387de74fdf1/comments</comments>
       <description>関東甲信の広い範囲で雪が降り、この冬一番の積雪を観測しています。路面の凍結に注意が必要です。 日本の南岸を通る低気圧の影響で、関東甲信は20日から広く雪となり、各地の気象台から初雪の発表がありました。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4619f4675e29fc0bd37fea0698345387de74fdf1</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-7-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-7-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-7-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-7-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;関東甲信の広い範囲で雪が降り、この冬一番の積雪を観測しています。路面の凍結に注意が必要です。 日本の南岸を通る低気圧の影響で、関東甲信は20日から広く雪となり、各地の気象台から初雪の発表がありました。&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-9-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-9-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-9-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000002-ann-000-9-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;関東甲信の広い範囲で雪が降り、この冬一番の積雪を観測しています。路面の凍結に注意が必要です。 日本の南岸を通る低気圧の影響で、関東甲信は20日から広く雪となり、各地の気象台から初雪の発表がありました。&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>小田原に泊まれる八百屋オープン　買った野菜で自炊もできます(共同通信)</title>
@@ -121,14 +147,14 @@
       <title>関東で警報級大雪 “家ごもり”「町中華」出前殺到 都心積雪か22年前の悪夢再び？(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/a683459e7363afee801e0432ced671b913b15887?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 16:48:16 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-2-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/a683459e7363afee801e0432ced671b913b15887/comments</comments>
       <description>気象庁は東京都心で初雪を観測したと発表しました。平年より14日早く、昨シーズンより13日早い初雪です。【画像】関東で警報級大雪 “家ごもり”「町中華」出前殺到 都心積雪か22年前の悪夢再び?月曜にかけ</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a683459e7363afee801e0432ced671b913b15887</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-2-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;気象庁は東京都心で初雪を観測したと発表しました。平年より14日早く、昨シーズンより13日早い初雪です。【画像】関東で警報級大雪 “家ごもり”「町中華」出前殺到 都心積雪か22年前の悪夢再び?月曜にかけ&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-90207110-ann-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;気象庁は東京都心で初雪を観測したと発表しました。平年より14日早く、昨シーズンより13日早い初雪です。【画像】関東で警報級大雪 “家ごもり”「町中華」出前殺到 都心積雪か22年前の悪夢再び?月曜にかけ&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>旭区の市営集合住宅で火災　火元の一室が全焼　9人搬送も命に別条なし(産経新聞)</title>
@@ -147,14 +173,14 @@
       <title>乗用車が歩道に乗り上げ3人はねる　対向右折車を避けようとしたか　埼玉・越谷市(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/47f1910bb58b8b6717f9cad37186449563c2652a?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 15:20:48 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-5-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-8-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/47f1910bb58b8b6717f9cad37186449563c2652a/comments</comments>
       <description>埼玉県越谷市の交差点で乗用車が歩道に乗り上げ、歩行者3人をはねる事故がありました。 20日午前11時40分ごろ、越谷市レイクタウンで「車両と歩行者複数人が関係する交通事故」と目撃した人から通報がありま</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/47f1910bb58b8b6717f9cad37186449563c2652a</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-5-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-5-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-5-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-5-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;埼玉県越谷市の交差点で乗用車が歩道に乗り上げ、歩行者3人をはねる事故がありました。 20日午前11時40分ごろ、越谷市レイクタウンで「車両と歩行者複数人が関係する交通事故」と目撃した人から通報がありま&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-8-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-8-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-8-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000000-ann-000-8-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;埼玉県越谷市の交差点で乗用車が歩道に乗り上げ、歩行者3人をはねる事故がありました。 20日午前11時40分ごろ、越谷市レイクタウンで「車両と歩行者複数人が関係する交通事故」と目撃した人から通報がありま&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>関東など東日本で初雪ラッシュ 21日未明にかけ大雪ピーク 都区部などでも積雪か(テレビ朝日系（ANN）)</title>
@@ -2586,32 +2612,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000037-ann-000-2-thumb.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000037-ann-000-2-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000037-ann-000-2-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;熊本県で建物が全焼する火事が相次ぎ、3人が死亡しました。 警察によりますと、18日午後6時ごろ、人吉市にある家屋で火が出たと近隣の住民から通報がありました。 駆け付けた消防により、火はおよそ5時間後に&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>北海道で今季一番の積雪　あすは関東でも雪 都心は降雪5cm予想(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/8a43e195b66d090c242640475259b7fc4a32f620?source=rss</link>
-      <pubDate>Sat, 19 Dec 2026 03:19:30 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000036-ann-000-3-thumb.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/8a43e195b66d090c242640475259b7fc4a32f620/comments</comments>
-      <description>19日は北海道で猛烈な吹雪となっています。20日は関東でも雪が降る予想で、都心など平野部でも積もる恐れがあります。 北海道付近は冬型の気圧配置となっていて、日本海側を中心に雪や風が強まっています。 宗</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8a43e195b66d090c242640475259b7fc4a32f620</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000036-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000036-ann-000-3-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000036-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000036-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;19日は北海道で猛烈な吹雪となっています。20日は関東でも雪が降る予想で、都心など平野部でも積もる恐れがあります。 北海道付近は冬型の気圧配置となっていて、日本海側を中心に雪や風が強まっています。 宗&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>北海道で最大震度5強　一夜明け被害の様子は 役場で天井パネル落下も　(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/7ed57bb3694fd30b4e9188cecd1d6c39c69c8746?source=rss</link>
-      <pubDate>Sat, 19 Dec 2026 03:17:36 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000034-ann-000-4-thumb.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/7ed57bb3694fd30b4e9188cecd1d6c39c69c8746/comments</comments>
-      <description>18日、北海道で最大震度5強を観測する地震が発生し、政府は「北海道・三陸沖後発地震注意情報」を発表しました。一夜明けた北海道中標津町から報告です。 震度5弱を観測した中標津町の役場の中に来ています。 </description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7ed57bb3694fd30b4e9188cecd1d6c39c69c8746</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000034-ann-000-4-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000034-ann-000-4-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000034-ann-000-4-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000034-ann-000-4-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;18日、北海道で最大震度5強を観測する地震が発生し、政府は「北海道・三陸沖後発地震注意情報」を発表しました。一夜明けた北海道中標津町から報告です。 震度5弱を観測した中標津町の役場の中に来ています。 &lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
