@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:34:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:11:15 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,30 +14,121 @@
       <height>18</height>
     </image>
     <item>
+      <title>低気圧影響、関東で降雪　日光など3時間で10センチ超(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/df8a02f4391a3134ab027d0ece944e5468d0a5a6?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 08:11:15 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000078-kyodonews-000-2-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/df8a02f4391a3134ab027d0ece944e5468d0a5a6/comments</comments>
+      <description>列島の南を通過した低気圧の影響で、関東を中心に20日は雨や雪が降った。高速道路が予防的に通行止めとなるなど、交通にも影響。気象庁は、関東甲信では21日朝にかけ雪が降るとして、大雪や路面凍結による交通障</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/df8a02f4391a3134ab027d0ece944e5468d0a5a6</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000078-kyodonews-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000078-kyodonews-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000078-kyodonews-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000078-kyodonews-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;列島の南を通過した低気圧の影響で、関東を中心に20日は雨や雪が降った。高速道路が予防的に通行止めとなるなど、交通にも影響。気象庁は、関東甲信では21日朝にかけ雪が降るとして、大雪や路面凍結による交通障&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>交差点信号歩車分離で事故防止を　3歳娘失った母、普及訴え活動(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/ec2d83d6f12d141284e5796121ae8d2bf4fd4c46?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 08:00:01 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000077-kyodonews-000-4-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/ec2d83d6f12d141284e5796121ae8d2bf4fd4c46/comments</comments>
+      <description>水戸市の自宅近くの県道交差点で2025年11月、青信号で横断歩道を渡っていた原田恵理香ちゃん＝当時（3）＝が、後方から左折してきた乗用車にはねられ死亡した。現場は歩道橋の柱により歩行者を確認しにくい面</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ec2d83d6f12d141284e5796121ae8d2bf4fd4c46</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000077-kyodonews-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000077-kyodonews-000-4-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000077-kyodonews-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000077-kyodonews-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;水戸市の自宅近くの県道交差点で2025年11月、青信号で横断歩道を渡っていた原田恵理香ちゃん＝当時（3）＝が、後方から左折してきた乗用車にはねられ死亡した。現場は歩道橋の柱により歩行者を確認しにくい面&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>島根で釣り中の父子が海中に転落、救助(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/0e2c3da993b306dceb0984f05a778d7e9ee1e9f6?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 07:59:05 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/0e2c3da993b306dceb0984f05a778d7e9ee1e9f6/comments</comments>
+      <description>島根県警によると20日午後、「夫と息子が海で釣りをしていて、息子が海に落ちた」と女性から110番があった。海上保安庁によると、約2時間後に海中から子どもと父親を救助し、救急搬送された。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0e2c3da993b306dceb0984f05a778d7e9ee1e9f6</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;島根県警によると20日午後、「夫と息子が海で釣りをしていて、息子が海に落ちた」と女性から110番があった。海上保安庁によると、約2時間後に海中から子どもと父親を救助し、救急搬送された。&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>海洋プラ対策で日中韓連携　閣僚欠席「影響なし」(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/295d2d6432f4bb755adfd4d5eefd81ad3b1536a1?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 07:50:15 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000073-kyodonews-000-3-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/295d2d6432f4bb755adfd4d5eefd81ad3b1536a1/comments</comments>
+      <description>日中韓の環境相会合は20日、横浜市で全体会合を開き、プラスチックなどの海洋ごみ対策や気候変動分野での連携強化に向けた共同声明を採択した。中国は閣僚が欠席し、代わりに担当局長が参加した。笹川博義環境相は</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/295d2d6432f4bb755adfd4d5eefd81ad3b1536a1</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000073-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000073-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000073-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000073-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;日中韓の環境相会合は20日、横浜市で全体会合を開き、プラスチックなどの海洋ごみ対策や気候変動分野での連携強化に向けた共同声明を採択した。中国は閣僚が欠席し、代わりに担当局長が参加した。笹川博義環境相は&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>長野県 栃木県に大雪警報を発表　気象庁(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/7030c3829cd10d3d2afe544b083e81509f930326?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 07:40:05 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000023-ann-000-16-thumb.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/7030c3829cd10d3d2afe544b083e81509f930326/comments</comments>
+      <description>気象庁は、長野県と栃木県に大雪警報を発表しました。 長野県軽井沢では12時間で24センチの雪が降り、12月として観測史上1位の大雪となっています。 また、午後には関東北部でも本格的な雪になり、水戸で初</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7030c3829cd10d3d2afe544b083e81509f930326</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000023-ann-000-16-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000023-ann-000-16-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000023-ann-000-16-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000023-ann-000-16-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;気象庁は、長野県と栃木県に大雪警報を発表しました。 長野県軽井沢では12時間で24センチの雪が降り、12月として観測史上1位の大雪となっています。 また、午後には関東北部でも本格的な雪になり、水戸で初&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>宮城県美術館で「ぬい活」開催　マイぬいぐるみと絵画や彫刻撮影(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/ad29a7688e136e44c552181c96534be017fee4a1?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 07:38:56 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000069-kyodonews-000-4-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/ad29a7688e136e44c552181c96534be017fee4a1/comments</comments>
+      <description>美術館で「ぬい活」いかが―。絵画や彫刻作品を身近に感じてもらおうと、宮城県美術館（仙台市）は20日、お気に入りのぬいぐるみと館内の展示スペースや庭園を巡り、写真撮影できるイベント「ぬいぬい鑑賞日」を開</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ad29a7688e136e44c552181c96534be017fee4a1</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000069-kyodonews-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000069-kyodonews-000-4-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000069-kyodonews-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000069-kyodonews-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;美術館で「ぬい活」いかが―。絵画や彫刻作品を身近に感じてもらおうと、宮城県美術館（仙台市）は20日、お気に入りのぬいぐるみと館内の展示スペースや庭園を巡り、写真撮影できるイベント「ぬいぬい鑑賞日」を開&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>阪神大震災、9人の銘板を追加　復興合唱曲制作の臼井真さんも(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/809c27ef2e182d190c653568940fef27b40eeadf?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 07:37:13 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000068-kyodonews-000-3-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/809c27ef2e182d190c653568940fef27b40eeadf/comments</comments>
+      <description>阪神大震災の犠牲者らの氏名を掲げた神戸市中央区の「慰霊と復興のモニュメント」に20日、新たに9人の銘板が加えられた。直接の犠牲者ではないものの遺族が希望した被災者2人と、復興に尽力した7人で、銘板は計</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/809c27ef2e182d190c653568940fef27b40eeadf</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000068-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000068-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000068-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000068-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;阪神大震災の犠牲者らの氏名を掲げた神戸市中央区の「慰霊と復興のモニュメント」に20日、新たに9人の銘板が加えられた。直接の犠牲者ではないものの遺族が希望した被災者2人と、復興に尽力した7人で、銘板は計&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>陸自、文民統制揺らぐ66％　文科相不適任84％、共同調査(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/e3d966f75e83d97e5c838be3a646817425ed8035?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 07:34:27 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-2-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-8-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/e3d966f75e83d97e5c838be3a646817425ed8035/comments</comments>
       <description>共同通信社が19、20両日実施した全国電話世論調査によると、陸上自衛隊の3等陸尉が死亡した事件を巡り、自衛隊で文民統制の原則が「揺らいでいる」との回答は「どちらかといえば」を含めて66.4％だった。来</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e3d966f75e83d97e5c838be3a646817425ed8035</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-2-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;共同通信社が19、20両日実施した全国電話世論調査によると、陸上自衛隊の3等陸尉が死亡した事件を巡り、自衛隊で文民統制の原則が「揺らいでいる」との回答は「どちらかといえば」を含めて66.4％だった。来&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-8-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-8-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-8-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-kyodonews-000-8-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;共同通信社が19、20両日実施した全国電話世論調査によると、陸上自衛隊の3等陸尉が死亡した事件を巡り、自衛隊で文民統制の原則が「揺らいでいる」との回答は「どちらかといえば」を含めて66.4％だった。来&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>長野と栃木で大雪警報　東京23区は最大5㎝の降雪か(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/81c530ea51831ceffe9edbdd539c5ba933de8257?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 07:33:50 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-1-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-2-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/81c530ea51831ceffe9edbdd539c5ba933de8257/comments</comments>
       <description>長野県と栃木県に現在、大雪警報が発表されています。 長野県軽井沢では、12時間で21センチの雪が降り12月として観測史上1位の大雪となっています。 また、午後には関東北部でも本格的な雪になり、水戸で初</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/81c530ea51831ceffe9edbdd539c5ba933de8257</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;長野県と栃木県に現在、大雪警報が発表されています。 長野県軽井沢では、12時間で21センチの雪が降り12月として観測史上1位の大雪となっています。 また、午後には関東北部でも本格的な雪になり、水戸で初&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010007-annd-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;長野県と栃木県に現在、大雪警報が発表されています。 長野県軽井沢では、12時間で21センチの雪が降り12月として観測史上1位の大雪となっています。 また、午後には関東北部でも本格的な雪になり、水戸で初&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>女子プロレスラー・神取忍さんらが特殊詐欺などの被害防止を訴え(テレビ朝日系（ANN）)</title>
@@ -173,14 +264,14 @@
       <title>教諭が生徒を盗撮未遂疑い　兵庫、端末に複数動画(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/334b80ceae89b41711e32460e56ba76b5421ea99?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 06:44:06 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-4-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-5-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/334b80ceae89b41711e32460e56ba76b5421ea99/comments</comments>
       <description>兵庫県警は20日、淡路市の県立高の廊下で女子生徒（18）のスカート内を撮影しようとしたとして、性的姿態撮影処罰法違反（撮影未遂）の疑いで、この高校に勤務する教諭片山裕翔容疑者（28）＝南あわじ市＝を逮</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/334b80ceae89b41711e32460e56ba76b5421ea99</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-4-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;兵庫県警は20日、淡路市の県立高の廊下で女子生徒（18）のスカート内を撮影しようとしたとして、性的姿態撮影処罰法違反（撮影未遂）の疑いで、この高校に勤務する教諭片山裕翔容疑者（28）＝南あわじ市＝を逮&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-5-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-5-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-5-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000055-kyodonews-000-5-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;兵庫県警は20日、淡路市の県立高の廊下で女子生徒（18）のスカート内を撮影しようとしたとして、性的姿態撮影処罰法違反（撮影未遂）の疑いで、この高校に勤務する教諭片山裕翔容疑者（28）＝南あわじ市＝を逮&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>投票率は前回を15ポイントあまり上回る（14時現在） 有権者の関心の高さ反映か　佐賀県知事選挙の投票進む(FNNプライムオンライン)</title>
@@ -225,14 +316,14 @@
       <title>｢訓練｣現場に”指導役”らが松本駐屯地の衛生担当隊員を呼び出す　気を失った自衛官の手当てをさせるため(信濃毎日新聞デジタル)</title>
       <link>https://news.yahoo.co.jp/articles/90a28cadc5c9a3e76dc0ae9e284a59dceec659cf?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 05:54:32 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-1-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-2-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/90a28cadc5c9a3e76dc0ae9e284a59dceec659cf/comments</comments>
       <description>長野県松本市内田の山中で9月、「私的訓練」に参加した陸上自衛隊の20代男性3等陸尉が後日死亡し、「指導役」の隊員ら5人が傷害容疑で逮捕された事件で、「訓練中」に気を失った3尉の手当てをさせるため、指導</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/90a28cadc5c9a3e76dc0ae9e284a59dceec659cf</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;長野県松本市内田の山中で9月、「私的訓練」に参加した陸上自衛隊の20代男性3等陸尉が後日死亡し、「指導役」の隊員ら5人が傷害容疑で逮捕された事件で、「訓練中」に気を失った3尉の手当てをさせるため、指導&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-shinmai-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;長野県松本市内田の山中で9月、「私的訓練」に参加した陸上自衛隊の20代男性3等陸尉が後日死亡し、「指導役」の隊員ら5人が傷害容疑で逮捕された事件で、「訓練中」に気を失った3尉の手当てをさせるため、指導&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>通行禁止踏切で衝突、死亡　軽乗用車とJR特急、愛媛(共同通信)</title>
@@ -240,12 +331,12 @@
       <pubDate>Sun, 20 Dec 2026 05:52:29 GMT</pubDate>
       <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/80d5f17e0516519b8f410372dec0dcf23e8db053/comments</comments>
-      <description>20日午前10時35分ごろ、愛媛県伊予市下三谷のJR予讃線の踏切で、2両編成の特急列車と軽乗用車が衝突した。伊予署によると、車は大破し、運転していた松山市の会社員坂井稔さん（60）が死亡した。警報機の</description>
+      <description>20日午前10時35分ごろ、愛媛県伊予市下三谷のJR予讃線の踏切で、2両編成の特急列車と軽乗用車が衝突した。伊予署によると、車は大破し、運転していた松山市のアルバイト坂井稔さん（60）が死亡した。警報</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/80d5f17e0516519b8f410372dec0dcf23e8db053</guid>
       <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;20日午前10時35分ごろ、愛媛県伊予市下三谷のJR予讃線の踏切で、2両編成の特急列車と軽乗用車が衝突した。伊予署によると、車は大破し、運転していた松山市の会社員坂井稔さん（60）が死亡した。警報機の&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;20日午前10時35分ごろ、愛媛県伊予市下三谷のJR予讃線の踏切で、2両編成の特急列車と軽乗用車が衝突した。伊予署によると、車は大破し、運転していた松山市のアルバイト坂井稔さん（60）が死亡した。警報&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>通行禁止踏切で特急と車衝突、男性死亡(共同通信)</title>
@@ -253,12 +344,12 @@
       <pubDate>Sun, 20 Dec 2026 05:45:29 GMT</pubDate>
       <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/a35297672e6b96fc8d8c18de639e301429257119/comments</comments>
-      <description>愛媛県警によると、20日午前、同県伊予市のJR予讃線の踏切で、特急列車と軽乗用車が衝突した。車は大破し、運転していた松山市の男性会社員（60）が死亡した。警報器がない踏切で、車の通行が禁止されていた。</description>
+      <description>愛媛県警によると、20日午前、同県伊予市のJR予讃線の踏切で、特急列車と軽乗用車が衝突した。車は大破し、運転していた松山市のアルバイトの男性（60）が死亡した。警報機がない踏切で、車の通行が禁止されて</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a35297672e6b96fc8d8c18de639e301429257119</guid>
       <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;愛媛県警によると、20日午前、同県伊予市のJR予讃線の踏切で、特急列車と軽乗用車が衝突した。車は大破し、運転していた松山市の男性会社員（60）が死亡した。警報器がない踏切で、車の通行が禁止されていた。&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;愛媛県警によると、20日午前、同県伊予市のJR予讃線の踏切で、特急列車と軽乗用車が衝突した。車は大破し、運転していた松山市のアルバイトの男性（60）が死亡した。警報機がない踏切で、車の通行が禁止されて&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>参政「お試し党員」募集　統一選支援で半年限定(共同通信)</title>
@@ -2521,32 +2612,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000046-kyodonews-000-7-view.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000046-kyodonews-000-7-view.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000046-kyodonews-000-7-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;長期滞在を目的に2025年、タイに陸路で入ったミャンマー人のうち、正式な在留許可を得られる見込みが低い人の数が国際移住機関（IOM）の推計で約33万人に上った。IOMタイ事務所の伊藤路子さん（53）は&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>防災相「注意払い冷静に日常を」　政府会議で呼びかけ(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/c263b93f7b714fdb602d7dbf7f14ac6e1b3d1af5?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 22:35:13 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/c263b93f7b714fdb602d7dbf7f14ac6e1b3d1af5/comments</comments>
-      <description>政府は19日未明、北海道・三陸沖後発地震注意情報の発表を受け、関係府省庁による災害警戒会議を開いた。細野豪志防災相は、対象エリアの住民らに対し「十分な注意を払い、備えを行いながら、あくまで冷静に落ち着</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c263b93f7b714fdb602d7dbf7f14ac6e1b3d1af5</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;政府は19日未明、北海道・三陸沖後発地震注意情報の発表を受け、関係府省庁による災害警戒会議を開いた。細野豪志防災相は、対象エリアの住民らに対し「十分な注意を払い、備えを行いながら、あくまで冷静に落ち着&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>「紫電改」引き上げ成功、林喜重大尉の最後の飛行が今よみがえる 　地元NPOとクラファンで実現【2026年読まれた記事】(FNNプライムオンライン)</title>
-      <link>https://news.yahoo.co.jp/articles/bc2df6bffec6287fc32692b6a905a91e539baa34?source=rss</link>
-      <pubDate>Fri, 18 Dec 2026 22:30:43 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01273985-fnnprimev-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/bc2df6bffec6287fc32692b6a905a91e539baa34/comments</comments>
-      <description>2026年も残りわずかとなりました。鹿児島テレビでは、ニュースサイト「FNNプライムオンライン」に掲載し、特に多く読まれた記事を振り返ります（初公開日:2026年4月9日 本文中の年齢・肩書等は当時の</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bc2df6bffec6287fc32692b6a905a91e539baa34</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01273985-fnnprimev-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01273985-fnnprimev-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01273985-fnnprimev-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01273985-fnnprimev-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;2026年も残りわずかとなりました。鹿児島テレビでは、ニュースサイト「FNNプライムオンライン」に掲載し、特に多く読まれた記事を振り返ります（初公開日:2026年4月9日 本文中の年齢・肩書等は当時の&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
