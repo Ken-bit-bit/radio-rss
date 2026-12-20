@@ -46,7 +46,57 @@
       "Aviation Wire",
       "THE21オンライン",
       "マネーポストWEB",
-      "東海テレビ"
+      "東海テレビ",
+      "FINDERS",
+      "NOSWEB",
+      "withnews by 朝日新聞",
+      "デイリー新潮",
+      "プレジデントオンライン",
+      "集英社オンライン",
+      "中部経済新聞",
+      "文春オンライン"
+    ]
+  },
+  "domestic": {
+    "local": [
+      "読売テレビ",
+      "西日本新聞me",
+      "CBCテレビ"
+    ],
+    "other": [
+      "NEWSポストセブン",
+      "日本ファクトチェックセンター",
+      "ダイヤモンド・オンライン",
+      "withnews by 朝日新聞",
+      "週プレNEWS",
+      "中日スポーツ",
+      "日刊スポーツ",
+      "ABEMA TIMES",
+      "Aviation Wire",
+      "BUSINESS INSIDER JAPAN",
+      "MBC南日本放送",
+      "RSK山陽放送",
+      "スポニチアネックス",
+      "東海テレビ",
+      "デイリー新潮",
+      "レスキューナウニュース",
+      "京都新聞",
+      "教員養成セミナー",
+      "集英社オンライン",
+      "中京テレビＮＥＷＳ",
+      "福祉新聞WEB"
+    ],
+    "weather": [
+      "日本気象協会tenki.jp",
+      "ウェザーマップ"
+    ],
+    "weekly": [
+      "AERA DIGITAL",
+      "SPA!",
+      "プレジデントオンライン",
+      "文春オンライン",
+      "FRIDAY",
+      "週刊女性PRIME"
     ]
   },
   "world": {
@@ -70,42 +120,8 @@
       "MEGABRASIL",
       "日本ファクトチェックセンター",
       "BUSINESS INSIDER JAPAN",
-      "ハフポスト日本版"
-    ]
-  },
-  "domestic": {
-    "weekly": [
-      "AERA DIGITAL",
-      "SPA!",
-      "プレジデントオンライン",
-      "文春オンライン",
-      "FRIDAY",
-      "週刊女性PRIME"
-    ],
-    "weather": [
-      "日本気象協会tenki.jp",
-      "ウェザーマップ"
-    ],
-    "local": [
-      "読売テレビ",
-      "西日本新聞me",
-      "CBCテレビ"
-    ],
-    "other": [
-      "NEWSポストセブン",
-      "日本ファクトチェックセンター",
-      "ダイヤモンド・オンライン",
-      "withnews by 朝日新聞",
-      "週プレNEWS",
-      "中日スポーツ",
-      "日刊スポーツ",
-      "ABEMA TIMES",
-      "Aviation Wire",
-      "BUSINESS INSIDER JAPAN",
-      "MBC南日本放送",
-      "RSK山陽放送",
-      "スポニチアネックス",
-      "東海テレビ"
+      "ハフポスト日本版",
+      "AERA DIGITAL"
     ]
   }
 }
