@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:33:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:06:00 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,17 +14,43 @@
       <height>18</height>
     </image>
     <item>
+      <title>【分析】新政権打倒のうねりが街頭へ、退陣後も続くネタニヤフ氏の闘い(CNN.co.jp)</title>
+      <link>https://news.yahoo.co.jp/articles/4380e044452cb9ce4e0e53f173d814686588871d?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 07:06:00 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-35256667-cnn-000-2-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/4380e044452cb9ce4e0e53f173d814686588871d/comments</comments>
+      <description>テルアビブ（CNN） 政権を失ってから10日足らずで、イスラエルのネタニヤフ前首相は、自身に取って代わった新政権に対する闘いを街頭へと持ち込んだ。19日夜、テルアビブ全域に警察が厳戒態勢を敷く中、アイ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4380e044452cb9ce4e0e53f173d814686588871d</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-35256667-cnn-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-35256667-cnn-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-35256667-cnn-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-35256667-cnn-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;テルアビブ（CNN） 政権を失ってから10日足らずで、イスラエルのネタニヤフ前首相は、自身に取って代わった新政権に対する闘いを街頭へと持ち込んだ。19日夜、テルアビブ全域に警察が厳戒態勢を敷く中、アイ&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>台湾南部に故安倍氏銅像　「友情の象徴に」(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/41595c982c3f928d60b4352d6700a3f54664bac0?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 06:53:57 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000058-kyodonews-000-3-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/41595c982c3f928d60b4352d6700a3f54664bac0/comments</comments>
+      <description>【台南共同】台湾南部・台南市で故安倍晋三元首相の銅像が完成し、20日に除幕式が開かれた。江島潔参院議員が出席し「（銅像が）日台の友情の象徴となり、その絆を子供たちに伝えてくれることを願っている」とあい</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/41595c982c3f928d60b4352d6700a3f54664bac0</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000058-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000058-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000058-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000058-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【台南共同】台湾南部・台南市で故安倍晋三元首相の銅像が完成し、20日に除幕式が開かれた。江島潔参院議員が出席し「（銅像が）日台の友情の象徴となり、その絆を子供たちに伝えてくれることを願っている」とあい&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>イスラエル新首相を評価　ネタニヤフ氏決別の元側近(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/943cf7da67b293d378d68f98179a88260fd5c874?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 06:33:13 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/943cf7da67b293d378d68f98179a88260fd5c874/comments</comments>
       <description>【エルサレム共同】イスラエルで通算19年超首相を務めたネタニヤフ前首相が退陣した。ネタニヤフ氏から決別した元側近ウジ・アラド氏は20日までの取材に、アイゼンコット新首相の指導力を評価。過去に2度首相に</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/943cf7da67b293d378d68f98179a88260fd5c874</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【エルサレム共同】イスラエルで通算19年超首相を務めたネタニヤフ前首相が退陣した。ネタニヤフ氏から決別した元側近ウジ・アラド氏は20日までの取材に、アイゼンコット新首相の指導力を評価。過去に2度首相に&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【エルサレム共同】イスラエルで通算19年超首相を務めたネタニヤフ前首相が退陣した。ネタニヤフ氏から決別した元側近ウジ・アラド氏は20日までの取材に、アイゼンコット新首相の指導力を評価。過去に2度首相に&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>東武特急「日光詣スペーシア」　台北駅での展示を延長　来年8月まで／台湾(中央社フォーカス台湾)</title>
@@ -2584,32 +2610,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【ワシントン＝塩原永久】米下院は17日、中国製自動車の米国での販売を2042年まで15年間、禁止する法案を可決した。すでに上院を通過しており、法案はトランプ大統領が署名すれば成立する。法案を作成した議&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>つるっつるすぎの横断歩道→中央で立てず地面を這う歩行者に、タイヤ空回りで旋回する車も…街を覆う“ブラックアイスバーン”で多数の交通事故、負傷者も コソボ(ABEMA TIMES)</title>
-      <link>https://news.yahoo.co.jp/articles/a102a5fc81790e30966b2fdb90e3d1afaff89f10?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 23:51:17 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298427-abemav-000-1-view.png?fmt=jpeg&amp;q=85&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/a102a5fc81790e30966b2fdb90e3d1afaff89f10/comments</comments>
-      <description>12月15日、コソボの首都・プリシュティナで道路が広範囲にわたり凍結し、街はブラックアイスバーンに覆われた。この影響で多数の交通事故が発生し、負傷者も出たという。【映像】“ブラックアイスバーン”で車が</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a102a5fc81790e30966b2fdb90e3d1afaff89f10</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298427-abemav-000-1-view.png?fmt=jpeg&amp;q=85&amp;exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298427-abemav-000-1-view.png?fmt=jpeg&amp;q=85&amp;exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298427-abemav-000-1-view.png?fmt=jpeg&amp;q=85&amp;exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298427-abemav-000-1-view.png?fmt=jpeg&amp;amp;q=85&amp;amp;exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;12月15日、コソボの首都・プリシュティナで道路が広範囲にわたり凍結し、街はブラックアイスバーンに覆われた。この影響で多数の交通事故が発生し、負傷者も出たという。【映像】“ブラックアイスバーン”で車が&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>とにかく目立つ“金ピカトランプ像”がG20サミット会場に！右手の拳を突き上げた2024年銃撃事件時のポーズ…本人は「偉大なアメリカの愛国者たちが建てた」と過去に投稿 米(ABEMA TIMES)</title>
-      <link>https://news.yahoo.co.jp/articles/7ebe2d122b636ec73255aac7de8b94f5471755b6?source=rss</link>
-      <pubDate>Thu, 17 Dec 2026 23:36:18 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298423-abemav-000-1-view.png?fmt=jpeg&amp;q=85&amp;exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/7ebe2d122b636ec73255aac7de8b94f5471755b6/comments</comments>
-      <description>12月14日、G20サミットの会場となったアメリカ・フロリダ州のゴルフリゾートに、世界各国の首脳らが集結した。トランプ大統領が所有するこの会場でひときわ目を引くのが、同大統領を模した金色の像だ。【映像</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7ebe2d122b636ec73255aac7de8b94f5471755b6</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298423-abemav-000-1-view.png?fmt=jpeg&amp;q=85&amp;exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298423-abemav-000-1-view.png?fmt=jpeg&amp;q=85&amp;exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298423-abemav-000-1-view.png?fmt=jpeg&amp;q=85&amp;exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10298423-abemav-000-1-view.png?fmt=jpeg&amp;amp;q=85&amp;amp;exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;12月14日、G20サミットの会場となったアメリカ・フロリダ州のゴルフリゾートに、世界各国の首脳らが集結した。トランプ大統領が所有するこの会場でひときわ目を引くのが、同大統領を模した金色の像だ。【映像&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
