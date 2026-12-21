@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:27:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:29:52 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,17 +14,82 @@
       <height>18</height>
     </image>
     <item>
-      <title>山陽新幹線、小倉―博多見合わせ　信号不具合(共同通信)</title>
+      <title>高速道路で観光バス全焼　43人乗車　一時通行止め　北海道・岩見沢市(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/82502fdd6d539abaa04a55dc01a57b77bf9dd5b6?source=rss</link>
+      <pubDate>Mon, 21 Dec 2026 00:29:52 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000012-ann-000-1-thumb.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/82502fdd6d539abaa04a55dc01a57b77bf9dd5b6/comments</comments>
+      <description>20日午後6時前、北海道岩見沢市の高速道路上で、札幌市に向かっていた観光バスから火が出ました。（「グッド！モーニング」2026年12月21日放送分より）目撃した人「バスだ。またバス燃えた？」 この火事</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/82502fdd6d539abaa04a55dc01a57b77bf9dd5b6</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000012-ann-000-1-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000012-ann-000-1-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000012-ann-000-1-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000012-ann-000-1-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;20日午後6時前、北海道岩見沢市の高速道路上で、札幌市に向かっていた観光バスから火が出ました。（「グッド！モーニング」2026年12月21日放送分より）目撃した人「バスだ。またバス燃えた？」 この火事&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>年賀状は27日までが元日配達の目安　札幌で園児が投函　干支の「未」を描く(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/70a102e44ca7a04ea7261e2681959a0e9531af7f?source=rss</link>
+      <pubDate>Mon, 21 Dec 2026 00:28:54 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000011-ann-000-1-thumb.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/70a102e44ca7a04ea7261e2681959a0e9531af7f/comments</comments>
+      <description>札幌市の郵便局では、地元の園児たちが来年の干支（えと）「未（ひつじ）」の絵を描いた年賀状をポストに投函（とうかん）しました。 年賀状を来年の元日に届けるためには、27日までに投函するよう呼びかけていま</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/70a102e44ca7a04ea7261e2681959a0e9531af7f</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000011-ann-000-1-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000011-ann-000-1-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000011-ann-000-1-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000011-ann-000-1-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;札幌市の郵便局では、地元の園児たちが来年の干支（えと）「未（ひつじ）」の絵を描いた年賀状をポストに投函（とうかん）しました。 年賀状を来年の元日に届けるためには、27日までに投函するよう呼びかけていま&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>山陽新幹線、見合わせ区間の運転を再開　小倉―博多間の上下線(産経新聞)</title>
+      <link>https://news.yahoo.co.jp/articles/90e02e6d3f1dc0ebc8870de8dc2156cd0c5187e3?source=rss</link>
+      <pubDate>Mon, 21 Dec 2026 00:09:59 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000028-san-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/90e02e6d3f1dc0ebc8870de8dc2156cd0c5187e3/comments</comments>
+      <description>信号設備の不具合で21日始発から小倉―博多の上下線で運転を見合わせていた山陽新幹線は午前8時半ごろ、運転を再開した。JR西日本によると、夜間保守作業中に列車が通る線路の方向を切り替える信号設備に不具合</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/90e02e6d3f1dc0ebc8870de8dc2156cd0c5187e3</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000028-san-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000028-san-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000028-san-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000028-san-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;信号設備の不具合で21日始発から小倉―博多の上下線で運転を見合わせていた山陽新幹線は午前8時半ごろ、運転を再開した。JR西日本によると、夜間保守作業中に列車が通る線路の方向を切り替える信号設備に不具合&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>大切な情報は、どう届く？ 小泉防衛大臣への報告から考える「文民統制」(Yahoo!ニュース オリジナル THE PAGE)</title>
+      <link>https://news.yahoo.co.jp/articles/1bb3fa7b6aedf6b8b09c13bb8d176c2ee3c5f2ba?source=rss</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:04 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00015000-wordleafv-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/1bb3fa7b6aedf6b8b09c13bb8d176c2ee3c5f2ba/comments</comments>
+      <description>自衛隊員が亡くなった問題をめぐり、防衛省の中でどのような報告が行われ、小泉防衛大臣に何が伝わっていたのかが注目されています。報道では、格闘技などを伴うイベントへの参加を含む経緯も伝えられています。小泉</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/1bb3fa7b6aedf6b8b09c13bb8d176c2ee3c5f2ba</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00015000-wordleafv-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00015000-wordleafv-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00015000-wordleafv-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00015000-wordleafv-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;自衛隊員が亡くなった問題をめぐり、防衛省の中でどのような報告が行われ、小泉防衛大臣に何が伝わっていたのかが注目されています。報道では、格闘技などを伴うイベントへの参加を含む経緯も伝えられています。小泉&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>山陽新幹線、見合わせ区間の運転を再開(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/8069c8e20fce5e5bc2312405ed3bcfccc3497f43?source=rss</link>
+      <pubDate>Sun, 20 Dec 2026 23:53:45 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/8069c8e20fce5e5bc2312405ed3bcfccc3497f43/comments</comments>
+      <description>JR西日本によると、信号設備の不具合で21日始発から小倉―博多の上下線で運転を見合わせていた山陽新幹線は午前8時半ごろ、運転を再開した。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8069c8e20fce5e5bc2312405ed3bcfccc3497f43</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;JR西日本によると、信号設備の不具合で21日始発から小倉―博多の上下線で運転を見合わせていた山陽新幹線は午前8時半ごろ、運転を再開した。&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>山陽新幹線、一時運転見合わせ　小倉―博多、信号不具合で(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/e75e50d1759527f73e8f62b17782b52ea7e98f0c?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 23:27:46 GMT</pubDate>
       <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/e75e50d1759527f73e8f62b17782b52ea7e98f0c/comments</comments>
-      <description>山陽新幹線は21日、信号設備の不具合により、小倉―博多の上下線で始発から運転を見合わせた。再開は同日午前8時半ごろの見込み。現地係員が原因を調査している。 JR西日本によると、夜間保守作業中に列車が通</description>
+      <description>山陽新幹線は21日、信号設備の不具合により、小倉―博多の上下線で始発から一時運転を見合わせた。現地係員が調査し、同日午前8時半ごろ、運転を再開した。 JR西日本によると、夜間保守作業中に列車の進路を切</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e75e50d1759527f73e8f62b17782b52ea7e98f0c</guid>
       <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;山陽新幹線は21日、信号設備の不具合により、小倉―博多の上下線で始発から運転を見合わせた。再開は同日午前8時半ごろの見込み。現地係員が原因を調査している。 JR西日本によると、夜間保守作業中に列車が通&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;山陽新幹線は21日、信号設備の不具合により、小倉―博多の上下線で始発から一時運転を見合わせた。現地係員が調査し、同日午前8時半ごろ、運転を再開した。 JR西日本によると、夜間保守作業中に列車の進路を切&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>山陽新幹線が一部区間で運転見合わせ　信号設備の不具合(産経新聞)</title>
@@ -43,27 +108,27 @@
       <title>雪の影響で転倒するなどし東京と埼玉で計5人けが(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/a823d1b00ce66126841b1e1a00b4d58d26cb5f47?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 23:21:54 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-8-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-20-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/a823d1b00ce66126841b1e1a00b4d58d26cb5f47/comments</comments>
-      <description>雪の影響により、埼玉県で階段で足を滑らせて転倒するなど2人がけがをしたほか、都内でも3人が病院に搬送されました。 消防によりますと、蓮田市で20日午後7時ごろ、60代の女性が自宅アパートの階段を降りよ</description>
+      <description>雪の影響により、埼玉県で階段で足を滑らせて転倒するなど2人がけがをしたほか、都内でも3人が病院に搬送されました。【動画】東京都心で強い冷え込み 通勤・通学ラッシュ前の新宿駅は 消防によりますと、蓮田市</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a823d1b00ce66126841b1e1a00b4d58d26cb5f47</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-8-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-8-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-8-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-8-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;雪の影響により、埼玉県で階段で足を滑らせて転倒するなど2人がけがをしたほか、都内でも3人が病院に搬送されました。 消防によりますと、蓮田市で20日午後7時ごろ、60代の女性が自宅アパートの階段を降りよ&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-20-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-20-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-20-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000009-ann-000-20-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;雪の影響により、埼玉県で階段で足を滑らせて転倒するなど2人がけがをしたほか、都内でも3人が病院に搬送されました。【動画】東京都心で強い冷え込み 通勤・通学ラッシュ前の新宿駅は 消防によりますと、蓮田市&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>関東甲信、各地で降雪　前線伴う低気圧影響(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/408cbad7cc837bd2c46e65423102461ace2063f4?source=rss</link>
       <pubDate>Sun, 20 Dec 2026 23:18:02 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-3-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-4-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/408cbad7cc837bd2c46e65423102461ace2063f4/comments</comments>
       <description>前線を伴った低気圧が日本の南を通過した影響で、20日から21日にかけて関東甲信の各地で雪が降った。低気圧は日本の東にあり、次第に遠ざかる見込み。関東甲信では警報級の大雪となる可能性は低くなった。21日</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/408cbad7cc837bd2c46e65423102461ace2063f4</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-3-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;前線を伴った低気圧が日本の南を通過した影響で、20日から21日にかけて関東甲信の各地で雪が降った。低気圧は日本の東にあり、次第に遠ざかる見込み。関東甲信では警報級の大雪となる可能性は低くなった。21日&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-4-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000032-kyodonews-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;前線を伴った低気圧が日本の南を通過した影響で、20日から21日にかけて関東甲信の各地で雪が降った。低気圧は日本の東にあり、次第に遠ざかる見込み。関東甲信では警報級の大雪となる可能性は低くなった。21日&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>関東で雪　転倒するなどし東京と埼玉で計5人けが(テレビ朝日系（ANN）)</title>
@@ -2547,71 +2612,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000044-ann-000-17-thumb.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000044-ann-000-17-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000044-ann-000-17-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;長野県の山中で「私的な訓練」に参加した男性が死亡し、現役自衛官ら5人が逮捕された事件で、松本駐屯地の救護担当の自衛官が男性のけがの状態を確認していたことが新たに分かりました。 関係者によりますと、幹部&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>日・イラク首脳、1月の会談調整　中東情勢の安定、経済協力議論へ(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/9c666e32328092b472c1e13b9e61e74fd62f4752?source=rss</link>
-      <pubDate>Sat, 19 Dec 2026 07:27:46 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000088-kyodonews-000-4-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/9c666e32328092b472c1e13b9e61e74fd62f4752/comments</comments>
-      <description>高市早苗首相はイラクのザイディ首相と来年1月7日にも官邸で会談する方向で調整に入った。イラクを含む中東情勢の安定化に向けた連携や、経済分野での協力を議論する見通し。世界有数の原油埋蔵量を誇るイラクに対</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9c666e32328092b472c1e13b9e61e74fd62f4752</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000088-kyodonews-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000088-kyodonews-000-4-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000088-kyodonews-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000088-kyodonews-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;高市早苗首相はイラクのザイディ首相と来年1月7日にも官邸で会談する方向で調整に入った。イラクを含む中東情勢の安定化に向けた連携や、経済分野での協力を議論する見通し。世界有数の原油埋蔵量を誇るイラクに対&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>大雨の大量ゴミで有明海の海苔養殖は壊滅的被害　前半の「秋芽網」は年内撤去　年明けに「冷凍網」に張り替え挽回へ(FNNプライムオンライン)</title>
-      <link>https://news.yahoo.co.jp/articles/1acfd85eb5d36d8fadd68506f2e0ee3181f476ed?source=rss</link>
-      <pubDate>Sat, 19 Dec 2026 07:06:23 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274828-fnnprimev-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/1acfd85eb5d36d8fadd68506f2e0ee3181f476ed/comments</comments>
-      <description>大雨による大量のゴミで壊滅的な被害を受けた有明海の養殖ノリ。シーズン前半の秋芽網は年内に撤去し、年明けに冷凍網に張り替えることになった。気持ちが折れそうになる落胆に耐えながら漁業者は後半の漁に臨む。【</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/1acfd85eb5d36d8fadd68506f2e0ee3181f476ed</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274828-fnnprimev-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274828-fnnprimev-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274828-fnnprimev-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274828-fnnprimev-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;大雨による大量のゴミで壊滅的な被害を受けた有明海の養殖ノリ。シーズン前半の秋芽網は年内に撤去し、年明けに冷凍網に張り替えることになった。気持ちが折れそうになる落胆に耐えながら漁業者は後半の漁に臨む。【&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>不安があっても「仕事を辞めないのは」なぜ？　転職をためらわせる心理的理由(Forbes JAPAN)</title>
-      <link>https://news.yahoo.co.jp/articles/d4e4da889ffb17b904acd5743065b1302038c089?source=rss</link>
-      <pubDate>Sat, 19 Dec 2026 07:00:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00109165-forbes-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/d4e4da889ffb17b904acd5743065b1302038c089/comments</comments>
-      <description>仕事は、良いものでなくても辞めにくくなり得る。人は退屈だ、不満だ、もう何も学べていないと言いながら、何カ月も、時には何年も、毎朝職場に向かい続けることがある。他の職務を調べ、友人に愚痴をこぼし、退職を</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d4e4da889ffb17b904acd5743065b1302038c089</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00109165-forbes-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00109165-forbes-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00109165-forbes-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00109165-forbes-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;仕事は、良いものでなくても辞めにくくなり得る。人は退屈だ、不満だ、もう何も学べていないと言いながら、何カ月も、時には何年も、毎朝職場に向かい続けることがある。他の職務を調べ、友人に愚痴をこぼし、退職を&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>地震、太平洋プレート内で発生か　専門家「注意深い監視が必要」(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/47d57d83385d1c3abed3827e2d2dfaf893a9c2ea?source=rss</link>
-      <pubDate>Sat, 19 Dec 2026 06:58:41 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000086-kyodonews-000-3-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/47d57d83385d1c3abed3827e2d2dfaf893a9c2ea/comments</comments>
-      <description>18日に北海道別海町で震度5強を観測した地震が発生した北海道東方沖は、千島海溝を挟んで海側の太平洋プレートが陸側のプレートの下に沈み込んでおり、過去にも地震が多く発生している。専門家は太平洋プレート内</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/47d57d83385d1c3abed3827e2d2dfaf893a9c2ea</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000086-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000086-kyodonews-000-3-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000086-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000086-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;18日に北海道別海町で震度5強を観測した地震が発生した北海道東方沖は、千島海溝を挟んで海側の太平洋プレートが陸側のプレートの下に沈み込んでおり、過去にも地震が多く発生している。専門家は太平洋プレート内&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>腹部に包丁刺さり女性死亡、群馬　太田市の住宅、事件性捜査(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/bd2940d078df76639bccfd9edae903ea2b16a6a0?source=rss</link>
-      <pubDate>Sat, 19 Dec 2026 06:50:29 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000084-kyodonews-000-8-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/bd2940d078df76639bccfd9edae903ea2b16a6a0/comments</comments>
-      <description>19日午前8時40分ごろ、群馬県太田市の住宅で、脇腹に包丁が刺さった状態で女性が倒れていると119番があった。女性は意識がなく、病院に搬送されたが、死亡が確認された。県警は住人の高齢女性とみて身元の確</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bd2940d078df76639bccfd9edae903ea2b16a6a0</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000084-kyodonews-000-8-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000084-kyodonews-000-8-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000084-kyodonews-000-8-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000084-kyodonews-000-8-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;19日午前8時40分ごろ、群馬県太田市の住宅で、脇腹に包丁が刺さった状態で女性が倒れていると119番があった。女性は意識がなく、病院に搬送されたが、死亡が確認された。県警は住人の高齢女性とみて身元の確&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
