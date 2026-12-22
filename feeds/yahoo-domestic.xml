@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:12:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:03:13 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,17 +14,303 @@
       <height>18</height>
     </image>
     <item>
-      <title>薬過剰投与で70代女性患者死亡　山口・下関市の病院、院長ら謝罪(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/8d3b81a99ea00880fb5b2c14d09fd6c327018533?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 10:12:53 GMT</pubDate>
+      <title>「無数のアザ」特別速報で報告も…小泉大臣「3通で想像できますか？」(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/71e3d1253b622b8ede94bc63edd1b9bffe772b7c?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 11:03:13 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207230-ann-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/71e3d1253b622b8ede94bc63edd1b9bffe772b7c/comments</comments>
+      <description>「無数のアザ」と書かれたメールから、事案の重大性を認識できなかったのか。野党が小泉大臣を追及しました。【画像】元統合幕僚長が語る違和感</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/71e3d1253b622b8ede94bc63edd1b9bffe772b7c</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207230-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207230-ann-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207230-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207230-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;「無数のアザ」と書かれたメールから、事案の重大性を認識できなかったのか。野党が小泉大臣を追及しました。【画像】元統合幕僚長が語る違和感&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>福岡・CROSS FMのベテランDJ、生放送で契約終了を告白　「パワハラですよね」発言翌日から休演(J-CASTニュース)</title>
+      <link>https://news.yahoo.co.jp/articles/ddbec90a7e4a0aca64d452ddc4d420cdcf557b40?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 11:00:23 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000019-jct-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/ddbec90a7e4a0aca64d452ddc4d420cdcf557b40/comments</comments>
+      <description>北九州市を拠点に福岡県内を対象に放送しているFMラジオ局「CROSS FM」で、出演者が自らの出演契約と番組の終了を2026年12月21日の生放送で明らかにした。【画像】「律子さんはお休みとなりました</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ddbec90a7e4a0aca64d452ddc4d420cdcf557b40</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000019-jct-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000019-jct-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000019-jct-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000019-jct-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;北九州市を拠点に福岡県内を対象に放送しているFMラジオ局「CROSS FM」で、出演者が自らの出演契約と番組の終了を2026年12月21日の生放送で明らかにした。【画像】「律子さんはお休みとなりました&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>定数削減法案、23日成立の公算(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/15f07f108d521788dc651cb5c1df9dbaccd6b3df?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:56:10 GMT</pubDate>
       <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/8d3b81a99ea00880fb5b2c14d09fd6c327018533/comments</comments>
-      <description>山口県済生会下関総合病院（同県下関市）は22日、抗関節リウマチ薬の過剰投与で患者の70代女性が2024年7月に死亡する医療ミスがあったと発表した。患者側が持参した薬を十分確認せず、看護師らが複数回誤っ</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8d3b81a99ea00880fb5b2c14d09fd6c327018533</guid>
+      <comments>https://news.yahoo.co.jp/articles/15f07f108d521788dc651cb5c1df9dbaccd6b3df/comments</comments>
+      <description>自民、日本維新の会、国民民主3党は衆院定数削減法案に関し、23日の参院政治改革特別委員会で可決後、参院本会議に緊急上程する方針だ。3党は参院で過半数を確保しており、成立の公算が大きくなった。関係者が2</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/15f07f108d521788dc651cb5c1df9dbaccd6b3df</guid>
       <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;山口県済生会下関総合病院（同県下関市）は22日、抗関節リウマチ薬の過剰投与で患者の70代女性が2024年7月に死亡する医療ミスがあったと発表した。患者側が持参した薬を十分確認せず、看護師らが複数回誤っ&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;自民、日本維新の会、国民民主3党は衆院定数削減法案に関し、23日の参院政治改革特別委員会で可決後、参院本会議に緊急上程する方針だ。3党は参院で過半数を確保しており、成立の公算が大きくなった。関係者が2&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>都内マンションに侵入・窃盗の疑いで逮捕の男性を不起訴処分　東京地検(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/3199ffeede9b6ab33a22999ac5b60ad104b65cfb?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:51:57 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000083-ann-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/3199ffeede9b6ab33a22999ac5b60ad104b65cfb/comments</comments>
+      <description>都内のマンションに侵入し、加熱式たばこなどを盗んだ疑いで逮捕された40代の男性について、東京地検は不起訴処分にしました。 40代の男性は東京・渋谷区のマンションに侵入し、加熱式たばこなどを盗んだ疑いで</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3199ffeede9b6ab33a22999ac5b60ad104b65cfb</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000083-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000083-ann-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000083-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000083-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;都内のマンションに侵入し、加熱式たばこなどを盗んだ疑いで逮捕された40代の男性について、東京地検は不起訴処分にしました。 40代の男性は東京・渋谷区のマンションに侵入し、加熱式たばこなどを盗んだ疑いで&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>知人監禁の疑いで逮捕の男性を不起訴処分　東京地検(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/c26c665d6b1bf65c8a792f23485b399781eaa49e?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:48:15 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000082-ann-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/c26c665d6b1bf65c8a792f23485b399781eaa49e/comments</comments>
+      <description>男性を殴り、40分にわたって車に監禁した疑いで逮捕された20代の男性について、東京地検は不起訴処分にしました。 27歳の男性は10月、東京・葛飾区の公園で知人の20代男性の顔などを殴り、約40分間にわ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c26c665d6b1bf65c8a792f23485b399781eaa49e</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000082-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000082-ann-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000082-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000082-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;男性を殴り、40分にわたって車に監禁した疑いで逮捕された20代の男性について、東京地検は不起訴処分にしました。 27歳の男性は10月、東京・葛飾区の公園で知人の20代男性の顔などを殴り、約40分間にわ&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>性的暴行疑いで逮捕の男性を不起訴処分　東京地検(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/e6006d9497075e24493925077cb1387eb9e0b461?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:47:16 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000081-ann-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/e6006d9497075e24493925077cb1387eb9e0b461/comments</comments>
+      <description>10代の女性を殴るなどしたうえ、性的暴行を加えた疑いで逮捕された事件当時、東京大学法学部4年の男性について、東京地検は不起訴処分にしました。 24歳の男性は去年、東京・文京区のマンションの一室で、10</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e6006d9497075e24493925077cb1387eb9e0b461</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000081-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000081-ann-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000081-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000081-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;10代の女性を殴るなどしたうえ、性的暴行を加えた疑いで逮捕された事件当時、東京大学法学部4年の男性について、東京地検は不起訴処分にしました。 24歳の男性は去年、東京・文京区のマンションの一室で、10&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>投資トラブルで元阪神・関本賢太郎さんが謝罪　「クリアースカイ」出資金集めるも返還されず活動自粛　(ABCニュース)</title>
+      <link>https://news.yahoo.co.jp/articles/470cf6ede592c963b95287dbf2391ba4700224d7?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:47:09 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00084302-asahibcv-000-1-thumb.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/470cf6ede592c963b95287dbf2391ba4700224d7/comments</comments>
+      <description>元阪神の関本賢太郎さん。投資トラブルをめぐる問題で謝罪しました。 元阪神タイガースの関本賢太郎さんはおととし、京都市のデータ管理会社「クリアースカイ」のセミナーに参加するなどし、自身もクリアー社の顧問</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/470cf6ede592c963b95287dbf2391ba4700224d7</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00084302-asahibcv-000-1-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00084302-asahibcv-000-1-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00084302-asahibcv-000-1-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00084302-asahibcv-000-1-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;元阪神の関本賢太郎さん。投資トラブルをめぐる問題で謝罪しました。 元阪神タイガースの関本賢太郎さんはおととし、京都市のデータ管理会社「クリアースカイ」のセミナーに参加するなどし、自身もクリアー社の顧問&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>「寝かされた3尉の血圧を2回測定」衛生科隊員は勤務経験が極めて短く、救急救命士などの資格なし　容疑者の1人「血圧計を貸してほしい」と依頼　陸幕長「医療行為を行える立場ではなかった」　“私的訓練”後に死亡(FNNプライムオンライン)</title>
+      <link>https://news.yahoo.co.jp/articles/cce04dd402135160985a09fa3e12f1d9ab7d290d?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:46:18 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276775-fnnprimev-000-2-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/cce04dd402135160985a09fa3e12f1d9ab7d290d/comments</comments>
+      <description>「私的な訓練」をめぐる事件のニュース。荒井正芳陸上幕僚長は、長野県松本市で行われた「私的な訓練」の一部を松本駐屯地の衛生科の隊員が目撃していたと明らかにした。【写真で見る】移送される陸自OBの阿部亮容</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/cce04dd402135160985a09fa3e12f1d9ab7d290d</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276775-fnnprimev-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276775-fnnprimev-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276775-fnnprimev-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276775-fnnprimev-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;「私的な訓練」をめぐる事件のニュース。荒井正芳陸上幕僚長は、長野県松本市で行われた「私的な訓練」の一部を松本駐屯地の衛生科の隊員が目撃していたと明らかにした。【写真で見る】移送される陸自OBの阿部亮容&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>都市部の平日の通勤や外出はコロナ前の水準に　一方で休日の移動は過去最低　国交省(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/3bb56fbf349511ac02e39b281c079d480b274853?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:46:17 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000080-ann-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/3bb56fbf349511ac02e39b281c079d480b274853/comments</comments>
+      <description>5年に一度行われる人の移動の目的や手段などを把握する調査で、平日の通勤のための外出がコロナ前の水準に戻ったことが分りました。 全国70都市を対象に国交省が行った「全国都市交通特性調査」では、平日に通勤</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3bb56fbf349511ac02e39b281c079d480b274853</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000080-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000080-ann-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000080-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000080-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;5年に一度行われる人の移動の目的や手段などを把握する調査で、平日の通勤のための外出がコロナ前の水準に戻ったことが分りました。 全国70都市を対象に国交省が行った「全国都市交通特性調査」では、平日に通勤&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>賃貸住宅“争奪戦”高齢者にも影響　家賃上昇で空き家不足が深刻(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/677c5baf6245f6599f72d6e61a5206b9c4f53f16?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:45:31 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207232-ann-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/677c5baf6245f6599f72d6e61a5206b9c4f53f16/comments</comments>
+      <description>引っ越しシーズンを前に、早くも賃貸物件の争奪戦が始まっています。その影響は住み替えを検討している高齢者にも及んでいます。【画像】「空き家不足」の理由2つ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/677c5baf6245f6599f72d6e61a5206b9c4f53f16</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207232-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207232-ann-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207232-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207232-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;引っ越しシーズンを前に、早くも賃貸物件の争奪戦が始まっています。その影響は住み替えを検討している高齢者にも及んでいます。【画像】「空き家不足」の理由2つ&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>ハワイ視察でゴルフ＆マッサージ　福岡・松尾県議ら辞職(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/6bee6b697a68f94d68080d20c71976fc28fc910c?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:42:16 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207231-ann-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/6bee6b697a68f94d68080d20c71976fc28fc910c/comments</comments>
+      <description>ハワイ視察中に蔵内前議長と私的なゴルフをしたとして批判が出ていた、自民党福岡県議団の2人が議員を辞職しました。【画像】福岡県議会・松尾県議、禁煙部屋での喫煙による補償公費</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6bee6b697a68f94d68080d20c71976fc28fc910c</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207231-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207231-ann-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207231-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207231-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;ハワイ視察中に蔵内前議長と私的なゴルフをしたとして批判が出ていた、自民党福岡県議団の2人が議員を辞職しました。【画像】福岡県議会・松尾県議、禁煙部屋での喫煙による補償公費&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>子どもに「ポンコツ」発言で問責決議、兵庫(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/078e2e62789955c30c2013ea5ed6810f47191758?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:38:27 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/078e2e62789955c30c2013ea5ed6810f47191758/comments</comments>
+      <description>兵庫県宝塚市議会は22日、市職員との協議の場で子どもに対し「ポンコツ」などと発言したとして、持田知恵市議に対する問責決議案を賛成多数で可決した。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/078e2e62789955c30c2013ea5ed6810f47191758</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;兵庫県宝塚市議会は22日、市職員との協議の場で子どもに対し「ポンコツ」などと発言したとして、持田知恵市議に対する問責決議案を賛成多数で可決した。&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>「日本版DBS」性犯罪歴の確認は簡易書留などの郵送で通知で代替　こども家庭庁(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/e960b36831b985b1050d3ffc02a8304dd9c2e1f7?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:32:18 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000078-ann-000-3-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/e960b36831b985b1050d3ffc02a8304dd9c2e1f7/comments</comments>
+      <description>25日に運用が始める「日本版DBS」について、こども家庭庁は当面、新規従事者の性犯罪歴の確認の申請と結果の交付を郵送で実施することが分かりました。 子どもに関する仕事に就く人の性犯罪歴の確認などを行う</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e960b36831b985b1050d3ffc02a8304dd9c2e1f7</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000078-ann-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000078-ann-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000078-ann-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000078-ann-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;25日に運用が始める「日本版DBS」について、こども家庭庁は当面、新規従事者の性犯罪歴の確認の申請と結果の交付を郵送で実施することが分かりました。 子どもに関する仕事に就く人の性犯罪歴の確認などを行う&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>自民・鈴木幹事長　高市総理の再選支持を示唆　来年の総裁選挙(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/905b4c37ad89a0006ca493f09bdd908a656b0a96?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:31:18 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-ann-000-2-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/905b4c37ad89a0006ca493f09bdd908a656b0a96/comments</comments>
+      <description>自民党の鈴木幹事長は来年の総裁選挙で高市総理大臣が再選に向けて立候補すれば支持する考えを示唆しました。自民党 鈴木幹事長「幹事長という立場でありますから、私があまり色を出したりですね。こうあるべきだと</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/905b4c37ad89a0006ca493f09bdd908a656b0a96</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-ann-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-ann-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-ann-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-ann-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;自民党の鈴木幹事長は来年の総裁選挙で高市総理大臣が再選に向けて立候補すれば支持する考えを示唆しました。自民党 鈴木幹事長「幹事長という立場でありますから、私があまり色を出したりですね。こうあるべきだと&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>熊本地震の応急対応検証へ　関係府省庁がチーム発足(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/ebae57401bd6a88aad312c191d19d1b781c42bef?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:30:43 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/ebae57401bd6a88aad312c191d19d1b781c42bef/comments</comments>
+      <description>政府は22日、7月の熊本地震発生後の国による応急対応を検証する関係府省庁のチームを発足させた。避難所環境の改善や物資輸送などの取り組みに問題がなかったかどうかを防災庁主導で横断的に確かめ、2026年度</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ebae57401bd6a88aad312c191d19d1b781c42bef</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;政府は22日、7月の熊本地震発生後の国による応急対応を検証する関係府省庁のチームを発足させた。避難所環境の改善や物資輸送などの取り組みに問題がなかったかどうかを防災庁主導で横断的に確かめ、2026年度&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>安保3文書改定を閣議決定　アメリカ歓迎…防衛強化を評価　財源をどう確保？(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/3d50b33bf1311ea702ddbce049dc63e8b240168d?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:30:36 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207131-ann-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/3d50b33bf1311ea702ddbce049dc63e8b240168d/comments</comments>
+      <description>政府が閣議決定した新たな安保3文書。これにアメリカは、日本の防衛力強化を歓迎し、日本防衛への関与は揺るぎないとする声明を発表した。【画像】膨らむ防衛費 財源の内訳は?</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3d50b33bf1311ea702ddbce049dc63e8b240168d</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207131-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207131-ann-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207131-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207131-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;政府が閣議決定した新たな安保3文書。これにアメリカは、日本の防衛力強化を歓迎し、日本防衛への関与は揺るぎないとする声明を発表した。【画像】膨らむ防衛費 財源の内訳は?&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>旧規格ETC車載器、利用不可に　31年度末から順次(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/b275f5dd0611383e9d027b2a0b228cdfc2730b02?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:30:14 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/b275f5dd0611383e9d027b2a0b228cdfc2730b02/comments</comments>
+      <description>国土交通省と高速道路各社は22日、自動料金収受システム（ETC）のセキュリティー規格変更により、旧規格のETC車載器は2031年度末から順次利用できなくなると発表した。新規格に対応した車載器への買い替</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b275f5dd0611383e9d027b2a0b228cdfc2730b02</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;国土交通省と高速道路各社は22日、自動料金収受システム（ETC）のセキュリティー規格変更により、旧規格のETC車載器は2031年度末から順次利用できなくなると発表した。新規格に対応した車載器への買い替&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>「3通で想像つきますか」小泉大臣 野党からの追及に持論を展開(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/f520e9c5b849d8be8375478ec2e9d1f8597ccbe5?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:29:59 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-ann-000-2-thumb.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/f520e9c5b849d8be8375478ec2e9d1f8597ccbe5/comments</comments>
+      <description>なぜ事態の重大性を認識できなかったのか。野党からの追及に小泉大臣が持論を展開しました。立憲民主党 田島幹事長代理「私は普通の感覚であれば、大臣きちんとおかしいと思われなきゃいけないと思うんです」 私的</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/f520e9c5b849d8be8375478ec2e9d1f8597ccbe5</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-ann-000-2-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-ann-000-2-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-ann-000-2-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-ann-000-2-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;なぜ事態の重大性を認識できなかったのか。野党からの追及に小泉大臣が持論を展開しました。立憲民主党 田島幹事長代理「私は普通の感覚であれば、大臣きちんとおかしいと思われなきゃいけないと思うんです」 私的&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>匿流が暴力団員に強盗疑い　返り討ち監禁か、両者逮捕(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/8d4806c0965e207fa3c2cc68f051253c04060dc7?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:27:27 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/8d4806c0965e207fa3c2cc68f051253c04060dc7/comments</comments>
+      <description>暴力団員らから金地金を奪ったとして、大阪府警は22日までに、強盗容疑で匿名・流動型犯罪グループ（匿流）とみられる自営業木村直登容疑者（34）＝大阪市中央区＝ら10人を逮捕するなどした。被害に遭った直後</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8d4806c0965e207fa3c2cc68f051253c04060dc7</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;暴力団員らから金地金を奪ったとして、大阪府警は22日までに、強盗容疑で匿名・流動型犯罪グループ（匿流）とみられる自営業木村直登容疑者（34）＝大阪市中央区＝ら10人を逮捕するなどした。被害に遭った直後&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>「ポンコツ」発言 宝塚市議が釈明　問責決議どうなる？(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/30cac2f1199d81253065db414c40462c77d85ede?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:25:29 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000075-ann-000-4-thumb.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/30cac2f1199d81253065db414c40462c77d85ede/comments</comments>
+      <description>不登校の子や発達特性のある子について「ポンコツ」と発言したとされる宝塚市議が22日、議会で発言の意図を釈明しました。■“ポンコツ発言”宝塚市議が釈明 「ポンコツの子はポンコツとして、お笑いキャラとして</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/30cac2f1199d81253065db414c40462c77d85ede</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000075-ann-000-4-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000075-ann-000-4-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000075-ann-000-4-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000075-ann-000-4-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;不登校の子や発達特性のある子について「ポンコツ」と発言したとされる宝塚市議が22日、議会で発言の意図を釈明しました。■“ポンコツ発言”宝塚市議が釈明 「ポンコツの子はポンコツとして、お笑いキャラとして&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>総理の国会出席“限定”自民党が提言案まとめる(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/a49889df360a2c213331cbb1b1dcc558d963d255?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:18:19 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000074-ann-000-3-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/a49889df360a2c213331cbb1b1dcc558d963d255/comments</comments>
+      <description>自民党は総理大臣の国会出席を本会議での代表質問などに制限する提言案をまとめました。首脳外交や政策にかける時間を増やすべきだと主張しています。 自民党の政治制度改革本部は22日、国会運営を効率化する提言</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a49889df360a2c213331cbb1b1dcc558d963d255</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000074-ann-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000074-ann-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000074-ann-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000074-ann-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;自民党は総理大臣の国会出席を本会議での代表質問などに制限する提言案をまとめました。首脳外交や政策にかける時間を増やすべきだと主張しています。 自民党の政治制度改革本部は22日、国会運営を効率化する提言&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>四千頭身の都築元メンバー不起訴　女性触った疑いで書類送検(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/ec5d5859d7835790a0b436c40a587f5493f616a9?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:17:59 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/ec5d5859d7835790a0b436c40a587f5493f616a9/comments</comments>
+      <description>東京地検は22日、イベント会場で女性の下半身をスカートの上から触ったなどとして、東京都迷惑防止条例違反と暴行の疑いで警視庁に書類送検された、お笑いトリオ「四千頭身」の元メンバー都築拓紀さん（29）を不</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ec5d5859d7835790a0b436c40a587f5493f616a9</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;東京地検は22日、イベント会場で女性の下半身をスカートの上から触ったなどとして、東京都迷惑防止条例違反と暴行の疑いで警視庁に書類送検された、お笑いトリオ「四千頭身」の元メンバー都築拓紀さん（29）を不&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>薬過剰投与で70代女性患者死亡　山口・下関市の病院、院長ら謝罪(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/8d3b81a99ea00880fb5b2c14d09fd6c327018533?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 10:12:53 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000209-kyodonews-000-3-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/8d3b81a99ea00880fb5b2c14d09fd6c327018533/comments</comments>
+      <description>山口県済生会下関総合病院（同県下関市）は22日、抗関節リウマチ薬の過剰投与で患者の70代女性が2024年7月に死亡する医療ミスがあったと発表した。患者側が持参した薬を十分確認せず、看護師らが複数回誤っ</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8d3b81a99ea00880fb5b2c14d09fd6c327018533</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000209-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000209-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000209-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000209-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;山口県済生会下関総合病院（同県下関市）は22日、抗関節リウマチ薬の過剰投与で患者の70代女性が2024年7月に死亡する医療ミスがあったと発表した。患者側が持参した薬を十分確認せず、看護師らが複数回誤っ&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>自民・鈴木幹事長　高市総理の再選支持を示唆(テレビ朝日系（ANN）)</title>
@@ -43,27 +329,27 @@
       <title>統一選前の妨害規制困難に　街頭演説、主張折り合わず(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/8f2a59ce36c0571abfb3916af56910a16c2fee0b?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 10:09:50 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000207-kyodonews-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/8f2a59ce36c0571abfb3916af56910a16c2fee0b/comments</comments>
       <description>与野党の選挙運動に関する協議会は22日、国会内で会合を開いた。街頭演説の妨害行為に対する規制について、来年4月の統一地方選までの法制化は困難との認識を共有した。規制対象を選挙運動に限定するか、政治活動</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8f2a59ce36c0571abfb3916af56910a16c2fee0b</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;与野党の選挙運動に関する協議会は22日、国会内で会合を開いた。街頭演説の妨害行為に対する規制について、来年4月の統一地方選までの法制化は困難との認識を共有した。規制対象を選挙運動に限定するか、政治活動&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000207-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000207-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000207-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000207-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;与野党の選挙運動に関する協議会は22日、国会内で会合を開いた。街頭演説の妨害行為に対する規制について、来年4月の統一地方選までの法制化は困難との認識を共有した。規制対象を選挙運動に限定するか、政治活動&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>お笑いトリオ「四千頭身」元メンバーが不起訴処分(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/6896738f3144181bce8e38de3489534bb7d1744d?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 10:06:54 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-4-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-6-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/6896738f3144181bce8e38de3489534bb7d1744d/comments</comments>
       <description>お笑いトリオ「四千頭身」元メンバーが不起訴処分です。 都築拓紀さんは6月、都内のイベント会場で20代女性の顔を触ったほか、スカートの上から下半身を触るなどした疑いで8月に書類送検されていました。 都築</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6896738f3144181bce8e38de3489534bb7d1744d</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-4-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-4-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-4-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-4-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;お笑いトリオ「四千頭身」元メンバーが不起訴処分です。 都築拓紀さんは6月、都内のイベント会場で20代女性の顔を触ったほか、スカートの上から下半身を触るなどした疑いで8月に書類送検されていました。 都築&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-6-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-6-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-6-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-ann-000-6-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;お笑いトリオ「四千頭身」元メンバーが不起訴処分です。 都築拓紀さんは6月、都内のイベント会場で20代女性の顔を触ったほか、スカートの上から下半身を触るなどした疑いで8月に書類送検されていました。 都築&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>旧規格ETC、31年度末から利用不可に(共同通信)</title>
@@ -134,27 +420,27 @@
       <title>岡山県が事業費単独負担へ　LED化巡り岡山市と対立(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/338911626fb8493134103e316efe032307ff5983?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 09:56:47 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000202-kyodonews-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/338911626fb8493134103e316efe032307ff5983/comments</comments>
       <description>岡山県の伊原木隆太知事は22日の記者会見で、県が所有する総合グラウンド（岡山市北区）の照明をLED（発光ダイオード）化する事業について、岡山市に負担を求めず県単独で実施すると表明した。負担金を巡って対</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/338911626fb8493134103e316efe032307ff5983</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;岡山県の伊原木隆太知事は22日の記者会見で、県が所有する総合グラウンド（岡山市北区）の照明をLED（発光ダイオード）化する事業について、岡山市に負担を求めず県単独で実施すると表明した。負担金を巡って対&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000202-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000202-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000202-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000202-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;岡山県の伊原木隆太知事は22日の記者会見で、県が所有する総合グラウンド（岡山市北区）の照明をLED（発光ダイオード）化する事業について、岡山市に負担を求めず県単独で実施すると表明した。負担金を巡って対&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>緊急里親の導入検討、内密出産　大阪、乳幼児の初期受け皿確保(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/303eac67cc998e7bcde1aef72fa02fcaf03cb247?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 09:53:50 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000201-kyodonews-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/303eac67cc998e7bcde1aef72fa02fcaf03cb247/comments</comments>
       <description>大阪府は22日、乳幼児の一時保護が常時可能な状態で待機する「緊急里親」の導入を検討していると明らかにした。同府泉佐野市が内密出産や赤ちゃんポストの開始を目指しており、乳幼児の初期の受け皿を確保する狙い</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/303eac67cc998e7bcde1aef72fa02fcaf03cb247</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;大阪府は22日、乳幼児の一時保護が常時可能な状態で待機する「緊急里親」の導入を検討していると明らかにした。同府泉佐野市が内密出産や赤ちゃんポストの開始を目指しており、乳幼児の初期の受け皿を確保する狙い&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000201-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000201-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000201-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000201-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;大阪府は22日、乳幼児の一時保護が常時可能な状態で待機する「緊急里親」の導入を検討していると明らかにした。同府泉佐野市が内密出産や赤ちゃんポストの開始を目指しており、乳幼児の初期の受け皿を確保する狙い&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>都市部の平日の通勤や外出はコロナ前の水準に　一方で休日の移動は過去最低　国交省(テレビ朝日系（ANN）)</title>
@@ -2325,292 +2611,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;福岡県議会の2024年1月のハワイ視察中、蔵内勇夫前議長と共にゴルフをしたとして批判が出ていた松尾統章、秋田章二両県議は22日、議長宛てにそれぞれ議員辞職願を提出した。同日の本会議で辞職が決まる見通し&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>小泉大臣側への報告メールは「特別速報」で「全身に無数のアザ等」と　自衛官死亡事件(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/4282e876300981d6991f332854d6311a6725d4de?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:39:15 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207185-ann-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/4282e876300981d6991f332854d6311a6725d4de/comments</comments>
-      <description>自衛隊の3等陸尉が死亡した事件で、松本駐屯地に運び込まれた隊員を衛生科の隊員が目撃していたことが分かりました。小泉進次郎防衛大臣側に報告された3通のメールの内容も明らかになっています。【画像】臨時会見</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4282e876300981d6991f332854d6311a6725d4de</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207185-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207185-ann-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207185-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207185-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;自衛隊の3等陸尉が死亡した事件で、松本駐屯地に運び込まれた隊員を衛生科の隊員が目撃していたことが分かりました。小泉進次郎防衛大臣側に報告された3通のメールの内容も明らかになっています。【画像】臨時会見&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>通常国会初日に文科相問責もと国民伊藤氏(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/926d554ae6826a9b9e42c5d70e2f3b0bd5e9a75f?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:34:57 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/926d554ae6826a9b9e42c5d70e2f3b0bd5e9a75f/comments</comments>
-      <description>国民民主党の伊藤孝恵氏は参院文教科学委員会で、関芳弘文部科学相の進退を巡り、来年の通常国会で「初日に再び問責決議案を出すくらいの決意がある」と述べた。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/926d554ae6826a9b9e42c5d70e2f3b0bd5e9a75f</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;国民民主党の伊藤孝恵氏は参院文教科学委員会で、関芳弘文部科学相の進退を巡り、来年の通常国会で「初日に再び問責決議案を出すくらいの決意がある」と述べた。&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>小泉防衛大臣「辞めるべきとの声うけとめる」 今週中に特別防衛監察の初期報告を公表へ(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/147f296380f92ca65bdb549451ece62832c1f5f6?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:33:35 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010007-annd-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/147f296380f92ca65bdb549451ece62832c1f5f6/comments</comments>
-      <description>小泉防衛大臣は、｢私的な訓練｣に参加した自衛官が死亡した事件をめぐり｢辞めるべきという声を含めあらゆる声を受け止める｣と述べました。小泉防衛大臣｢辞めるべきだという声も含めあらゆる声を受け止めていかな</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/147f296380f92ca65bdb549451ece62832c1f5f6</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010007-annd-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010007-annd-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010007-annd-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010007-annd-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;小泉防衛大臣は、｢私的な訓練｣に参加した自衛官が死亡した事件をめぐり｢辞めるべきという声を含めあらゆる声を受け止める｣と述べました。小泉防衛大臣｢辞めるべきだという声も含めあらゆる声を受け止めていかな&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>【日本人の英語力】順位10アップしてようやく非英語圏の86位―スイス教育機関の26年版調査(nippon.com)</title>
-      <link>https://news.yahoo.co.jp/articles/6d17cc21727f59d23ae307943252d9107351089b?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:32:48 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00015000-nipponcom-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/6d17cc21727f59d23ae307943252d9107351089b/comments</comments>
-      <description>非英語圏の117カ国・地域の中で、日本人の英語力は86位という調査結果が出た。前年より10も順位を上げたが、依然アジア諸国の下位グループにいる。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/6d17cc21727f59d23ae307943252d9107351089b</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00015000-nipponcom-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00015000-nipponcom-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00015000-nipponcom-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00015000-nipponcom-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;非英語圏の117カ国・地域の中で、日本人の英語力は86位という調査結果が出た。前年より10も順位を上げたが、依然アジア諸国の下位グループにいる。&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>マイナポータル申請システムに不正アクセス(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/9ea50d1fa9d70b7812e98066815e8034300c6066?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:32:38 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/9ea50d1fa9d70b7812e98066815e8034300c6066/comments</comments>
-      <description>古川俊治デジタル相は22日の記者会見で、マイナンバーカード取得者向けサイト「マイナポータル」の電子申請システムに不正アクセスがあったと明らかにした。システムを停止し、原因や影響を調べている。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9ea50d1fa9d70b7812e98066815e8034300c6066</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;古川俊治デジタル相は22日の記者会見で、マイナンバーカード取得者向けサイト「マイナポータル」の電子申請システムに不正アクセスがあったと明らかにした。システムを停止し、原因や影響を調べている。&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>1日100回超の電話も　元交際相手の女性にストーカーか　27歳男逮捕(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/e839e05e99bca4f75e18420be87e09791a23ecef?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:31:04 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/e839e05e99bca4f75e18420be87e09791a23ecef/comments</comments>
-      <description>元交際相手の女性にストーカー行為などを繰り返したとして韓国籍の男が逮捕されました。 男は1日に100回以上電話をかけたこともあったということです。 韓国籍のカン・テウク容疑者(27)は、元交際相手の2</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e839e05e99bca4f75e18420be87e09791a23ecef</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;元交際相手の女性にストーカー行為などを繰り返したとして韓国籍の男が逮捕されました。 男は1日に100回以上電話をかけたこともあったということです。 韓国籍のカン・テウク容疑者(27)は、元交際相手の2&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>“サルの大群”滋賀の神社で大暴れ　多い時は50匹「人慣れも」　正月準備にも影響(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/1185898c008e0a28e4241fa4d64c6740783a310f?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:30:35 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207190-ann-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/1185898c008e0a28e4241fa4d64c6740783a310f/comments</comments>
-      <description>滋賀県の神社で、野生のサルの群れによる深刻な被害が相次いでいます。正月の準備に追われる神社の関係者は頭を悩ませています。【画像】境内の至る所にサルの爪痕 本殿の鈴も落とされ新しい鈴は…（「グッド!モー</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/1185898c008e0a28e4241fa4d64c6740783a310f</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207190-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207190-ann-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207190-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207190-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;滋賀県の神社で、野生のサルの群れによる深刻な被害が相次いでいます。正月の準備に追われる神社の関係者は頭を悩ませています。【画像】境内の至る所にサルの爪痕 本殿の鈴も落とされ新しい鈴は…（「グッド!モー&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>両陛下、来年にデンマークなど訪問で調整(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/aaf758e1c67d2066d4c24e5ce36cd765672829ff?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:29:10 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/aaf758e1c67d2066d4c24e5ce36cd765672829ff/comments</comments>
-      <description>天皇、皇后両陛下が来年、デンマークとルクセンブルクを公式訪問される方向で調整が進められていることが22日、宮内庁関係者への取材で分かった。6月を軸に検討している。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/aaf758e1c67d2066d4c24e5ce36cd765672829ff</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;天皇、皇后両陛下が来年、デンマークとルクセンブルクを公式訪問される方向で調整が進められていることが22日、宮内庁関係者への取材で分かった。6月を軸に検討している。&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>関東甲信で積雪　人の転倒や車のスリップ相次ぐ　長野では足止めの100人が山中で一夜(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/d3cfde9ee52f30fcd1e2bb69b74f72614a5c9a76?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:27:16 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207186-ann-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/d3cfde9ee52f30fcd1e2bb69b74f72614a5c9a76/comments</comments>
-      <description>21日は関東・甲信で雪が降り、関東では足を滑らせて転倒する人が相次ぎました。長野県では、雪で車が動かなくなり、およそ100人が山の中で一夜を明かしました。【画像】神奈川・箱根の大文字焼き大文字雪に（「</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/d3cfde9ee52f30fcd1e2bb69b74f72614a5c9a76</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207186-ann-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207186-ann-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207186-ann-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207186-ann-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;21日は関東・甲信で雪が降り、関東では足を滑らせて転倒する人が相次ぎました。長野県では、雪で車が動かなくなり、およそ100人が山の中で一夜を明かしました。【画像】神奈川・箱根の大文字焼き大文字雪に（「&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>東京 今季一番の冷え込み　路面凍結でスリップ事故多発　鉄道にも影響　(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/241199066ba867af5cf3da3f8aa1d0c2ca58e20d?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:26:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000022-ann-000-8-thumb.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/241199066ba867af5cf3da3f8aa1d0c2ca58e20d/comments</comments>
-      <description>22日朝、今シーズン一番の冷え込みとなった東京では、路面の凍結によるとみられるスリップ事故が相次ぎました。 警視庁によりますと、午前5時半ごろ、葛飾区の新四ツ木橋でオートバイと複数の車が絡む事故があり</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/241199066ba867af5cf3da3f8aa1d0c2ca58e20d</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000022-ann-000-8-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000022-ann-000-8-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000022-ann-000-8-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000022-ann-000-8-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;22日朝、今シーズン一番の冷え込みとなった東京では、路面の凍結によるとみられるスリップ事故が相次ぎました。 警視庁によりますと、午前5時半ごろ、葛飾区の新四ツ木橋でオートバイと複数の車が絡む事故があり&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>石破茂氏「知ったら聞くのがあるべき姿」メール報告後の小泉氏の対応疑問視　陸自3尉死亡(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/fb19ba72f31cf3c6bd0d943f4604b5db264e9cdc?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:24:07 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000053-san-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/fb19ba72f31cf3c6bd0d943f4604b5db264e9cdc/comments</comments>
-      <description>陸上自衛隊の3等陸尉が死亡した事件を巡り、石破茂前首相は21日のBS－TBS番組で、3回にわたる報告メールを受けた小泉進次郎防衛相の対応を疑問視した。「大臣が事柄を知ったということであるならば、大臣が</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/fb19ba72f31cf3c6bd0d943f4604b5db264e9cdc</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000053-san-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000053-san-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000053-san-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000053-san-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;陸上自衛隊の3等陸尉が死亡した事件を巡り、石破茂前首相は21日のBS－TBS番組で、3回にわたる報告メールを受けた小泉進次郎防衛相の対応を疑問視した。「大臣が事柄を知ったということであるならば、大臣が&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>「不正アクセス受けた」企業13.2％　2年で4ポイントの急増　対策は「ソフト導入」(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/2160d6ed10e5d3bf6f144e7cbe5b7ad43083679b?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:19:43 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000051-san-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/2160d6ed10e5d3bf6f144e7cbe5b7ad43083679b/comments</comments>
-      <description>東京商工リサーチは21日、企業の13.2％が不正アクセスを受けたことがあるという調査結果を発表した。2024年8月の前回調査（9.2％）から4.0ポイント増と大きく上昇した。対策については、約半数が「</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/2160d6ed10e5d3bf6f144e7cbe5b7ad43083679b</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000051-san-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000051-san-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000051-san-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000051-san-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;東京商工リサーチは21日、企業の13.2％が不正アクセスを受けたことがあるという調査結果を発表した。2024年8月の前回調査（9.2％）から4.0ポイント増と大きく上昇した。対策については、約半数が「&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>福島第一原発廃炉工程表「中長期ロードマップ」 来夏までに改定指示　木原官房長官(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/53185b3b8d2eb4c1325ec7df96df86a8a4ea893c?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:18:47 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/53185b3b8d2eb4c1325ec7df96df86a8a4ea893c/comments</comments>
-      <description>木原官房長官は、東京電力福島第一原発の廃炉工程表｢中長期ロードマップ｣を来年夏までに改定するよう赤沢経済産業大臣に指示しました。木原官房長官｢来年夏頃の取りまとめを目指して、福島を｢我が国のAX(AI</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/53185b3b8d2eb4c1325ec7df96df86a8a4ea893c</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;木原官房長官は、東京電力福島第一原発の廃炉工程表｢中長期ロードマップ｣を来年夏までに改定するよう赤沢経済産業大臣に指示しました。木原官房長官｢来年夏頃の取りまとめを目指して、福島を｢我が国のAX(AI&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>激安スーパー「玉出」39億円追徴課税、大阪国税局　運営会社反論「理解しがたい誤認定」(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/991674d5a96eb1c5893c1ba71625da961a6974f2?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:18:19 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000049-san-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/991674d5a96eb1c5893c1ba71625da961a6974f2/comments</comments>
-      <description>激安で知られる「スーパー玉出」の運営会社「フライフィッシュ」（大阪市西成区）が大阪国税局の税務調査を受け、従業員の給与約130億円を外注費に仮装して令和7年2月期までの6年間で消費税計約13億円を過少</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/991674d5a96eb1c5893c1ba71625da961a6974f2</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000049-san-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000049-san-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000049-san-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000049-san-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;激安で知られる「スーパー玉出」の運営会社「フライフィッシュ」（大阪市西成区）が大阪国税局の税務調査を受け、従業員の給与約130億円を外注費に仮装して令和7年2月期までの6年間で消費税計約13億円を過少&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>床に大島紬の柄、外観は奄美の青い海と白い砂浜　約14億円かけた新・名瀬港フェリーターミナルが完成　20日夜から利用開始(FNNプライムオンライン)</title>
-      <link>https://news.yahoo.co.jp/articles/7ff96e4f4a5b17e1f767f4903f13d2622acb7ce4?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:16:21 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276157-fnnprimev-000-2-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/7ff96e4f4a5b17e1f767f4903f13d2622acb7ce4/comments</comments>
-      <description>鹿児島県奄美市で県が整備を進めていた新たな名瀬港フェリーターミナルが完成した。12月20日夜から利用が始まり、訪れた利用客からは早くも喜びの声が上がっている。建物には、床に大島紬の柄があしらわれるなど</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7ff96e4f4a5b17e1f767f4903f13d2622acb7ce4</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276157-fnnprimev-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276157-fnnprimev-000-2-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276157-fnnprimev-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-01276157-fnnprimev-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;鹿児島県奄美市で県が整備を進めていた新たな名瀬港フェリーターミナルが完成した。12月20日夜から利用が始まり、訪れた利用客からは早くも喜びの声が上がっている。建物には、床に大島紬の柄があしらわれるなど&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>SDGs指針、来年改定へ　首相、世界課題解決に貢献(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/c06421a1e39284d8eade30e74101505e2f498e0b?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:13:04 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-kyodonews-000-3-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/c06421a1e39284d8eade30e74101505e2f498e0b/comments</comments>
-      <description>政府は22日、国連の「持続可能な開発目標（SDGs）」実現を目指す推進本部の会合を首相官邸で開いた。本部長を務める高市早苗首相は目標達成に向け、政府の行動方針を定めたSDGs実施指針を、2027年中を</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c06421a1e39284d8eade30e74101505e2f498e0b</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-kyodonews-000-3-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000077-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;政府は22日、国連の「持続可能な開発目標（SDGs）」実現を目指す推進本部の会合を首相官邸で開いた。本部長を務める高市早苗首相は目標達成に向け、政府の行動方針を定めたSDGs実施指針を、2027年中を&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>山梨、救助ヘリ5分1万円徴収へ　県、閉山期の富士山で遭難抑止策(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/157f5df76959b13a336a55ce03c2373807bc85be?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:08:07 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-kyodonews-000-12-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/157f5df76959b13a336a55ce03c2373807bc85be/comments</comments>
-      <description>閉山期の富士山での無謀な登山や遭難の抑止策として、山梨県が県防災ヘリコプターで救助された人に、飛行時間5分につき1万数百円を手数料として徴収する方針を固めたことが22日、県関係者への取材で分かった。お</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/157f5df76959b13a336a55ce03c2373807bc85be</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-kyodonews-000-12-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-kyodonews-000-12-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-kyodonews-000-12-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-kyodonews-000-12-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;閉山期の富士山での無謀な登山や遭難の抑止策として、山梨県が県防災ヘリコプターで救助された人に、飛行時間5分につき1万数百円を手数料として徴収する方針を固めたことが22日、県関係者への取材で分かった。お&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>関文科相、続投に意欲(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/bd7778debeb5aa1fc5644222afc66297c10c23f5?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:06:36 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/bd7778debeb5aa1fc5644222afc66297c10c23f5/comments</comments>
-      <description>関芳弘文部科学相は参院文教科学委員会で「深い反省の下、わが国の明るい未来をつくるための一助となれるよう、職責を今後も全うしたい」と述べ、続投に意欲を示した。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bd7778debeb5aa1fc5644222afc66297c10c23f5</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;関芳弘文部科学相は参院文教科学委員会で「深い反省の下、わが国の明るい未来をつくるための一助となれるよう、職責を今後も全うしたい」と述べ、続投に意欲を示した。&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>小泉大臣「追加確認する判断に至らず」　“私的訓練”自衛官死亡「特別速報」メールめぐり(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/9c0c0e5b44c78c49b40a9efe41d757ac3cd48459?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:05:27 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010004-annd-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/9c0c0e5b44c78c49b40a9efe41d757ac3cd48459/comments</comments>
-      <description>｢私的な訓練｣に参加した幹部自衛官の男性が死亡した事件の報告メールが重大事案に該当する｢特別速報｣とされていたことをめぐり、小泉防衛大臣は、｢自ら追加で確認する判断に至らなかった｣と明らかにしました。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9c0c0e5b44c78c49b40a9efe41d757ac3cd48459</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010004-annd-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010004-annd-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010004-annd-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00010004-annd-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;｢私的な訓練｣に参加した幹部自衛官の男性が死亡した事件の報告メールが重大事案に該当する｢特別速報｣とされていたことをめぐり、小泉防衛大臣は、｢自ら追加で確認する判断に至らなかった｣と明らかにしました。&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>福島の廃炉工程、来夏までに改定　木原官房長官、赤沢経産相に指示(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/606f41e9f33ebd7cdf86c668d3cf3c09146e33fc?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:04:42 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/606f41e9f33ebd7cdf86c668d3cf3c09146e33fc/comments</comments>
-      <description>政府は22日、東京電力福島第1原発の廃炉や処理水に関する関係閣僚会議を首相官邸で開いた。木原稔官房長官は、政府と東電の廃炉工程表「中長期ロードマップ」を来年夏ごろまでに改定するよう赤沢亮正経済産業相に</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/606f41e9f33ebd7cdf86c668d3cf3c09146e33fc</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;政府は22日、東京電力福島第1原発の廃炉や処理水に関する関係閣僚会議を首相官邸で開いた。木原稔官房長官は、政府と東電の廃炉工程表「中長期ロードマップ」を来年夏ごろまでに改定するよう赤沢亮正経済産業相に&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>木原氏「評価段階にない」　防衛相の3尉死亡対応(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/b11ed916d3bb7e9b45bde5e5c3ea280bd735e9a9?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:03:13 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-kyodonews-000-3-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/b11ed916d3bb7e9b45bde5e5c3ea280bd735e9a9/comments</comments>
-      <description>木原稔官房長官は22日の記者会見で、自衛隊の3等陸尉が死亡した事件を巡り、小泉進次郎防衛相が報告メールを3回受けていたことに関し「これまでの対応について現時点で評価する段階にない」と述べた。「小泉氏は</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b11ed916d3bb7e9b45bde5e5c3ea280bd735e9a9</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-kyodonews-000-3-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000072-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;木原稔官房長官は22日の記者会見で、自衛隊の3等陸尉が死亡した事件を巡り、小泉進次郎防衛相が報告メールを3回受けていたことに関し「これまでの対応について現時点で評価する段階にない」と述べた。「小泉氏は&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>私的訓練報告時期「不適当でない」と葉梨氏(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/cb2f812088e58648736cfe8e7e0c06409aef4d50?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 02:02:24 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/cb2f812088e58648736cfe8e7e0c06409aef4d50/comments</comments>
-      <description>陸上自衛隊の3等陸尉が私的「訓練」参加後に死亡した事件で、葉梨康弘国家公安委員長は22日、閣議後記者会見で「（警察庁から）8日に報告を受けた。報告時期は不適当ではないと思う」と述べた。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/cb2f812088e58648736cfe8e7e0c06409aef4d50</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;陸上自衛隊の3等陸尉が私的「訓練」参加後に死亡した事件で、葉梨康弘国家公安委員長は22日、閣議後記者会見で「（警察庁から）8日に報告を受けた。報告時期は不適当ではないと思う」と述べた。&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
