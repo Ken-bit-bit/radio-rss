@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:13:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:53:39 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,32 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>百条委資料、紛失でなく未提出の可能性も(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/8216d564c0fb145153fa6d2e914ecf57a55d2df7?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 15:53:39 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/8216d564c0fb145153fa6d2e914ecf57a55d2df7/comments</comments>
+      <description>福岡県議会の百条委員会の一部資料が紛失したとして議会側が県警に連絡した問題で、別の議会関係者は22日、資料は紛失したのではなく、旅行会社からまだ提出されていなかった可能性もあると語った。議会側は23日</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8216d564c0fb145153fa6d2e914ecf57a55d2df7</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;福岡県議会の百条委員会の一部資料が紛失したとして議会側が県警に連絡した問題で、別の議会関係者は22日、資料は紛失したのではなく、旅行会社からまだ提出されていなかった可能性もあると語った。議会側は23日&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>福岡百条委で資料紛失騒ぎ　県警捜査、未提出可能性も(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/66afefe5da7f5ca7cd5c732d347fc4c1349b2ac5?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 15:28:51 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/66afefe5da7f5ca7cd5c732d347fc4c1349b2ac5/comments</comments>
+      <description>福岡県議会の高額な海外視察の不正支出問題に絡み、調査特別委員会（百条委員会）が保管していた資料の一部が紛失したとして、議会側が県警に通報したことが22日、関係者への取材で分かった。県警が調べている。紛</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/66afefe5da7f5ca7cd5c732d347fc4c1349b2ac5</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;福岡県議会の高額な海外視察の不正支出問題に絡み、調査特別委員会（百条委員会）が保管していた資料の一部が紛失したとして、議会側が県警に通報したことが22日、関係者への取材で分かった。県警が調べている。紛&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>福岡百条委の一部資料紛失、盗難の可能性(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/6d17d4bb8ff36cd4c95799e5f66149bfdd0e2b2b?source=rss</link>
@@ -69,27 +95,27 @@
       <title>閉山期の富士登山　ヘリ救助5分で約1万円徴収(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/ceb6cc503f8ebd6813ee2a33b3c2c784695c9a1e?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 14:57:53 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-3-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-7-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/ceb6cc503f8ebd6813ee2a33b3c2c784695c9a1e/comments</comments>
       <description>閉山中の富士山を軽装で登り、遭難する人など無謀な登山が問題となるなか、山梨県は防災ヘリで救助にあたる際に今後、飛行時間5分あたり1万300円を徴収する方針を明らかにしました。山梨県 長崎幸太郎知事「閉</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ceb6cc503f8ebd6813ee2a33b3c2c784695c9a1e</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-3-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;閉山中の富士山を軽装で登り、遭難する人など無謀な登山が問題となるなか、山梨県は防災ヘリで救助にあたる際に今後、飛行時間5分あたり1万300円を徴収する方針を明らかにしました。山梨県 長崎幸太郎知事「閉&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-7-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-7-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-7-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000097-ann-000-7-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;閉山中の富士山を軽装で登り、遭難する人など無謀な登山が問題となるなか、山梨県は防災ヘリで救助にあたる際に今後、飛行時間5分あたり1万300円を徴収する方針を明らかにしました。山梨県 長崎幸太郎知事「閉&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>小泉氏「3通で想像つきますか」『特別速報』で重大性共有も…報告メールに残る疑問(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/bacbf9a2abf7a3761461470bcf722d8b2a210c59?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 14:39:14 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-2-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-4-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/bacbf9a2abf7a3761461470bcf722d8b2a210c59/comments</comments>
       <description>陸上自衛隊の隊員が私的訓練の参加後に死亡した事件をめぐり、小泉防衛大臣は、22日の参議院外交防衛委員会で、その重大性に気が付けなかったと答弁しました。【画像】小泉氏「3通で想像つきますか」『特別速報』</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/bacbf9a2abf7a3761461470bcf722d8b2a210c59</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-2-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;陸上自衛隊の隊員が私的訓練の参加後に死亡した事件をめぐり、小泉防衛大臣は、22日の参議院外交防衛委員会で、その重大性に気が付けなかったと答弁しました。【画像】小泉氏「3通で想像つきますか」『特別速報』&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-4-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90207250-ann-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;陸上自衛隊の隊員が私的訓練の参加後に死亡した事件をめぐり、小泉防衛大臣は、22日の参議院外交防衛委員会で、その重大性に気が付けなかったと答弁しました。【画像】小泉氏「3通で想像つきますか」『特別速報』&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>茨城県かすみがうら市の養豚場で新たな豚熱確認　23日から殺処分へ(テレビ朝日系（ANN）)</title>
@@ -225,14 +251,14 @@
       <title>東京アプリの東京ポイント624万5000ポイントが不正取得される　サイバー攻撃か(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/e2833dd28b2bfa5f7b872c58f4b4f42ad7c21a37?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 11:51:49 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-6-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-8-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/e2833dd28b2bfa5f7b872c58f4b4f42ad7c21a37/comments</comments>
       <description>東京都は公式アプリ「東京アプリ」の東京ポイント、624万5000ポイントが不正に取得されたと発表しました。サイバー攻撃とみられています。 都は災害時に現場で従事する看護職員を確保するため、あらかじめ登</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e2833dd28b2bfa5f7b872c58f4b4f42ad7c21a37</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-6-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-6-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-6-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-6-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;東京都は公式アプリ「東京アプリ」の東京ポイント、624万5000ポイントが不正に取得されたと発表しました。サイバー攻撃とみられています。 都は災害時に現場で従事する看護職員を確保するため、あらかじめ登&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-8-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-8-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-8-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000093-ann-000-8-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;東京都は公式アプリ「東京アプリ」の東京ポイント、624万5000ポイントが不正に取得されたと発表しました。サイバー攻撃とみられています。 都は災害時に現場で従事する看護職員を確保するため、あらかじめ登&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>地方交付税、20兆円台前半を軸に調整(共同通信)</title>
@@ -368,14 +394,14 @@
       <title>生徒から「水や唾かけられる」教師7人退職　関係者語る“実情”(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/7f558880eb743fe0a74e9a66cf65a85b8a964c81?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 11:03:06 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-7-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-9-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/7f558880eb743fe0a74e9a66cf65a85b8a964c81/comments</comments>
       <description>京都市内の市立中学校で起きていた1年生の複数の生徒による問題行動。 教室を荒らしたり、喫煙、奇声をあげて授業妨害。さらには教師に暴言をはき、暴力も振るっていたといいます。【動画】「教員採用試験」倍率が</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7f558880eb743fe0a74e9a66cf65a85b8a964c81</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-7-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-7-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-7-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-7-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;京都市内の市立中学校で起きていた1年生の複数の生徒による問題行動。 教室を荒らしたり、喫煙、奇声をあげて授業妨害。さらには教師に暴言をはき、暴力も振るっていたといいます。【動画】「教員採用試験」倍率が&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-9-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-9-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-9-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000086-ann-000-9-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;京都市内の市立中学校で起きていた1年生の複数の生徒による問題行動。 教室を荒らしたり、喫煙、奇声をあげて授業妨害。さらには教師に暴言をはき、暴力も振るっていたといいます。【動画】「教員採用試験」倍率が&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>神社に“サルの大群”境内占拠　多い時50匹“さい銭箱を破壊”滋賀・高島市(テレビ朝日系（ANN）)</title>
@@ -2585,32 +2611,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;総務、財務両省は、2027年度に自治体が自由に使える一般財源の総額を、税収が多く交付税を受け取らない自治体を除き、70兆円を超える額とする方向で調整している。関係者が明らかにした。&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>関文科相「結論ありき不適切」　辺野古移設反対「同志社教育の体現」報告書の提出を要求(産経新聞)</title>
-      <link>https://news.yahoo.co.jp/articles/3652f41150258d742019c24206f150f590801c24?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 03:26:02 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000071-san-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/3652f41150258d742019c24206f150f590801c24/comments</comments>
-      <description>沖縄県辺野古沖の船転覆事故を巡り、同志社国際高（京都府）が「辺野古への基地移設に反対する姿」は「同志社の教育」の「体現」だとの考え方が事故の背景にあったとする検証報告書をまとめていたことについて、関芳</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/3652f41150258d742019c24206f150f590801c24</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000071-san-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000071-san-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000071-san-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000071-san-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;沖縄県辺野古沖の船転覆事故を巡り、同志社国際高（京都府）が「辺野古への基地移設に反対する姿」は「同志社の教育」の「体現」だとの考え方が事故の背景にあったとする検証報告書をまとめていたことについて、関芳&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>27年度の地方交付税、過去最大に(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/5de44ce270fd6a5582936ae15c10926b16faa10d?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 03:25:21 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/5de44ce270fd6a5582936ae15c10926b16faa10d/comments</comments>
-      <description>総務、財務両省は、2027年度に自治体に配分する地方交付税の総額を、過去最大とする方針を固めた。9年連続の増額で、これまで最大だった00年度の約21兆4千億円を超える。関係者が22日、明らかにした。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5de44ce270fd6a5582936ae15c10926b16faa10d</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;総務、財務両省は、2027年度に自治体に配分する地方交付税の総額を、過去最大とする方針を固めた。9年連続の増額で、これまで最大だった00年度の約21兆4千億円を超える。関係者が22日、明らかにした。&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
