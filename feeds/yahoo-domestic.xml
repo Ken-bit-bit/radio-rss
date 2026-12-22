@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/domestic</link>
     <description>Yahoo!ニュース国内カテゴリから、週刊誌・コラム系と天気系、ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:33:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:45:19 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,32 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>「人生終わらせるため」小学生7人はねた男が動機に初めて言及　西成暴走で懲役20年求刑(産経新聞)</title>
+      <link>https://news.yahoo.co.jp/articles/8664961bdfe4640726d9401865eedb7759efb9d3?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 22:45:19 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000024-san-000-1-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/8664961bdfe4640726d9401865eedb7759efb9d3/comments</comments>
+      <description>大阪市西成区で昨年5月、小学校沿いの路上で下校中の小学生7人を車ではね、重軽傷を負わせたとして、殺人未遂罪に問われた無職、矢沢勇希被告（30）の裁判員裁判の論告求刑公判が22日、大阪地裁（本村暁宏裁判</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8664961bdfe4640726d9401865eedb7759efb9d3</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000024-san-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000024-san-000-1-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000024-san-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000024-san-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;大阪市西成区で昨年5月、小学校沿いの路上で下校中の小学生7人を車ではね、重軽傷を負わせたとして、殺人未遂罪に問われた無職、矢沢勇希被告（30）の裁判員裁判の論告求刑公判が22日、大阪地裁（本村暁宏裁判&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>不登校の子供ら巡り協議中に「ポンコツ」発言　持田知恵市議に問責決議　兵庫・宝塚市議会(産経新聞)</title>
+      <link>https://news.yahoo.co.jp/articles/e54f1fed98bc805684a31a760703901549b550e8?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 22:34:40 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000021-san-000-3-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/e54f1fed98bc805684a31a760703901549b550e8/comments</comments>
+      <description>発達に特性のある子供や不登校の子供について協議中に「ポンコツ」と発言したのは不適切だとして、兵庫県宝塚市議会は22日、持田知恵市議に対する問責決議案を賛成多数で可決した。採決に先立つ弁明で、持田氏は「</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e54f1fed98bc805684a31a760703901549b550e8</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000021-san-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000021-san-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000021-san-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000021-san-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;発達に特性のある子供や不登校の子供について協議中に「ポンコツ」と発言したのは不適切だとして、兵庫県宝塚市議会は22日、持田知恵市議に対する問責決議案を賛成多数で可決した。採決に先立つ弁明で、持田氏は「&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>茨城県議選で大敗した自民、勢力維持へ調整大詰め　無所属当選者の会派加入で「近い形に」(産経新聞)</title>
       <link>https://news.yahoo.co.jp/articles/5d6b319f94a280734dd13633ecb2cf8c5a19770f?source=rss</link>
@@ -134,14 +160,14 @@
       <title>【2026年下半期】あなたの印象に残った富山の出来事は?　観測史上最大の大雨、人口水増し…「富山高山すし空港」も　2026年の富山は「嵐」のような一年に(FNNプライムオンライン)</title>
       <link>https://news.yahoo.co.jp/articles/1fa03bc169aeeda896c11c1bc26a40e16d8457ac?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 21:30:45 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-1-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-2-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/1fa03bc169aeeda896c11c1bc26a40e16d8457ac/comments</comments>
       <description>今年の漢字は「嵐」。空港の愛称が「富山高山すし空港」に変わるという驚きの話題で始まった2026年下半期の富山は、観測史上最大の大雨、市の人口水増し問題、そして数々の明るいニュースまで、まさに嵐のような</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/1fa03bc169aeeda896c11c1bc26a40e16d8457ac</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;今年の漢字は「嵐」。空港の愛称が「富山高山すし空港」に変わるという驚きの話題で始まった2026年下半期の富山は、観測史上最大の大雨、市の人口水増し問題、そして数々の明るいニュースまで、まさに嵐のような&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-2-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-01276833-fnnprimev-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;今年の漢字は「嵐」。空港の愛称が「富山高山すし空港」に変わるという驚きの話題で始まった2026年下半期の富山は、観測史上最大の大雨、市の人口水増し問題、そして数々の明るいニュースまで、まさに嵐のような&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>大愚和尚「猛スピードで快楽を消費するから感性が鈍り、退屈になる」(日経ビジネス)</title>
@@ -160,53 +186,53 @@
       <title>住宅で男性遺体 死因は失血　何者かに切り付けられたか 北海道(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/8642897d2d2edf84cb4337181756a8a7dcd7fd72?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 20:56:33 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-2-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-3-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/8642897d2d2edf84cb4337181756a8a7dcd7fd72/comments</comments>
       <description>北海道弟子屈町で男性の遺体が見つかった事件で、死因は失血で何者かに切り付けられたとみられることが分かりました。 19日、弟子屈町の共同住宅の玄関付近で頭と腕などから血を流した男性の遺体が見つかりました</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/8642897d2d2edf84cb4337181756a8a7dcd7fd72</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-2-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-2-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-2-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-2-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;北海道弟子屈町で男性の遺体が見つかった事件で、死因は失血で何者かに切り付けられたとみられることが分かりました。 19日、弟子屈町の共同住宅の玄関付近で頭と腕などから血を流した男性の遺体が見つかりました&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-3-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000007-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;北海道弟子屈町で男性の遺体が見つかった事件で、死因は失血で何者かに切り付けられたとみられることが分かりました。 19日、弟子屈町の共同住宅の玄関付近で頭と腕などから血を流した男性の遺体が見つかりました&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>名古屋市中心部で“スプレー強盗”　覆面姿の2人組 商談装い犯行か(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/e8a88fda4d2cf50924942371c70a855643d9273b?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 20:52:35 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-3-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-4-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/e8a88fda4d2cf50924942371c70a855643d9273b/comments</comments>
       <description>名古屋市で男性2人が覆面姿の2人組にスプレーをかけられるなどして所持品を奪われた事件で、2人組は商談を装い犯行に及んだ可能性があることが分かりました。 警察によりますと22日午前10時ごろ、名古屋市中</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e8a88fda4d2cf50924942371c70a855643d9273b</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-3-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;名古屋市で男性2人が覆面姿の2人組にスプレーをかけられるなどして所持品を奪われた事件で、2人組は商談を装い犯行に及んだ可能性があることが分かりました。 警察によりますと22日午前10時ごろ、名古屋市中&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-4-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-4-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-4-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000004-ann-000-4-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;名古屋市で男性2人が覆面姿の2人組にスプレーをかけられるなどして所持品を奪われた事件で、2人組は商談を装い犯行に及んだ可能性があることが分かりました。 警察によりますと22日午前10時ごろ、名古屋市中&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>時速159km“飲酒運転”の男に拘禁刑2年・執行猶予4年の判決 仙台(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/c4830493e89946e8bb47b24b1552bfb952de426a?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 20:51:36 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-3-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-6-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/c4830493e89946e8bb47b24b1552bfb952de426a/comments</comments>
       <description>酒を飲んだ状態で時速約159キロで車を運転し、男性にけがをさせた男に仙台地裁は拘禁刑2年、執行猶予4年の判決を言い渡しました。 起訴状などによりますと、伊藤快星被告（23）は9月、仙台市の国道で酒を飲</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/c4830493e89946e8bb47b24b1552bfb952de426a</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-3-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;酒を飲んだ状態で時速約159キロで車を運転し、男性にけがをさせた男に仙台地裁は拘禁刑2年、執行猶予4年の判決を言い渡しました。 起訴状などによりますと、伊藤快星被告（23）は9月、仙台市の国道で酒を飲&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-6-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-6-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-6-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000005-ann-000-6-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;酒を飲んだ状態で時速約159キロで車を運転し、男性にけがをさせた男に仙台地裁は拘禁刑2年、執行猶予4年の判決を言い渡しました。 起訴状などによりますと、伊藤快星被告（23）は9月、仙台市の国道で酒を飲&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>兵庫・宝塚市議の問責決議案可決　発達特性ある子らを「ポンコツ」(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/527fbac9bbe96829bf7adff9e3a93b941e7ada88?source=rss</link>
       <pubDate>Tue, 22 Dec 2026 20:50:37 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-3-thumb.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-6-thumb.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/527fbac9bbe96829bf7adff9e3a93b941e7ada88/comments</comments>
       <description>発達特性のある子らを「ポンコツ」などと発言したとされる兵庫県宝塚市の市議に対する問責決議案が賛成多数で可決されました。 宝塚市教育委員会によりますと持田知恵市議は10月、市職員との協議の際、小学校の宿</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/527fbac9bbe96829bf7adff9e3a93b941e7ada88</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-3-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-3-thumb.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-3-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-3-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;発達特性のある子らを「ポンコツ」などと発言したとされる兵庫県宝塚市の市議に対する問責決議案が賛成多数で可決されました。 宝塚市教育委員会によりますと持田知恵市議は10月、市職員との協議の際、小学校の宿&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-6-thumb.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-6-thumb.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-6-thumb.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000006-ann-000-6-thumb.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;発達特性のある子らを「ポンコツ」などと発言したとされる兵庫県宝塚市の市議に対する問責決議案が賛成多数で可決されました。 宝塚市教育委員会によりますと持田知恵市議は10月、市職員との協議の際、小学校の宿&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>エルニーニョ現象のピーク迫る　世界気象機関、来年は一層高温(共同通信)</title>
@@ -2585,32 +2611,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000042-ann-000-3-view.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000042-ann-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000042-ann-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;高市総理大臣は都内で開催されている報道写真展を訪れ、熊本地震や千葉豪雨など「災害が多い一年だった」と今年を振り返りました。高市総理大臣「今年は本当に災害が多くてつらいこともあったけれども、また来年が良&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>小沢グループの民主改革・野間氏が離党届(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/9933d65249b10a3a46da04a215cddd60800fa8f5?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 04:41:14 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/9933d65249b10a3a46da04a215cddd60800fa8f5/comments</comments>
-      <description>民主改革の会の野間健衆院議員は22日までに、離党届を提出した。関係者が明らかにした。野間氏は小沢一郎元衆院議員が率いるグループに所属している。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/9933d65249b10a3a46da04a215cddd60800fa8f5</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;民主改革の会の野間健衆院議員は22日までに、離党届を提出した。関係者が明らかにした。野間氏は小沢一郎元衆院議員が率いるグループに所属している。&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>彦根城の世界遺産推薦を閣議了解(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/4f99be8914e4552fdad9697a1186f40dd5084e70?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 04:39:43 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/4f99be8914e4552fdad9697a1186f40dd5084e70/comments</comments>
-      <description>政府は22日、2028年の世界文化遺産登録を目指す滋賀県の「彦根城」を国連教育科学文化機関（ユネスコ）に推薦すると閣議了解した。推薦書を近くユネスコに提出する。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/4f99be8914e4552fdad9697a1186f40dd5084e70</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;政府は22日、2028年の世界文化遺産登録を目指す滋賀県の「彦根城」を国連教育科学文化機関（ユネスコ）に推薦すると閣議了解した。推薦書を近くユネスコに提出する。&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
