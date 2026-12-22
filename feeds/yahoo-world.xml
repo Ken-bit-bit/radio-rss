@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:38:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:05:40 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,19 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>米イスラエル首脳が会談(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/ec991b7dc9e8ca571f4daf0ec76a7a8dba16b38e?source=rss</link>
+      <pubDate>Tue, 22 Dec 2026 22:05:40 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/ec991b7dc9e8ca571f4daf0ec76a7a8dba16b38e/comments</comments>
+      <description>【ワシントン共同】トランプ米大統領は22日、南部フロリダ州の私邸マールアラーゴでイスラエルのアイゼンコット新首相と初めて対面で会談した。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/ec991b7dc9e8ca571f4daf0ec76a7a8dba16b38e</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【ワシントン共同】トランプ米大統領は22日、南部フロリダ州の私邸マールアラーゴでイスラエルのアイゼンコット新首相と初めて対面で会談した。&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>米国赤十字本部の売却契約　トランプ大統領、「腐敗」批判(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/5cc959d8f637aac6e7147d427ca7fb2cde20dbce?source=rss</link>
@@ -2598,19 +2611,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000058-kyodonews-000-3-view.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000058-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000058-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【台南共同】台湾南部・台南市で故安倍晋三元首相の銅像が完成し、20日に除幕式が開かれた。江島潔参院議員が出席し「（銅像が）日台の友情の象徴となり、その絆を子供たちに伝えてくれることを願っている」とあい&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>イスラエル新首相を評価　ネタニヤフ氏決別の元側近(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/943cf7da67b293d378d68f98179a88260fd5c874?source=rss</link>
-      <pubDate>Sun, 20 Dec 2026 06:33:13 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/943cf7da67b293d378d68f98179a88260fd5c874/comments</comments>
-      <description>【エルサレム共同】イスラエルで通算19年超首相を務めたネタニヤフ前首相が退陣した。ネタニヤフ氏から決別した元側近ウジ・アラド氏は20日までの取材に、アイゼンコット新首相の指導力を評価。過去に2度首相に</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/943cf7da67b293d378d68f98179a88260fd5c874</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000053-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【エルサレム共同】イスラエルで通算19年超首相を務めたネタニヤフ前首相が退陣した。ネタニヤフ氏から決別した元側近ウジ・アラド氏は20日までの取材に、アイゼンコット新首相の指導力を評価。過去に2度首相に&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
