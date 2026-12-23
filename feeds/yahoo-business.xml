@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/business</link>
     <description>Yahoo!ニュース経済カテゴリから、車・バイク・乗りもの系と家計・マネー相談系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:20:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:40:14 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -13,6 +13,32 @@
       <width>101</width>
       <height>18</height>
     </image>
+    <item>
+      <title>NY円、161円台後半(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/53b91325fc667ca96fe90595dcf78461f63794d0?source=rss</link>
+      <pubDate>Wed, 23 Dec 2026 22:40:14 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/53b91325fc667ca96fe90595dcf78461f63794d0/comments</comments>
+      <description>【ニューヨーク共同】23日のニューヨーク外国為替市場の円相場は午後5時現在、前日比14銭円安ドル高の1ドル＝161円78～88銭を付けた。ユーロは1ユーロ＝1.0671～81ドル、172円71～81銭</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/53b91325fc667ca96fe90595dcf78461f63794d0</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【ニューヨーク共同】23日のニューヨーク外国為替市場の円相場は午後5時現在、前日比14銭円安ドル高の1ドル＝161円78～88銭を付けた。ユーロは1ユーロ＝1.0671～81ドル、172円71～81銭&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>NY円、161円78～88銭(共同通信)</title>
+      <link>https://news.yahoo.co.jp/articles/23d91e9b662c79874aca243c01049d336289b21c?source=rss</link>
+      <pubDate>Wed, 23 Dec 2026 22:33:38 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/23d91e9b662c79874aca243c01049d336289b21c/comments</comments>
+      <description>【ニューヨーク共同】23日のニューヨーク外国為替市場の円相場は午後5時現在、前日比14銭円安ドル高の1ドル＝161円78～88銭を付けた。</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/23d91e9b662c79874aca243c01049d336289b21c</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【ニューヨーク共同】23日のニューヨーク外国為替市場の円相場は午後5時現在、前日比14銭円安ドル高の1ドル＝161円78～88銭を付けた。&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>GPTもClaudeも使い分け…JR東日本の「生成AI活用」が凄い、社員自作アプリ800件の全貌(ビジネス＋IT)</title>
       <link>https://news.yahoo.co.jp/articles/58b186bfc2c85b6117b422b594db48577cdf9354?source=rss</link>
@@ -2580,32 +2606,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000033-kyodonews-000-3-view.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000033-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000033-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【ニューヨーク共同】22日のニューヨーク外国為替市場の円相場は午後5時現在、前日比06銭円安ドル高の1ドル＝161円64～74銭を付けた。ユーロは1ユーロ＝1.0695～0705ドル、172円96銭～&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>トランプ氏、半導体規制法案の署名明言せず(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/0bedb68fd1d68d676f5d248fede7295a060076fc?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 22:39:00 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/0bedb68fd1d68d676f5d248fede7295a060076fc/comments</comments>
-      <description>【ワシントン共同】トランプ米大統領は22日、先端半導体や半導体製造装置の中国などへの輸出規制を強化する包括法案に署名するかどうかについて「様子を見よう」と述べ、明言しなかった。南部フロリダ州の私邸マー</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/0bedb68fd1d68d676f5d248fede7295a060076fc</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【ワシントン共同】トランプ米大統領は22日、先端半導体や半導体製造装置の中国などへの輸出規制を強化する包括法案に署名するかどうかについて「様子を見よう」と述べ、明言しなかった。南部フロリダ州の私邸マー&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>NY円、161円64～74銭(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/2d5adfd06f9875e68afafc39ce4f3f9f2ef27bfd?source=rss</link>
-      <pubDate>Tue, 22 Dec 2026 22:33:04 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/2d5adfd06f9875e68afafc39ce4f3f9f2ef27bfd/comments</comments>
-      <description>【ニューヨーク共同】22日のニューヨーク外国為替市場の円相場は午後5時現在、前日比06銭円安ドル高の1ドル＝161円64～74銭を付けた。</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/2d5adfd06f9875e68afafc39ce4f3f9f2ef27bfd</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【ニューヨーク共同】22日のニューヨーク外国為替市場の円相場は午後5時現在、前日比06銭円安ドル高の1ドル＝161円64～74銭を付けた。&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
