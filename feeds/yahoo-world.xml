@@ -5,7 +5,7 @@
     <link>https://news.yahoo.co.jp/categories/world</link>
     <description>Yahoo!ニュース国際カテゴリから、韓国紙日本語版とコラム・週刊誌・ローカル系の媒体を除いたフィードです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:24:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:09:42 +0000</lastBuildDate>
     <image>
       <title>Yahoo!ニュース</title>
       <link>https://news.yahoo.co.jp/</link>
@@ -14,30 +14,56 @@
       <height>18</height>
     </image>
     <item>
+      <title>米中貿易休戦　半年間延長で合意　ベッセント財務長官「米中関係はかつてなく強固」(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/5a4c47f0107f22454de706cbaf8eb48d7b44b130?source=rss</link>
+      <pubDate>Wed, 23 Dec 2026 22:09:42 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000008-ann-000-4-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/5a4c47f0107f22454de706cbaf8eb48d7b44b130/comments</comments>
+      <description>アメリカのベッセント財務長官は、アメリカと中国が貿易戦争の「休戦」を半年間延長することで合意したと明らかにしました。 トランプ大統領と習近平国家主席が合意した関税の引き上げやレアアースの輸出規制の強化</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/5a4c47f0107f22454de706cbaf8eb48d7b44b130</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000008-ann-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000008-ann-000-4-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000008-ann-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000008-ann-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;アメリカのベッセント財務長官は、アメリカと中国が貿易戦争の「休戦」を半年間延長することで合意したと明らかにしました。 トランプ大統領と習近平国家主席が合意した関税の引き上げやレアアースの輸出規制の強化&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
+      <title>米中貿易休戦を半年間延長で合意　ベッセント財務長官「米中関係はかつてなく強固」(テレビ朝日系（ANN）)</title>
+      <link>https://news.yahoo.co.jp/articles/e38994c618f8de0fa69640d70a4b195c68e56ca8?source=rss</link>
+      <pubDate>Wed, 23 Dec 2026 22:05:02 GMT</pubDate>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00010000-annd-000-3-view.jpg?exp=10800</image>
+      <comments>https://news.yahoo.co.jp/articles/e38994c618f8de0fa69640d70a4b195c68e56ca8/comments</comments>
+      <description>アメリカのベッセント財務長官はアメリカと中国が貿易戦争の「休戦」を半年間延長することで合意したと明らかにしました。トランプ大統領と習近平国家主席が合意した関税の引き上げやレアアースの輸出規制の強化など</description>
+      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e38994c618f8de0fa69640d70a4b195c68e56ca8</guid>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00010000-annd-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00010000-annd-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00010000-annd-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00010000-annd-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;アメリカのベッセント財務長官はアメリカと中国が貿易戦争の「休戦」を半年間延長することで合意したと明らかにしました。トランプ大統領と習近平国家主席が合意した関税の引き上げやレアアースの輸出規制の強化など&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>ロシアとウクライナ48時間のクリスマス停戦開始　直前には大規模攻撃で19人死亡(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/dfc5a5485635804a962fd3df3e281038dac65b42?source=rss</link>
       <pubDate>Wed, 23 Dec 2026 21:24:43 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-2-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/dfc5a5485635804a962fd3df3e281038dac65b42/comments</comments>
       <description>クリスマスに合わせたロシアとウクライナの一時的な停戦期間が24日午前から始まりました。 一時停戦は日本時間の24日午前6時1分に始まり、48時間後の26日午前6時1分まで続きます。 これに先立ち、22</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/dfc5a5485635804a962fd3df3e281038dac65b42</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-2-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-2-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-2-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-2-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;クリスマスに合わせたロシアとウクライナの一時的な停戦期間が24日午前から始まりました。 一時停戦は日本時間の24日午前6時1分に始まり、48時間後の26日午前6時1分まで続きます。 これに先立ち、22&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000007-ann-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;クリスマスに合わせたロシアとウクライナの一時的な停戦期間が24日午前から始まりました。 一時停戦は日本時間の24日午前6時1分に始まり、48時間後の26日午前6時1分まで続きます。 これに先立ち、22&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>ロシア、ウクライナXマス停戦　直前に攻撃、実効性不透明(共同通信)</title>
       <link>https://news.yahoo.co.jp/articles/e852b205af786108309277a370ca61fd0abf6edc?source=rss</link>
       <pubDate>Wed, 23 Dec 2026 21:18:58 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000015-kyodonews-000-3-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/e852b205af786108309277a370ca61fd0abf6edc/comments</comments>
       <description>【モスクワ、キーウ共同】ロシアとウクライナはモスクワ時間24日午前0時1分（日本時間同6時1分）、クリスマスに合わせた48時間の一時停戦期間に入った。直前まで攻撃の応酬が続いており、実効性は不透明だ。</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e852b205af786108309277a370ca61fd0abf6edc</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【モスクワ、キーウ共同】ロシアとウクライナはモスクワ時間24日午前0時1分（日本時間同6時1分）、クリスマスに合わせた48時間の一時停戦期間に入った。直前まで攻撃の応酬が続いており、実効性は不透明だ。&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000015-kyodonews-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000015-kyodonews-000-3-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000015-kyodonews-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000015-kyodonews-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;【モスクワ、キーウ共同】ロシアとウクライナはモスクワ時間24日午前0時1分（日本時間同6時1分）、クリスマスに合わせた48時間の一時停戦期間に入った。直前まで攻撃の応酬が続いており、実効性は不透明だ。&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>ローマ地下鉄に日立新車両　28日から運転、市長が試乗(共同通信)</title>
@@ -108,27 +134,27 @@
       <title>【速報】フィンランド空軍が飛行物体を撃墜　ロシア国境方面から飛来　被害なし(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/a303307b473bb8faafd53301195e4dd232783cf0?source=rss</link>
       <pubDate>Wed, 23 Dec 2026 16:34:44 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-5-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-6-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/a303307b473bb8faafd53301195e4dd232783cf0/comments</comments>
       <description>フィンランド空軍は23日、ロシア側から侵入したドローンあるいはミサイルとみられる飛行物体を撃墜したと発表し、墜落現場の画像を公開しました。 フィンランド空軍によりますと、飛行物体は23日午前11時18</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/a303307b473bb8faafd53301195e4dd232783cf0</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-5-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-5-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-5-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-5-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;フィンランド空軍は23日、ロシア側から侵入したドローンあるいはミサイルとみられる飛行物体を撃墜したと発表し、墜落現場の画像を公開しました。 フィンランド空軍によりますと、飛行物体は23日午前11時18&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-6-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-6-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-6-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000003-ann-000-6-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;フィンランド空軍は23日、ロシア側から侵入したドローンあるいはミサイルとみられる飛行物体を撃墜したと発表し、墜落現場の画像を公開しました。 フィンランド空軍によりますと、飛行物体は23日午前11時18&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>セルビアの学生勢力　新首相候補に元中央銀行総裁を選出　27日には大統領選挙(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/b63771dc03983e6d57c56dff5c134e646409df05?source=rss</link>
       <pubDate>Wed, 23 Dec 2026 15:30:45 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-7-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-8-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/b63771dc03983e6d57c56dff5c134e646409df05/comments</comments>
       <description>東ヨーロッパのセルビアで、14年ぶりの政権交代を果たし与党となった学生主導の政党が新たな首相候補として元中央銀行総裁を選びました。 セルビアでは10月の総選挙で、新興勢力「学生リスト」がブチッチ前大統</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/b63771dc03983e6d57c56dff5c134e646409df05</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-7-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-7-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-7-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-7-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;東ヨーロッパのセルビアで、14年ぶりの政権交代を果たし与党となった学生主導の政党が新たな首相候補として元中央銀行総裁を選びました。 セルビアでは10月の総選挙で、新興勢力「学生リスト」がブチッチ前大統&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-8-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-8-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-8-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000002-ann-000-8-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;東ヨーロッパのセルビアで、14年ぶりの政権交代を果たし与党となった学生主導の政党が新たな首相候補として元中央銀行総裁を選びました。 セルビアでは10月の総選挙で、新興勢力「学生リスト」がブチッチ前大統&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>映画史に名を刻んだ名優にして名監督…クリント・イーストウッドさん死去　96歳(テレビ朝日系（ANN）)</title>
@@ -160,14 +186,14 @@
       <title>セルビア爆薬工場の大規模爆発　ロシア側命令のドローン関与か　米メディア報道(テレビ朝日系（ANN）)</title>
       <link>https://news.yahoo.co.jp/articles/f86184e0061449d7cd8d041f662ad47096488908?source=rss</link>
       <pubDate>Wed, 23 Dec 2026 13:25:04 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-3-view.jpg?exp=10800</image>
+      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-4-view.jpg?exp=10800</image>
       <comments>https://news.yahoo.co.jp/articles/f86184e0061449d7cd8d041f662ad47096488908/comments</comments>
       <description>セルビアの爆薬製造工場で発生した大規模な爆発について、ロシア側の命令を受けたドローンが関わったとみられるとアメリカメディアが報じました。 今月12日、セルビアの軍事用爆薬などを製造する工場で大規模な爆</description>
       <guid isPermaLink="false">https://news.yahoo.co.jp/articles/f86184e0061449d7cd8d041f662ad47096488908</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-3-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-3-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-3-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-3-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;セルビアの爆薬製造工場で発生した大規模な爆発について、ロシア側の命令を受けたドローンが関わったとみられるとアメリカメディアが報じました。 今月12日、セルビアの軍事用爆薬などを製造する工場で大規模な爆&lt;/p&gt;</content:encoded>
+      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-4-view.jpg?exp=10800" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-4-view.jpg?exp=10800" />
+      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
+      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000098-ann-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;セルビアの爆薬製造工場で発生した大規模な爆発について、ロシア側の命令を受けたドローンが関わったとみられるとアメリカメディアが報じました。 今月12日、セルビアの軍事用爆薬などを製造する工場で大規模な爆&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>ロシア・フィギュアのザギトワ選手が競技引退　「日本でのイベント参加したい」(テレビ朝日系（ANN）)</title>
@@ -2585,32 +2611,6 @@
       <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000223-kyodonews-000-4-view.jpg?exp=10800" />
       <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000223-kyodonews-000-4-view.jpg?exp=10800" type="image/jpeg" length="0" />
       <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000223-kyodonews-000-4-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;来日中の太平洋島しょ国パラオのウィップス大統領（58）は21日、台湾との断交を促す中国に対し「台湾とパラオの外交関係を尊重すべきだ」と要求した。パラオは台湾と外交関係を持つ12カ国の一つ。島しょ国では&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>パラオ大統領、台湾外交の尊重を中国に要求(共同通信)</title>
-      <link>https://news.yahoo.co.jp/articles/e344d0ac926d61ba69e653fbd4d8589bf379fccd?source=rss</link>
-      <pubDate>Mon, 21 Dec 2026 11:47:41 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/e344d0ac926d61ba69e653fbd4d8589bf379fccd/comments</comments>
-      <description>来日中の太平洋島しょ国パラオのウィップス大統領は21日、共同通信と単独会見し、台湾と外交関係を持つパラオに断交を促す中国に対し「台湾とパラオの関係を尊重すべきだ」と要求した。（共同）</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/e344d0ac926d61ba69e653fbd4d8589bf379fccd</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;来日中の太平洋島しょ国パラオのウィップス大統領は21日、共同通信と単独会見し、台湾と外交関係を持つパラオに断交を促す中国に対し「台湾とパラオの関係を尊重すべきだ」と要求した。（共同）&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>大ヒット曲「君の瞳に恋してる」　米 歌手フランキー・バリさん死去92歳(テレビ朝日系（ANN）)</title>
-      <link>https://news.yahoo.co.jp/articles/7d373a0a670fde175b325f67c3f64e0d8c418f63?source=rss</link>
-      <pubDate>Mon, 21 Dec 2026 11:21:58 GMT</pubDate>
-      <image>https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010029-annd-000-1-view.jpg?exp=10800</image>
-      <comments>https://news.yahoo.co.jp/articles/7d373a0a670fde175b325f67c3f64e0d8c418f63/comments</comments>
-      <description>アメリカの人気ポップグループ、フォー・シーズンズのボーカルを務め、大ヒット曲「君の瞳に恋してる」などで知られるフランキー・バリさんが亡くなりました。92歳でした。アメリカ・ニュージャージー州生まれのバ</description>
-      <guid isPermaLink="false">https://news.yahoo.co.jp/articles/7d373a0a670fde175b325f67c3f64e0d8c418f63</guid>
-      <media:content url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010029-annd-000-1-view.jpg?exp=10800" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010029-annd-000-1-view.jpg?exp=10800" />
-      <enclosure url="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010029-annd-000-1-view.jpg?exp=10800" type="image/jpeg" length="0" />
-      <content:encoded>&lt;p&gt;&lt;img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010029-annd-000-1-view.jpg?exp=10800" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p&gt;アメリカの人気ポップグループ、フォー・シーズンズのボーカルを務め、大ヒット曲「君の瞳に恋してる」などで知られるフランキー・バリさんが亡くなりました。92歳でした。アメリカ・ニュージャージー州生まれのバ&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
