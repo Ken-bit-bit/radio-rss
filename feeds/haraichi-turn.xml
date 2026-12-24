@@ -5,7 +5,14 @@
     <link>https://www.tbsradio.jp/ht/</link>
     <description>TBSラジオ「ハライチのターン！」毎週木曜24:00〜25:00放送。radikoにはRSSがないため、毎週木曜の放送開始時にradikoの最新回へのリンクを出すためのフィードです。</description>
     <language>ja-JP</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:05:46 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:41:23 +0900</lastBuildDate>
+    <item>
+      <title>ハライチのターン！ — 2026年12月24日（木）放送</title>
+      <link>https://radiko.jp/share/?t=20261224240000&amp;sid=TBS</link>
+      <guid isPermaLink="false">haraichi-turn-2026-12-24</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>TBSラジオ「ハライチのターン！」2026年12月24日（木）24:00〜25:00放送。リンク先で最新回を聴けます。</description>
+    </item>
     <item>
       <title>ハライチのターン！ — 2026年12月17日（木）放送</title>
       <link>https://radiko.jp/share/?t=20261217240000&amp;sid=TBS</link>
